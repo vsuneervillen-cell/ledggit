@@ -1,57 +1,62 @@
 {
- "updated": "05 Dec 2026 15:33 UTC",
+ "updated": "05 Dec 2026 23:58 UTC",
  "items": {
   "gold": {
-   "head": "Gold Rebounds Past $3,700 After Weak US Jobs Data",
-   "plain": "Gold prices bounced back above $3,700 after a disappointing US Nonfarm Payrolls report renewed interest in safe-haven assets. However, analysts are split on whether this bounce signals a sustained bullish recovery or merely a brief pause in a broader bearish trend.",
+   "head": "Gold Rebounds After Disappointing NFP Data",
+   "plain": "Gold bounced back above $3,700 after weak US Nonfarm Payrolls data fueled fresh demand for safe-haven assets. However, analysts caution that the metal still faces an underlying bearish trend despite this recent recovery.",
    "bias": 0.2,
-   "tag": "Cautiously Optimistic",
+   "tag": "Cautious Rebound",
    "pts": [
     [
      "📈",
-     "NFP Sparked Rebound",
-     "Disappointing US employment figures helped lift gold off its session lows and back above the $3,700 mark."
+     "Jobs Data Bounce",
+     "Gold recovered from session lows and moved back above $3,700 following a disappointing US Nonfarm Payrolls report."
     ],
     [
      "🛡️",
-     "Safe-Haven Demand",
-     "Ongoing economic uncertainty continues to draw interest toward gold as a defensive play."
+     "Safe Haven Interest",
+     "Ongoing economic uncertainty continues to draw interest toward gold as a traditional safe-haven asset."
     ],
     [
      "⚠️",
-     "Conflicting Trends",
-     "Analysts warn that the broader trend may remain bearish, leaving gold at risk of losing clear direction despite the recent bounce."
+     "Broader Trend Risks",
+     "Market analysis notes that XAUUSD remains in a bearish trend overall, questioning if the bounce can last."
     ]
    ],
    "watch": "Prelim UoM Consumer Sentiment and Inflation Expectations",
-   "plan": "Watch if prices can hold firmly above $3,700 before committing to new positions given the conflicting trend signals.",
+   "plan": "Trade the short-term rebound carefully while remaining mindful of broader downward trend pressure.",
    "short": "Gold",
    "name": "XAUUSD",
    "src": [
+    [
+     "FOREX.com",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlhCYUlDbkM2Um9SQ0s2U0lfRzBnenlsYTlwcnRvWllrYU1SRUpPZE9mQjBsTzlCcTFQV3QzRW1SMXdOOHgwN2Y2NFpQX2w4dWQ4b0ZaTzYtSGRmR2Nac1A5RmdMMXpLb1pPYkdtNDhSOWJoODhRRXhuV0RrRkktbVd5LTdfT2N1MFFOZ1pJanBoUVN5VmNpTzVIQ1E?oc=5"
+    ],
     [
      "FXEmpire",
      "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWW81RDJveVJuYXk2UU5SZUphd2YweVpxLWVYdmg5Vjl4d3RGM3NiWlNlNE5WNVNmT0ljSXV1ZVcwNnY2WXd4MDNTRldrMnRTUlM4cWJqUi1JOVZIbEE4TzFOMENRbXJnLXItWm01VGhYSjd5UkZhNlBKMXZMYjVIT3ZwSzM0OEFmNE1aaU5TR0d5M2lXQThFY0huVzM2cnRkTF9pLWtKR0ZPeVFRX1FYSjNKMnl2RVdmUEFhMzdHSQ?oc=5"
     ],
     [
-     "TradingView",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGNnamJlcGJhal9waFNjZW1VeTdNOGNXWDdqYkR3bVpTek0tLWpRTGRFMWgySUhEWklpWThRZjByRENYT0o4ZVg4QmliR21HOXF6YjVSUzdOMDlqd0pTeW1KZEh3eUZwN2dMZGNWUWNFR3ZNaV9hNjUyV3FCekFVUVB3MjBLUzdjd3ljTkxmeFJYUktFejJ1UFVB?oc=5"
+     "Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LRXk3WmZ5Y1MwZVR2TUhJNEJYakk2Z3ZPbHkyWklVNkdJTnB3bjBpb0ctRzhrUzNhUmstaFJfUkJ0SVZ3VmRGTVJGS3F3aG95?oc=5"
     ],
     [
      "StoneX",
      "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGFKNVdadWdXQ1hNRGFpLXdxX19adG8xQXpFOTh3cHFueHc2eksyRTNPVmJob29FSG90Z090dzdNSzdtZks1RWszam01TF9NNVphZWt0elIzWHA4OTRhbE55VmFwckdoUmhrM0ZWdzRrRTlGbzdxaEtaTHphOVpqODRhTWZINmw1U1NZSG5zckZQNUtjRkVhRnVmLVlhcVBrbnlRNzBQamdubEpNX3c?oc=5"
-    ],
-    [
-     "FXStreet",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWF6WlY3YWRTcjAzUFZyelRqWWhod2lDOVJFZ0V4M3VwLVc4S01pUTNzZ0l5VnlBOFM5azFteW96Ynp2dFhiam1VLXhBNkJHbWxlOWFOZG41Y2VDYW41eWMtY3dyU3hLZ3JRUXlhVU04MFEwYjAtRS1IM094NlVCQXFMa1phRFNwNkMyXy02WjJDdVdESkZwRGFRQzdnOEN5ekRWZTNuVERxd3lSa1pEbzJjTV9HTl9RVmww?oc=5"
     ]
    ]
   },
   "eur": {
-   "head": "EUR/USD outlook: euro back above 1.1000 as dollar rally loses steam - FOREX.com",
+   "head": "EUR/USD Forecast: Pressure on the Euro Continues to Build - StoneX",
    "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
    "bias": 0,
    "tag": "Headlines only",
    "pts": [
+    [
+     "📰",
+     "StoneX",
+     "EUR/USD Forecast: Pressure on the Euro Continues to Build - StoneX"
+    ],
     [
      "📰",
      "FOREX.com",
@@ -59,13 +64,8 @@
     ],
     [
      "📰",
-     "Moomoo",
-     "EUR/USD(EURUSD) Real-time Exchange Rate Trend Today - Moomoo"
-    ],
-    [
-     "📰",
-     "StoneX",
-     "Euro Technical Outlook: EUR/USD November Breakdown Holds—Bears Face Exhaustion Risk - StoneX"
+     "Yahoo Finance",
+     "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide? - Yahoo Finance"
     ]
    ],
    "watch": "2026-11-29 06:15 EUR Spanish Parliamentary Election (Medium; forecast n/a, previous n/a)",
@@ -74,16 +74,16 @@
    "name": "EURUSD",
    "src": [
     [
+     "StoneX",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThjOTd6eVVXQjRScUMyUWZwamt2dDZmLXRWYkZ3Qm9BbVUweGJKbkh1aENGY3V0ZnlYb25tU0xfa25ZVThHU3EydXBPNHdFQ2dVNHE4aUVjcGU0azVkRC1aSzBkYmNOR0JGYTkwSWoxUDlRUGpJQm5BNDJ3ZERiQjR4elhvOUxfdTVfV3loNFg0c2QxX2VOR2xwTm9FSW9kMzNyRnZFRQ?oc=5"
+    ],
+    [
      "FOREX.com",
      "https://news.google.com/rss/articles/CBMiswFBVV95cUxOajZNVUMxNl9KRUJpQVRvMVBveDRUUmhYRW5iaHBNbWdZSTJEQlFZN3B0YkxGN0NRT1JacTc5MTY5ZG1jYUhYRHl1NFR5ZUhaNHg4WktRb19hcGktYjM2WnNxNko1NmpwZG5fOE8zcE40MEppSDhpWmtVMVNaSEIwd1F3dENHZU9EQnJEczNfemxvRjNCMFBUT1pxNll5bnJEVVg5aUJ4RHdPZUhtSUhSNFFtOA?oc=5"
     ],
     [
-     "Moomoo",
-     "https://news.google.com/rss/articles/CBMipgJBVV95cUxPS0VJbzhSOVNoZXp5YTU0M2ZpanFjejNGMWQ3aDVtU2lHNVFVSnlLU19aT3RCSGZkUDZ0V2FRaUJfdktlUnFtWEd0SGtrYklVcFBDMWRVZ2RWMGxyOVJ5cDVuMnk4RDVJZlhoS0hwWEVzRVJJM2E0VGc2RTM0VDhwTnJWZjlRdmQ0NV8xd044SVh6TmdjN2pMQjFQSGdNbDBmbUk3aGowbzVjTTl5cmNlaHpFUnpyNmtMdFc5NlFIdTRoZUQ2b0hrRmdOU1hZM2lHUWU2WS13TGRUbk81dEg3bDJ6VU5qZHRlbU9OR3A3WGxrMmZ4anBsUlJZVjVQaV9QZ1Z6Z1A5VmdEeU5hc1RDZ0hCZWpXY245bmFpZ1dMZVVlc1lQS0E?oc=5"
-    ],
-    [
-     "StoneX",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWNCalZzQjZEMjJ0SENnQ2g2RGdKbmhtY29MV25FdXctQ2VvX093alVSb0ZqS0JJU1Nna3VMYXpBRnZLaGdXMEVaME5kN1pvWHdIZ0VkN2R3WHFkeTZZSWd3WWVfNGstLTZkR2l1YzhBeEpSNjlocVVmXzVqcjl4NkhBVUwyUkVXMXBfc1VhbVRNd2NyUzEyRVBWRnlFTzVRSG0tcnZreGIzMFNhMVVRcHdDWVNyYXBfLW4tZ3N5VjRmRnVqTDhIZS13?oc=5"
+     "Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxNSW5DZjRrTzk2Z1hfcWJNbmN0MGthRHA1Tl9DZUpSYVJ0WThWV0w1YmdjSVkwTU1IQ0JHUE5sbnRTRVp0WTZsVHRQTFJuU2I1Z1hNY1l5Ni1XQTlXNFhUUUZ6bVBYUnpZY3ZsUFgyX0dtRndNbXZMR2lLY3FUR2Z4LURqUDZ2ZFBVbHNwc1R0TG1pNGM5NnFLSXlTZ1pqQQ?oc=5"
     ],
     [
      "Equiti Global",
@@ -92,7 +92,7 @@
    ]
   },
   "gbp": {
-   "head": "GBP/USD Analysis: Sterling Returns to Yearly Lows - FOREX.com",
+   "head": "British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - FOREX.com",
    "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
    "bias": 0,
    "tag": "Headlines only",
@@ -100,12 +100,12 @@
     [
      "📰",
      "FOREX.com",
-     "GBP/USD Analysis: Sterling Returns to Yearly Lows - FOREX.com"
+     "British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - FOREX.com"
     ],
     [
      "📰",
      "StoneX",
-     "GBP/USD Presses Major Support and Payrolls Add Fresh Event Risk - StoneX"
+     "GBP/USD Support Collapse Ends the Pound's Long Resilience - StoneX"
     ],
     [
      "📰",
@@ -120,42 +120,42 @@
    "src": [
     [
      "FOREX.com",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdk5oSFBtX1R5bTJFVl9KRVNGTHQ3eEVDYTZRYklra2RGVjZDd2lsdndWZ0ZRb29QXy04NHN1eGtjMFFldFRJN2xTSlBMNTJEbFg1cjAtNWRNM2o5RU9mY1hWLXgwQkh2V254WHA2bUJZcnBJdTRwMVFaMER6cVl6WnpIS2lKX29xMUJZakY0Sm5udV9WaWZrOVVnWQ?oc=5"
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ2RFYnBkc01xYnZBbzBRMVlkcmlwZjhITHJWMWdPVVhBajhJVk10QkRiYmZ5c2FqVU94NGVMZDJqbml0Qm9CMnAtbkZETnZJcEgtTkpsbC1WQTQyVzhwWl9ub295RUdXMkgwSDV2OU1xX0U1bWszTF9BSkFBbVdTeXhMZjZSYUVWZHBLQ2ZDajNKLXNzNm1aUFlRMXdkQzdlNFRDT212ZnBybDZVNml1X0NIMWE0MFRhRU1KSFVGd1hrUmYyUkZremZadm9MLTRLTnRSWA?oc=5"
     ],
     [
      "StoneX",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUUNnZHhQOS1reXg2S2pPOGZIejdRZGc5M3pHWWtSakcwWjN2QVVDUjQ5Ry1JUjlQbzZoTklWM2lQc2Jnd0FoYUtUMWI1bnZmZlRwdHM1d1lTYy1DSnlGMVlXcWllTDd0QW5ZN0RGbU1LYnZfYzd2cjV1ZXFBVWVIMXpUcVJoaVNvdjNBbExPWjkySnVyeWl3TFJUX3Y3akZO?oc=5"
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFVILXJnVThiNXZKanhEQjdwZEZwZFdzZmZZVHlVc0hmdjI1SENQQUF6eTJ2MlRxMlJMaDlqcW5GZUVwNDJsZTJhZ0dHSEJyVU5xaVN4Z0cxOFdvcm1FMEltdVZYMXhobFd3a2tNM2ZQZ0hSdmVYdHE0eGNnakFyUGdsNnRSOHJ0eW9ZMEF0MTd0X3dDYXcySHBFZE9US3M2RGpVamtyZFE?oc=5"
     ],
     [
      "FXStreet",
      "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbGJvcWo2cVJHbXVnU0pFQ1AxYmo3LVl5ZG9wamVTOUREWTEzaXZlZ3BqSkgxYy1HNUpXcE5pSC1MY29hM2dudDc0aExZamRsUF80NldEY3I1eFhJRElJVFozREN1VmV2T29ZVGhmMTc3ZFRFWXNhVDh3SHJUa0p5SE03blJYaGNzSzNOZW9rY1M4dXdxNFZoNzBjc3RjVVJxeEMxVUZPQkpDc2gyVXZDcmotZmNjdkZSNkZ1QmpsMkNpZ1Fod245V2JWamRkaW5TaEtIRHNFUlg?oc=5"
     ],
     [
-     "Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55WTljd3RJbktRaDlNby1zT0dmcU1lMjJwdldoNmpNdm44cGhseWRvMFctRnlVX3N5WWtvSjZjd2x1RUpBejFKSVFRMnFzX3hMYlNnUVdXbHZPZw?oc=5"
+     "Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxNSW5DZjRrTzk2Z1hfcWJNbmN0MGthRHA1Tl9DZUpSYVJ0WThWV0w1YmdjSVkwTU1IQ0JHUE5sbnRTRVp0WTZsVHRQTFJuU2I1Z1hNY1l5Ni1XQTlXNFhUUUZ6bVBYUnpZY3ZsUFgyX0dtRndNbXZMR2lLY3FUR2Z4LURqUDZ2ZFBVbHNwc1R0TG1pNGM5NnFLSXlTZ1pqQQ?oc=5"
     ]
    ]
   },
   "jpy": {
-   "head": "USD/JPY Weekly Outlook: What will it take to break the dollar? - FOREX.com",
+   "head": "USD/JPY Forecast: Focus Returns to the 160 Level - StoneX",
    "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
    "bias": 0,
    "tag": "Headlines only",
    "pts": [
     [
      "📰",
+     "StoneX",
+     "USD/JPY Forecast: Focus Returns to the 160 Level - StoneX"
+    ],
+    [
+     "📰",
      "FOREX.com",
-     "USD/JPY Weekly Outlook: What will it take to break the dollar? - FOREX.com"
+     "USD/JPY Takes the Path of Least Resistance – Through Resistance - FOREX.com"
     ],
     [
      "📰",
      "FXStreet",
      "USD/JPY Price Forecast: Bulls eye 162.00 despite intervention risk - FXStreet"
-    ],
-    [
-     "📰",
-     "StoneX",
-     "USD/JPY Forecast: Focus Returns to the 160 Level - StoneX"
     ]
    ],
    "watch": "2026-11-29 20:05 JPY BOJ Gov Ueda Speaks (High; forecast n/a, previous n/a)",
@@ -164,16 +164,16 @@
    "name": "USDJPY",
    "src": [
     [
+     "StoneX",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOUpTclRRTUxfNk1LOUs2Y3FibUd0SlpZeFVNZEpHXzRzWURQMXlsd25kUC1HMHJqYTY1c2hNN0R1cll3Ujd1WmRmRHVOOVc4OU1abUE4OGRVVmdaWHRMSGxHWE9FLXBwREZZZGtpZHg0aDVhZGxhNEttMGlqdG9CbWR0NVF3cC0yTkloWFFaaHg5VXZZRmdscHV6SQ?oc=5"
+    ],
+    [
      "FOREX.com",
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWZZZU1ucnM5X2h6eXRldXAwbFVxb3pqRVpOWFFJWV9FN1B0alpVVnFYV0Vibmg4eHB1RWFDRlpSSzVVUXJXa3JpcGt2UjBGcV84eG5fWWRUdW14UkJjQ2lHcXhYbkk0cmFsZV9ySDlJNzdzOE4zOUFLXy1LSVh3VXhqYTQteTRmZl9LY1hkdi0yZ051VHpCWkVXbG9YbGFPaGlCZVNRdWZ5M0nSAbcBQVVfeXFMT1FtSjliY1ZrQmdJV1JYeklnVXhaeU9EQzZPbTVmbHJrQ3dzM2NzQklmUjJpZ1BCbHU1ZFRNNkp2TlhpeW5POUVLYVhoOWlWeHlRaDI1U2EySnF3OTZSc1BXR0lUdi11VURrbDRtWHZ5M0hWdGJManNXT3lyYjB3c2tzOThsXzNOTFJEdGNwWDY4QnNnRV8zMmF6S3F6NjJ3R2dhZV91UlR1eEdYd0N0TWRkaTVKYWdr?oc=5"
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdkpiQ3plamV0SFFBSFFzVldzS1lWbHdLemlhaWxoX3U3WDJuYTdEWURmLVUxemcxOWJZZEVkTHkxS0prMEZicTBjSUlzcGgtUVR0d2hvc1JtOXotNnAtRmh3MUhwdmhia0YwY0dja0JnR044SHZzTzQ0LTNFUFMyU3VHN1lwVndWY1piLVNCVEg1TDB5WGV1MUJZSWdWMlA0RUxQeDgzN3dvVnNk?oc=5"
     ],
     [
      "FXStreet",
      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ0N2bnp0T3NzM2ZGcldxUkU5eXpDTl9wcWJVdFpKczRaZDJwODFCVzJ3a3RzLVgyMEF2Y3VZU1VMUE1adHdxSElFWTgwcUN3ZGZveDJ2Ri1jd1NIdXdzLVBRWW9UaDBrRWEyZkMwdVMxLUJ6OFFzTXBBTkp6WDdzNWh2NG1tVXlINVAzaEJoMmUzMGZjeWJWSkhkYmR1cDg1cmd2cnJoYTFpVXM?oc=5"
-    ],
-    [
-     "StoneX",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOUpTclRRTUxfNk1LOUs2Y3FibUd0SlpZeFVNZEpHXzRzWURQMXlsd25kUC1HMHJqYTY1c2hNN0R1cll3Ujd1WmRmRHVOOVc4OU1abUE4OGRVVmdaWHRMSGxHWE9FLXBwREZZZGtpZHg0aDVhZGxhNEttMGlqdG9CbWR0NVF3cC0yTkloWFFaaHg5VXZZRmdscHV6SQ?oc=5"
     ],
     [
      "Investing.com",
@@ -227,20 +227,20 @@
    ]
   },
   "nifty": {
-   "head": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
+   "head": "Markets Stage Sharp Recovery After RBI’s 50 Bps Hike; Sensex, Nifty End Higher - TradingView",
    "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
    "bias": 0,
    "tag": "Headlines only",
    "pts": [
     [
      "📰",
-     "DD News",
-     "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News"
+     "TradingView",
+     "Markets Stage Sharp Recovery After RBI’s 50 Bps Hike; Sensex, Nifty End Higher - TradingView"
     ],
     [
      "📰",
-     "TradingView",
-     "Markets Stage Sharp Recovery After RBI’s 50 Bps Hike; Sensex, Nifty End Higher - TradingView"
+     "DD News",
+     "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News"
     ],
     [
      "📰",
@@ -254,12 +254,12 @@
    "name": "NIFTY",
    "src": [
     [
-     "DD News",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGdYNEhHMFZZeU5ZOXg4ajZjYV80dzVmbzdMaWwwdWZ5SnFhYVRaSEFCSllzMDlvSi1FYV9sNlFydzB4c1Fqamp6ZXZ1enBXbnh0VjFpMXFFYVZpY3VhSjd4aUlFaGNRWTczYTk1SDdIUTJ3UkJ5WFI0bUJlb3JYc2dCdW1RTDl0emVWaXZDZS1XUlhyNmhYTWJzN29ROGg5R3JzTHhkNG5zdGct?oc=5"
-    ],
-    [
      "TradingView",
      "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbVJNTnJXZW91WUJwY0llM24yNUs0dFU3MFpIM3JzclBuN2NqRjBhRkNLVVV6Y1B5YlI2b21hNlR5Z1BiOXd1dWZKNnRFXzVfLWVaMDdWODd2YU5SXzMyYy1EbzFMOTN4UFZVbldKVV9NMlFKSVNMckdCMG0tSXRPeXRCd2VFOXRSNHpyRnJkLWhhVFg2WGhFYlVVcHBHSFRZZlBfOHdTMmJpeDVkcDJ6SFZyTGtRUkg2aXZIZVc1aEJiOXNLNXZtYkp2SmVKQQ?oc=5"
+    ],
+    [
+     "DD News",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNGdYNEhHMFZZeU5ZOXg4ajZjYV80dzVmbzdMaWwwdWZ5SnFhYVRaSEFCSllzMDlvSi1FYV9sNlFydzB4c1Fqamp6ZXZ1enBXbnh0VjFpMXFFYVZpY3VhSjd4aUlFaGNRWTczYTk1SDdIUTJ3UkJ5WFI0bUJlb3JYc2dCdW1RTDl0emVWaXZDZS1XUlhyNmhYTWJzN29ROGg5R3JzTHhkNG5zdGct?oc=5"
     ],
     [
      "Kotak Neo",
