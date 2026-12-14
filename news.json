@@ -1,183 +1,183 @@
 {
- "updated": "14 Dec 2026 00:34 UTC",
+ "updated": "14 Dec 2026 18:41 UTC",
  "items": {
-  "gbp": {
-   "head": "Sterling Pares Losses but Stays Under Pressure",
-   "plain": "Sterling has dropped toward multi-month lows as weak UK GDP and a hawkish Federal Reserve weigh on GBP/USD. Although a pullback in the US dollar from yearly highs offers some relief, sellers remain largely in control.",
-   "bias": -0.4,
-   "tag": "Bears in control",
+  "eur": {
+   "head": "EUR/USD (EURUSD=X) live rate, chart and news - Yahoo Finance UK",
+   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
+   "bias": 0,
+   "tag": "Headlines only",
    "pts": [
     [
-     "📉",
-     "Weak UK Growth",
-     "Sluggish domestic growth and soft GDP data continue to keep downward pressure on the pound."
+     "📰",
+     "Yahoo Finance UK",
+     "EUR/USD (EURUSD=X) live rate, chart and news - Yahoo Finance UK"
     ],
     [
-     "🦅",
-     "Hawkish Fed",
-     "Firm policy expectations from the Federal Reserve have contributed to pushing the pair to multi-month lows."
+     "📰",
+     "Moomoo",
+     "EUR/USD(EURUSD) Real-time Exchange Rate Trend Today - Moomoo"
     ],
     [
-     "💵",
-     "Dollar Pullback",
-     "The US dollar has eased off its yearly highs, helping GBP/USD pare back a portion of recent losses."
+     "📰",
+     "FOREX.com",
+     "EUR/USD Forecast: Is Fed-ECB Policy Divergence Weighing on the Euro? - FOREX.com"
     ]
    ],
-   "watch": "Upcoming calendar updates, as no high-impact data releases are scheduled for this week",
-   "plan": "Approach the pair with caution and lean into defensive setups while weak UK growth keeps upside limited.",
+   "watch": "2026-12-15 08:30 USD Core PPI m/m (High; forecast 0.2%, previous 0.3%)",
+   "plan": "Keep size small until you have formed your own view.",
+   "short": "EUR/USD",
+   "name": "EURUSD",
+   "src": [
+    [
+     "Yahoo Finance UK",
+     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MVm5mak5jUHN2V1ktajNpZjdHRjVKUlFWLTZsTWtROWp6M2xWU2xaM3Y2NHZOVDRKLXl6UkxaYmJJeVFsQ3dsWUE1Mmlsa2tCNkNZaEJseTF5Zw?oc=5"
+    ],
+    [
+     "Moomoo",
+     "https://news.google.com/rss/articles/CBMipgJBVV95cUxPcnozLUY4TlJGcTdmMG13NEdUQk5YdUVPZm5VejluN2ZxUmFEblJFX0o2ZWpJS1FIX2k4Z2NDaGFCNnZwR0lFbmlCNFo0WWdXZEZrQV9nQ3lXbFZjRWlvUThsN2UtTXZDR1FtWVk5WmhfOGFoR0c4d1BNeTBjLUhNZ0hkazJsbXZ2OUg3d1FqMjE1Wm9SZjhzTFFKOTVzRGNiV25qTVZydVh5eWZDNmwtcm0zZXQwZ0IzTmxMV29JTzZvaWg0dTNoS2dJX3lmREZHZDlMbmt6a3RZdFZkV0tGNEFtak9oTWhVRVA1ZW1WRlJlb1NtTExPWEtiSmZ6UmJ5TmsteGtnZlZ1Q2h0S0pvZFc4RS1sVVg0MWNaNGlnci1DYVBMaXc?oc=5"
+    ],
+    [
+     "FOREX.com",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdmJLRmU5RTNCVjd3N0lweEhlZmJMOUw2dzQzX1VocHdjX3EtTDVZczA1ek5ZbkF1QURPbUE1SnZCTmw3a1dwQWtJQ0toNGh2bEk2WS1jRUNNTzlWSnpjWC05N29URjZyVDZDeUtJT2VaM1ZkQ1ZxZjlxLVZDSERjemswX2tqdk4tSWlmTVhSX2ZrS1d0TktEd2M3RXQzcjlDbWhwUVlmRmJMUzJXZWhjcWd6dw?oc=5"
+    ],
+    [
+     "FXStreet",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSUpuY1lBWnFlNlhBZ0hyb0FTT3AxU0lReE5iTTZFRDlzaGZtcFR4VVpfSFZabTNRMUdmQU1LTHFXVWJldXlvNEFRUktGcktTUGpxMGZPUnJOUE4yMjc2QjJ5c3hjLTBFU01wVUdVM25xYjNRdkV3bC1JNzVhQXR4eFBjTi1XRldVNUhz?oc=5"
+    ]
+   ]
+  },
+  "gbp": {
+   "head": "GBP/USD (GBPUSD=X) live rate, chart and news - Yahoo Finance UK",
+   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
+   "bias": 0,
+   "tag": "Headlines only",
+   "pts": [
+    [
+     "📰",
+     "Yahoo Finance UK",
+     "GBP/USD (GBPUSD=X) live rate, chart and news - Yahoo Finance UK"
+    ],
+    [
+     "📰",
+     "www.stonex.com",
+     "GBP/USD, AUD/USD, Gold Weekly Technical Outlook - www.stonex.com"
+    ],
+    [
+     "📰",
+     "FXStreet",
+     "Pound Sterling Price News & Forecast: GBP/USD breaks below 1.2900 to its lowest since April 2025 - FXStreet"
+    ]
+   ],
+   "watch": "2026-12-15 02:00 GBP Unemployment Rate (High; forecast 4.6%, previous 4.6%)",
+   "plan": "Keep size small until you have formed your own view.",
    "short": "GBP/USD",
    "name": "GBPUSD",
    "src": [
-    [
-     "Robinhood",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeUpMT2N5MmJkdG1aY3g2Z2VDZjNmeWc2TE5WWl9qZk00RzRxcnRXajNCaUMxZ1pqUjRzLVJtNDJjZUFUSVIzdTFHM2RPTTlWZ193bnBNbnY1TUVHVW15UkpILUxMNjFEbUU4UFllMHNhaU5GMDlGbW14XzdVcFAxU2JiRm9iVlZtUjNYZUhjZ1ZUV2tic193Mmp5VEs0Mm5kWGRDbTc0R09RdHRGZXJXZ3ZscTRDRmxpVE84NlZIUTBUaHNodDdr?oc=5"
-    ],
-    [
-     "CME Group",
-     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xMkF3X3I5cXFHRG1MSlBtbWw0OE15eFZOakVCQnVvX19WMXlyTG0xZWFaVThOdk5Sbl9qY1dwM2RhcGxieWh0R2xFeFJXSlFacENORFg2VjJRNnNGRTVCSy13Zw?oc=5"
-    ],
     [
      "Yahoo Finance UK",
      "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NbzZVOXY1Z0JsbVlxU2paRTdhaDZSTFJ6RzRCLUF1ek1EcW9JeEFXUWdHem15UW0ydzAzYTNDSy1xWHNWS1d3c3lGOHdjQXZTQlN2Y1l6NDNEUQ?oc=5"
     ],
     [
      "www.stonex.com",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclhET1NWWl9HWk8xOHpQbGszYUw4ZmVGanZYMVFjWFdRR3dPOXQ0UG10T0lHR0RxdHR6WkE2X1dWeGxtQlRhcUFzNVFfNE9MdlVzLS1mTVZkVW1kOUFPTGdBTDg3LUtGQmFlLVdEcXp2VUkxTmhlVWo3QWs5cVQxVDNLclZnVVA3TGRrOWZycUZyYkRBWVV3U0Zn?oc=5"
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVI1X3ZWT3lxN2w0TERWcW14OGlPZE9qUkZjR3E4TXVickJwSUNxSW9QUXdMVVNHVU5RY3dIYTZZMC01UnQxWnRoQ3hvR2VveWpteTgtdGNIcXdhM0IycGlhaVEwVzZpQk42QTVXM2oxeFdsYUtlS2lGejBkVHpoN2hrVWZ0N0lSSHMzb2RfS20tRDAtbW5mNQ?oc=5"
+    ],
+    [
+     "FXStreet",
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUzY4RXJlR0xKeUtPckQwaUMzanM3aWVDZlN0ZHVrMDFGbTRHb0F1bmpvSFRPMlRVcXZ1eXNLVWJRMms2cUl1NWhiUmNLalR1aUllUnluNHRhaGVlVWg4OVFUSFAwYmhzVklhUkdYc3F2cFR6MTdjVDE5eDBuRmowZUo3UnM3cTdxQlpvanNrWUVtTlhzTWpRd2lXRG9XaHUzRFAwcGtfSlV4Z1Nxd1lyTWV3LUNpSkdIRkQzcW9SU2U0Z0VjaWhVb3dROGpWVko3?oc=5"
+    ],
+    [
+     "CME Group",
+     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xMkF3X3I5cXFHRG1MSlBtbWw0OE15eFZOakVCQnVvX19WMXlyTG0xZWFaVThOdk5Sbl9qY1dwM2RhcGxieWh0R2xFeFJXSlFacENORFg2VjJRNnNGRTVCSy13Zw?oc=5"
     ]
    ]
   },
   "jpy": {
-   "head": "USD/JPY Stalls Near Highs Amid Policy Signals and Intervention Warnings",
-   "plain": "The US Dollar faces mixed momentum as Federal Reserve rate hike signals clash with falling Treasury yields. At the same time, Japanese officials have issued fresh verbal warnings while the Bank of Japan prepares for its own potential rate hike.",
-   "bias": 0.1,
-   "tag": "Leaning cautious",
+   "head": "USD/JPY Forecast: Is Market Uncertainty Limiting Direction? - www.stonex.com",
+   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
+   "bias": 0,
+   "tag": "Headlines only",
    "pts": [
     [
-     "⚠️",
-     "Intervention Risks",
-     "Japan's Prime Minister Takaichi issued another verbal warning as USD/JPY flirts with the 160 level."
+     "📰",
+     "www.stonex.com",
+     "USD/JPY Forecast: Is Market Uncertainty Limiting Direction? - www.stonex.com"
     ],
     [
-     "🏦",
-     "Central Bank Showdown",
-     "Signals of further Fed hikes are competing against expectations that the Bank of Japan is preparing to hike rates in the same week."
+     "📰",
+     "Moomoo",
+     "Yen Falls to Four-Month Low Vs. Dollar -- Market Talk - Moomoo"
     ],
     [
-     "📊",
-     "Mixed Macro Drivers",
-     "Japan's Tankan Large Manufacturing Index beat forecasts by climbing to 27, while falling Treasury yields have softened the Dollar."
+     "📰",
+     "PrimeXBT",
+     "USD/JPY Hits 2026 High Near 162.00 Despite Intervention Rhetoric - PrimeXBT"
     ]
    ],
-   "watch": "Upcoming Bank of Japan and Federal Reserve policy decisions",
-   "plan": "Exercise caution around the 160 to 162 zone given the threat of official intervention and upcoming central bank moves.",
+   "watch": "2026-12-15 08:30 USD Core PPI m/m (High; forecast 0.2%, previous 0.3%)",
+   "plan": "Keep size small until you have formed your own view.",
    "short": "USD/JPY",
    "name": "USDJPY",
    "src": [
     [
-     "FOREX.com",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSUJyYXVnWkpEbXhxdGxkb3QxRnJTTlBMcHNmSU9KRWpraUNrTkJIVVhTZU1zelRRMTZVNFZ2MGd5WHIybHRkTjg5cnBtMk5MNkdkNTFieXVoQ2tGSjNWWDMzZHVpZ1ZSc05OSXV3bGdQbjd6ZkRLck9URUJLZVVNNGQtZXpKbXd3cEUxSzc2QmdqMjA0U0xSWmtZZm1fa0JMTjVnVFlWdnVJZVpVS3JnYg?oc=5"
+     "www.stonex.com",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNazdPMkxsNkdsNV9rNEZ2WEFQeU5ZLXlwTDh5dlZRT0RZS1ZSNkdSLVdPUUo3dWtzVGVYM3RpYUtJc1BPRkZkbXl5OUVNWjR4RzR0QnhiWXVRTmpsVlI3WU5kZndQZnU0R2lVbmw0eVRNNEcxYUs5VGNsenZQOHN4WTVWY2lOUHFEc3ZHVS1Ca0lpcEtNQVJoell1dDdYaFhJOUFKcWFkMWw?oc=5"
     ],
     [
-     "TradingView",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUVgxd3d6dVJBV1FyaUxBbk53VkNnVnB3Mi1GTE9TdU5ucUVFOE9JeUJwUHUwaUYwVThZaHlZbDRGbDU5Vmg1S1BKcFRRSkRLRmt6b3gzZUVGRmhwUU9LVnRGMDJXZnR0WDl2X1dfZXdFRTFNTGRNbTlScEZGcUFpaFpFR1l3YWVETWpyNDI2dWhSanh3bENPUXRmcw?oc=5"
+     "Moomoo",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV1RxZWdiWFh0d1JYR2c1RjFXaE9NV2o1VVQ1VE5YUTdfZFdyTFZ3ZzlTOFpvZkZ6X19tekV0MWxpQmRTSjNOaUlORklDWXZWSEVzak5FTll1RS1JUjZFVHJsTnd2dWxwU1paQTd1Q2RMbVFabXMzbVZ2dXZLSUFOdDdBenEza0oxMlJZOEczS0JiYzlTQ1oxag?oc=5"
     ],
     [
-     "Nasdaq",
-     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQkRBQjRZbXpNdHhoZ0ZWSGwzd2Y4MVJneHZFdThPWlMxLTdQZ0R6YmdDcDluQ0Iwd3B2VnlqbHJOczNOT3Bmd0NaekRXMG1LaGpkdVQzMVp1cXc1Z2MySFgzZGNEcWkzZzhsYkl5SVJHZkcyczhMbTV6dEc2V0cyWnR3?oc=5"
+     "PrimeXBT",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcWM3dVJWQmVQU19TTHJpVThGdUVQZzVacHBXdDRFSnV5MU8wVzl6OXlTREZwVGNtVG5zLWlSdnE2THJkdW1QRmZ6alRkZUVhNWdSZEJSeG9ydXZrZDJUdktXdElHV2hXbUhWc1RCMkxyN0pvVU04Rmo2NEhlMjZCczYzSHBwYlNTV1R4NUJDeV9JNXNpVEE?oc=5"
     ],
     [
-     "FXEmpire",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN29ScGxpQTZJbVlfdHcwVzdrWjlzUlhJVk1IaHZkZjdvNlVEYm5CM1pKaEpucXZyQzM4Tk84dmh3VEtDUnIxbHN3amhzNTR5OUtUcVMxQUhwbmhtamRRdDFZX1pIOFIzb1I4enlhYVNWZmNUTU1zVm05ZVZ3ekZVZlo0Z05QSXM3TjVOSXZXc2N6UXdjUDZibkhLd09Fa0FKc1QxVmVzMWhadG12MjdxdTU1Yzl1R0g0b2c?oc=5"
+     "FXStreet",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVcwVDBxTS1TQmlKNGZxTGlobnFwdmRGeC1ucVpvODEwRFpSaUVoTlQ4SW9oVVRjREwzU2p1cy1HWERsY2NJTjRUN3gtMldXOG1MeFFtMTl5ODViYVJXYnp5V1RMdGx6N2cyOS1FNnpoMHhSZllTVnNDbDFBSFNGTkl0UTRXMmlTQU85bUxucGNma3JHSUU5S3ZJS3Bud00xaFd0anRvQko1cS1PdmpjLWFfdDZqQlhKZ2JHVUswQlI?oc=5"
     ]
    ]
   },
   "oil": {
-   "head": "Oil Plunges as Middle East Peace Hopes Ease War Fears",
-   "plain": "Crude prices have tumbled up to 6% as markets react to a potential US-Iran ceasefire deal and a softer demand outlook. This sudden easing of conflict fears has unwound war premiums, putting steep downward pressure on USOIL.",
-   "bias": -0.7,
-   "tag": "Strongly Bearish",
+   "head": "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow.com",
+   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
+   "bias": 0,
+   "tag": "Headlines only",
    "pts": [
     [
-     "🕊️",
-     "Ceasefire Hopes",
-     "Prices dropped sharply as markets anticipate a possible US-Iran peace agreement."
+     "📰",
+     "EnergyNow.com",
+     "Core Differences Between West Texas Intermediate (WTI) and Brent Crude and the Affect of the Iran War - EnergyNow.com"
     ],
     [
-     "📉",
-     "Weekly Slump",
-     "WTI and Brent lost more than 7% across the week, marking one of their steepest declines since early November."
+     "📰",
+     "globaloilshock.com",
+     "Brent Crude Oil Price Today: $85.63 (14 Dec 2026) | GOS - globaloilshock.com"
     ],
     [
-     "🔍",
-     "Demand Concerns",
-     "Oil touched its lowest level since August as easing war fears combined with a weaker outlook for demand."
+     "📰",
+     "TradingNEWS",
+     "Oil Price Forecast — WTI ($78.33, +1.5%) $81.90, Brent ($86.00, +1.5%) $90.20 Upside Targets on Hormuz Mines - TradingNEWS"
     ]
    ],
-   "watch": "Headlines regarding a potential US-Iran ceasefire deal",
-   "plan": "Exercise caution and avoid fighting the sharp downward momentum while headline risks remain elevated.",
+   "watch": "2026-12-15 08:30 USD Core PPI m/m (High; forecast 0.2%, previous 0.3%)",
+   "plan": "Keep size small until you have formed your own view.",
    "short": "Oil",
    "name": "USOIL",
    "src": [
     [
      "EnergyNow.com",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOEVnaUlYUGlwMGMtcWxhRTBKbldraTNsbWVQelRyWm9NcWNEcERZSnpkcHh3ZHJldjlPR25aLUkyejZSQVBPbkZIcW1kTlRnOUVqbTBwSE5WYVRvUHpicjMwdXp6VGt0N3BLOUJNSXU5MGZFR3M5bnNtdDh6U1JZUHdZNjRmVUc0WWZjdzlJYlZsZmdCd0FSUkxjcw?oc=5"
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5"
     ],
     [
-     "Gulf News",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmZBTGl2aTVNb1lJQWx6OVhHbnlzMmxKZnBraUk2aTl2eHR0VlpEeGRBNkVYMVh2Sl8xNkIwcko4RWlvLWlRa2pISl8zcHFjREpmRDRFUEdwT09vSzRVMmtQTHYwNngtM3FnNmdJajZnLWVyQVJoaXZDRFh5amFhd3l6MzB6MVlNTjN1VUNFaEtJMTNpMkhCU1RlQnoxT3ROS2ttS3RUU3UySk1MekZoQy1MTG9zSERkYjdDRHdYUdIB0gFBVV95cUxNZVc2NlZiODFTRTFyNWlIcVF6V09CQTJwUjR0UXFteWV2RE1Zdl8xejNjZ0hnV19yTmFNcHhaNzBJaGNxeDh3Rm91Z1o4c2pYS1AyckxnQ1ZpVDc1LVdGYnRYSml3dVBnTHBYQks2NkV3Z3pTOXhLZGUyN3dPNGxjN29xMnFQRnc0NEllZEhOUUpSTFIzV3EwbG1YY1hZeXNMaXZ4TzRmb3pqTHF3UEhPVGVKX25PLXJBMEFXM3dmTU9FQ1pHbnB3NTNUcGRUMzlFNUE?oc=5"
+     "globaloilshock.com",
+     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNXBMTlAyY01OeTJ2X0JBb091eWZyclc3dVdSYTFtWUtTc2g3SERfMlZTMS1Wbk4yakFNeHdUc3dxQVBkVi00a3NlVmFWRG45eUVrT1BCcFQ?oc=5"
     ],
     [
-     "EnergyNow",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWWUyekFKazFFOTgyZnFXYXd3dmFneHBlRG5nY1U4ci05SFhkd1A1djV6LUlhQjY2V1JtVnVnN2drZ0hKa19MSlN1R0t6RFRFTnRtaGo5MFhIVmJTSzJISk5wRnMxZHNOLWZYYlYwOW90YUVvdXROd3BqREdFQm5QdU05blRKQmpEQ08ycWhEWS1JeEc2Vk1Hcm5Na3lnT3hKem42WTVBQThSellNT1dJZUNVNmVwb3V4WXUxYW00T2JIV2g2OVFv?oc=5"
+     "TradingNEWS",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNDZfWWtOVlJ1N3M2dU5jUUQwTlAyOEQzelVodlZjeDJfREdKMEZ6dC1uS045S0haN2kxOVVxQl9KZTREdG5iT2ZXZ2ZHMzU0S1lldTloTVF5VDJLMkc0Z0JTNVhwcHZpTFRCWkdQY1kxd0RORTA0S25LcGgycDQ1b2dSVHZnQzFnX05BVWVBV2dWN0ZXTFpEbjVKRDRFSnBUUW9tNVBzUEkxcV9zejBVb2xEN1JJa2dnSVVTZzlHd1FPSzV6Wi11ZDBNbjIxLTA?oc=5"
     ],
     [
-     "Crypto Briefing",
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnA4VWoybnU3d2wwZXd1Z1V1MV9BZkJqWVhPNjE5Y3J3cHZGTEFuUVFJdnVqSFFsdFdweTdCMzlDMGxyR2pNT0dYNWFfWVotRWpMQ1JuUFJoN0w4UEpUazQzVU5jM2Q3TWRUQjZsOWpfZk5feTh0UVlJLTc3U2k5U0tYcW53bkExcVRKWW1BNVZ2aXpicUlhek5BUExSbXQ1WUVob3VjbDAybEk?oc=5"
-    ]
-   ]
-  },
-  "nifty": {
-   "head": "Nifty Closes Higher Led by FMCG Strength",
-   "plain": "The Nifty finished higher with a 156-point gain as FMCG stocks advanced 2.65%. Even with the positive finish, recent sharp pullbacks from intraday highs show that volatility remains present.",
-   "bias": 0.2,
-   "tag": "Cautiously Bullish",
-   "pts": [
-    [
-     "📈",
-     "FMCG Drives Gains",
-     "The Nifty gained 156 points at the close with FMCG leading the market higher with a 2.65% rise."
-    ],
-    [
-     "⚠️",
-     "Intraday Volatility",
-     "Reports noted steep moves during sessions, including the Sensex falling over 1,700 points from an intraday high."
-    ],
-    [
-     "🔍",
-     "Testing the Rally",
-     "Market commentary highlights that India's multi-billion dollar stock market recovery continues to face fresh tests."
-    ]
-   ],
-   "watch": "Follow-through momentum in FMCG and broader market stability after the recent rebound.",
-   "plan": "Stay balanced and watch for sector-led momentum while respecting potential intraday swings.",
-   "short": "Nifty",
-   "name": "NIFTY",
-   "src": [
-    [
-     "Yahoo! Finance Canada",
-     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaWUxfVUV0cDBxOVRpSU5GNWhWbTlrQTNvNUdSSXZBcVBJTE56cEhsLTZzbmQ0T0w1SVVtUzREczdFYm54VXlDU0RLSFVmZGowWHVvNzJ3?oc=5"
-    ],
-    [
-     "DD News",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaWRNUWN0VUg3RVJyREZqQzRGT2hFZm5UbEhiX3lhb2pYN2FOSERaWVQ4U3FWdWtrTlhDNWtRWHRWYm5CUDVYV3hWTXNQd0E2bUVtZXhvbWt2ZW0tV1lObGR1MEw2emY1THN1MUlXUHFUMDc4QS02VGx0T3JzRjRERXZuT2N5dlFQQWU4bnVGc1hhQ1o1YWJ0VllaNUVEZ3hlMHpGcXdYV01LSHg2UDVJUzBn?oc=5"
-    ],
-    [
-     "Yahoo Finance UK",
-     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yWGlER0luektFOVZJNDJXOU9Sd2g2cGpiRUdfcXJnTlNuZjJGT1I5cGdvYnJyMlJjOWd4VWp6MlBsY3hMUDlwTW5zRlgyMTl2N1l6dzlB?oc=5"
-    ],
-    [
-     "Business Standard",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaVdxcGR2U05RTmJDbHRsMHRYcWhMNUU4T3lmQllEMDhESi1LX3lrOXNaVUtieWdkaFZzdG9HSTJiTFphMWJ6RG5rNElSRDBERnFIaWZId0hsNG9JX3l1THNfaF9DcWtqb3R4MmtnMm1OTzRoNlZ1TVlRS05LTU10UXJsNXh4bWdIVFFQcW1tamV6WENXcHJoWkQzcVI4OVh1TDVVYU9tN2NvdGNMaWlXbGc2UFhkZnJnVzUxNW1zNmFqamRyRVdRS1NtdlJTam_SAdQBQVVfeXFMTlYwamlGTzRaUk9rdmRiWmVSbFdqdHdxSDNwYjNOZWpWT0VkOFU5SXNyeVFEUFJJTnNFbWZ1VjVBVVpJbERONW96bUVaVWtTS2hHdnVUQkNKQTk5d1E5NU1DQlhIalVEUUZ6c0wxMzFBZUpKTFk5SzU1NjRiU0wtc0ZWaDRwbURHSTZOZnpjajBfc3dwNjJaeHJhdmJGNXhOTzR0MHR1YmtYbERncWNjblkzSUJBVlJMeHE4ZGZvT3VqZVloeW8ydzgwZExPLXh2Q1dLX1Y?oc=5"
+     "CMB News",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPekJTUHpPOE5xQVQtSFpuX214bUFHVjctRm9HTHFLbllsVTFPYWtLUEdZZ19POXVjdnNHaVUwNEdDeGo5RTZwQ0Z0aDEyX2MwQk5xRENCRGV2Vzd2SDZYcWN5T3FnS2VoSTdDNTBEUklkTzVxa2ktTW9PVHVNTUQ2dm1XTjQ2ZjB5RHdBUFVkNTNPTFktUGc3enhEV1FJdmVWOFNjbWN3UQ?oc=5"
     ]
    ]
   }
