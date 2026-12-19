@@ -1,30 +1,30 @@
 {
- "updated": "19 Dec 2026 20:57 UTC",
+ "updated": "19 Dec 2026 23:47 UTC",
  "items": {
   "gold": {
-   "head": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
-   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
-   "bias": 0,
-   "tag": "Headlines only",
+   "head": "Gold Recovery Under Pressure",
+   "plain": "Gold is struggling to regain ground after a two-week selloff as persistent US dollar strength weighs on the metal. Traders are now watching to see if support around $3,651.63 can hold ahead of key US inflation data.",
+   "bias": -0.2,
+   "tag": "Cautious Consolidation",
    "pts": [
     [
-     "📰",
-     "www.stonex.com",
-     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com"
+     "📉",
+     "Dollar Headwinds",
+     "A stronger US dollar and post-Fed selling pressure continue to challenge gold's recovery attempts."
     ],
     [
-     "📰",
-     "Forex.com",
-     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - Forex.com"
+     "🛡️",
+     "Support in Focus",
+     "Buyers are trying to establish a floor near $3,651.63 despite the ongoing pressure."
     ],
     [
-     "📰",
-     "FXEmpire",
-     "Gold (XAU/USD) Price Forecast: Support Holds as Bullish Reversal Signals Emerge - FXEmpire"
+     "🚧",
+     "Sellers Overhead",
+     "Bearish traders remain active above $3,700, limiting short-term upside moves."
     ]
    ],
-   "watch": "2026-12-15 08:30 USD Core PPI m/m (High; forecast 0.2%, previous 0.3%)",
-   "plan": "Keep size small until you have formed your own view.",
+   "watch": "USD Core PPI and PPI data on December 15 at 08:30",
+   "plan": "Monitor how price behaves around the $3,651.63 support level and wait for the upcoming US inflation figures before taking new positions.",
    "short": "Gold",
    "name": "XAUUSD",
    "src": [
@@ -92,29 +92,29 @@
    ]
   },
   "gbp": {
-   "head": "British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - www.stonex.com",
-   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
-   "bias": 0,
-   "tag": "Headlines only",
+   "head": "GBP/USD Tests Major Support After Weekly Losses",
+   "plain": "The British Pound has recorded a third consecutive weekly loss and slipped below 1.30, but the broader selloff is now pausing at key technical support. Market participants are watching to see if the pair can hold near 1.2800 as important UK labor and inflation data approach.",
+   "bias": -0.3,
+   "tag": "Testing Key Support",
    "pts": [
     [
-     "📰",
-     "www.stonex.com",
-     "British Pound Forecast: GBP/USD Selloff Stalls at Major Support Ahead of Fed Decision - www.stonex.com"
+     "📉",
+     "Downward Pressure",
+     "GBP/USD has logged three weekly declines in a row after breaking below the 1.30 level."
     ],
     [
-     "📰",
-     "Forex.com",
-     "GBP/USD, Oil Forecast: Two trades to watch - Forex.com"
+     "🛑",
+     "Support Test",
+     "Sellers are facing a crucial test as the decline stalls near support, with price recently dipping back below 1.2800."
     ],
     [
-     "📰",
-     "Robinhood",
-     "Pound Sterling to US Dollar Exchange Rate December 22 2026 - Robinhood"
+     "📅",
+     "Packed Calendar",
+     "Upcoming UK jobs data, UK inflation reports, and US PPI releases are lined up to drive the next move."
     ]
    ],
-   "watch": "2026-12-15 02:00 GBP Unemployment Rate (High; forecast 4.6%, previous 4.6%)",
-   "plan": "Keep size small until you have formed your own view.",
+   "watch": "UK Unemployment Rate and Average Earnings Index on December 15",
+   "plan": "Look for clear price action around key support levels before committing to new positions.",
    "short": "GBP/USD",
    "name": "GBPUSD",
    "src": [
@@ -124,7 +124,7 @@
     ],
     [
      "Forex.com",
-     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa2RYX3VENXpJMDFTUktCS3ZnclN5UEtrODBONjlhZ3BzX2l5cWtORGhkR0JKWHB5UUZ4U3EwaWk5M2VucW92V2JhMnNoVXNVdlpRdTdRcTBuS3FwZElLM2VNR0c2d0hJWW55d044dkFSUHhlRnF5RUVDY2NicHFkVkRrSEY4aVgwTXhOdkt6ZWFSb2U1WFE?oc=5"
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTkl0SGtyS29JSUhvQnVDTjVZeTNCNUxGSVpGQVVNeE8tcm16aWVCeWVUdjhEdjZCNno3RXRTSmlMejRiRGpJbVRFZ2ZqOE9jWndyVENIMFlYTS1FbDh5dnRWZEhSeUplNUtIUy0wTk50VWVKMm4zQk4xQkNUbHBRaXRycnNYVnhJb3AtaXZGcFJ3akJFUDhXdGF3?oc=5"
     ],
     [
      "Robinhood",
@@ -150,7 +150,7 @@
     [
      "📰",
      "Forex.com",
-     "USD/JPY Forecast: Focus Returns to the 160 Level - Forex.com"
+     "USD/JPY Weekly Outlook: BOJ Hike No Guarantee of Yen Strength - Forex.com"
     ],
     [
      "📰",
@@ -169,7 +169,7 @@
     ],
     [
      "Forex.com",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd1p0UUItcDNKdGc2U2dSUUlkNjE3LW5YdDF4aWRkMk55WS01QXJDcGFYMW1kek1WT3Y3elZMdjR1UW55QzBCYnNUZW9IUldmOFZfYnNrcGFIa1JrcjNxdmFhYThoRFd0VWVvNFpDZFh6Zldlb2NLb1U3c1lLeGZ2cUJ3czNnUEtPSnpya3dHMnRjVnNudGhxakxB?oc=5"
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVzE2OUtrR2drLTYwWmEtdW5NWGhpRHo5WFlIRXdibnd0a1Z3d2JNV0Zjb0NCQkJFbTJQLUFGVWFZTGRoZW5vaGNNM0hfZW9nUTN4UkpQMUY3dXhCNGVCMDd2UUVSZkhDb0ZnZ3lESUlCUzNrc1h6MVcxMDNpZ29UVTBLUGFKVUdiS0RiTjNobUM0cHpPbnhmeVVRSlZIcVNicWxiVl93MDFnVkU?oc=5"
     ],
     [
      "FXStreet",
@@ -182,29 +182,29 @@
    ]
   },
   "oil": {
-   "head": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC",
-   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
-   "bias": 0,
-   "tag": "Headlines only",
+   "head": "Middle East tanker attacks drive oil higher",
+   "plain": "Oil jumped more than 5% this week as attacks on tankers by Iran and Houthis renewed serious supply disruption fears. This geopolitical risk premium is supporting USOIL, keeping upward pressure on prices despite mixed macro signals.",
+   "bias": 0.6,
+   "tag": "Leaning bullish",
    "pts": [
     [
-     "📰",
-     "CNBC",
-     "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz - CNBC"
+     "🚢",
+     "Supply Disruption Risks",
+     "Attacks spreading beyond the Strait of Hormuz have brought back a strong geopolitical risk premium."
     ],
     [
-     "📰",
-     "EnergyNow.com",
-     "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns – WTI Closes at $81.25, Brent at $90.01 - EnergyNow.com"
+     "📈",
+     "Sharp Weekly Rebound",
+     "Crude logged its biggest weekly gain in two months, with WTI closing at $81.25."
     ],
     [
-     "📰",
-     "RBN Energy",
-     "Brent vs. WTI Spread - RBN Energy"
+     "📊",
+     "Macro Drivers Looming",
+     "High-impact U.S. economic data including PPI and Retail Sales will soon provide additional directional cues."
     ]
    ],
-   "watch": "2026-12-15 08:30 USD Core PPI m/m (High; forecast 0.2%, previous 0.3%)",
-   "plan": "Keep size small until you have formed your own view.",
+   "watch": "USD Core PPI and PPI data on December 15",
+   "plan": "Respect the strong upward momentum fueled by supply risks while keeping risk tightly managed around major U.S. data releases.",
    "short": "Oil",
    "name": "USOIL",
    "src": [
@@ -217,12 +217,12 @@
      "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ1FuUzZ4VW1xMng4VXZpSDk3Z0NRdWNtVTdBLXB0R3lROGxsc0lEc2haTk5sTHZYUmVMckJqcm5fTE11dmlCd1FZVzZkNUxNRmE4OFJrQnV1U2lRNkVLR2djcjVaTS1CREF2RHpzZXVueHpUWkZvRVBETzZrN2l2b0dURDlRSEtjMXhrUk5nTkM4dWtLbFZmWk5JclBRRHBvdXNWOWJUXzVPbVlMVVo2ZllQYW03OFRvd0R1Vm9BbG5yaUk0UnpFaVFlbDhpUmhULUZOd3Y5Qks4LWxKVmtYUDZFUkhwOEI2RjZXVnlWWQ?oc=5"
     ],
     [
-     "RBN Energy",
-     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VY21xcklXM2JMQ29kMDJEM2JfMktUdy16VnRIdEtfbFBFSWF5WEtyNERWaERzRU1xQzd1WWZRMFNoY0tBNzBWa3JYeGMwNFljaGItZ3RxNDdLZVM3N1h3QzlVdw?oc=5"
-    ],
-    [
      "CME Group",
      "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UaGxCaWVFNDNscm16RE1oajFyOFJkQ2dMd3JPcXZNX0dKM2pxU1R4TGU3RkdockZTV3ktMzNIMlpuMHIxVkhlTmNZWnJmNkVodWhYMTBkbEUzTkdjTFdPczY1cnRjZ2FCNkFoRy1HTlJsek1KNkU0X21qS2dvbVU?oc=5"
+    ],
+    [
+     "Reuters",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5"
     ]
    ]
   },
