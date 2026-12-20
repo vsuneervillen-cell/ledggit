@@ -1,30 +1,30 @@
 {
- "updated": "20 Dec 2026 16:55 UTC",
+ "updated": "20 Dec 2026 21:08 UTC",
  "items": {
   "gold": {
-   "head": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff - www.stonex.com",
-   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
-   "bias": 0,
-   "tag": "Headlines only",
+   "head": "Gold Under Pressure as Dollar Rebounds",
+   "plain": "Gold is facing headwinds after a post-Fed selloff as renewed strength in the US dollar challenges recovery attempts. Even so, key support is trying to hold while traders weigh incoming economic releases and year-end seasonality.",
+   "bias": -0.3,
+   "tag": "Leaning cautious",
    "pts": [
     [
-     "📰",
-     "www.stonex.com",
-     "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff - www.stonex.com"
+     "💵",
+     "Dollar Headwinds",
+     "A rebounding US dollar is keeping gold prices under pressure following a multi-week selloff."
     ],
     [
-     "📰",
-     "Forex.com",
-     "Gold forecast: XAU/USD under pressure as dollar hits 2026 high on weak global data - Forex.com"
+     "🛡️",
+     "Support Holding",
+     "Despite recent declines, support levels are holding steady as some early bullish reversal signs appear."
     ],
     [
-     "📰",
-     "CME Group",
-     "Gold Futures - CME Group"
+     "📅",
+     "Seasonality Plays",
+     "Year-end seasonal trends are kicking in, which may help determine if buyers return to the market."
     ]
    ],
-   "watch": "2026-12-22 10:00 USD CB Consumer Confidence (Medium; forecast 101.6, previous 103.3)",
-   "plan": "Keep size small until you have formed your own view.",
+   "watch": "USD CB Consumer Confidence on December 22, ahead of Core PCE and Final GDP data on December 23",
+   "plan": "Watch how price behaves around support and stay mindful of potential dollar swings around incoming US data releases.",
    "short": "Gold",
    "name": "XAUUSD",
    "src": [
@@ -34,7 +34,7 @@
     ],
     [
      "Forex.com",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxObUFRdXFlNW9uNFlPYmx5YmZPal9tbHFobTJWT0VScndpZW5MLUVoWGp2Q3pHRHFDSS04SzFaTWFyT2FhaWRDZ2F1a3hVQktjV1hTU1p4bGdXalBQVU5pbFF0eG5MS2pzV2Y0a1VaU0pZeFFTd2w5ZThaM2FxZ2ZhUWtPcWgxM24xM0RBSFdZVl95RTg3MXJ4V1JIWmpTZGZJSWozMjlXalAzaUNBQk56MEV5YWdMd3VVdXZVWkxVTC1CLVBiUDZV?oc=5"
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLS1odWxYUEZKRjQ4R1ByUUhiaV84a21sb1RuY3FLWF9xaW5JYnZPeFZFN1kySHNmNlR5M3VpY0F2Rk5WZGFhVlh0M29vMWRUTTgwMC03cjNSbW1Mc2ZId2pMSHAxR2p0X3BEWkp1bUhXcnkwY1BRbzhmNUdkR2RLZndxejZQX0lZSGJNWk9oeDRzNHYxM3o0QTQwaFBOQW9xS2ZoZUFhOA?oc=5"
     ],
     [
      "CME Group",
@@ -43,51 +43,6 @@
     [
      "FXEmpire",
      "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTJWNGZTWld1ZlZBZnY5X1h0dkktUV9aU1BRZTVtR0hJWFh0QmYzdXlwNDUzOGx5aGp6bG1JSUZBY1ItazdSQ2dGQ3JzQmlzY3BXRnhBQThsSlpOb0JfakVQb0ZDVHZkeDY3XzV2LVZJaldYa25tWDBReU04VjFRR195Nmg0cE5YUHptMmZoNDQwSjd1cFpfT3JsQm82Wng3d2dZWUUwOVRQbTNYYkRvX3JpZk9JcGNlUllxZXMwV0VWUUlHQ2c?oc=5"
-    ]
-   ]
-  },
-  "eur": {
-   "head": "EUR/USD - CME Group",
-   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
-   "bias": 0,
-   "tag": "Headlines only",
-   "pts": [
-    [
-     "📰",
-     "CME Group",
-     "EUR/USD - CME Group"
-    ],
-    [
-     "📰",
-     "Forex.com",
-     "EUR/USD forecast: oil slide offers the euro relief | FOREX Friday - Forex.com"
-    ],
-    [
-     "📰",
-     "www.stonex.com",
-     "EUR/USD Forecast: Euro Weakness Persists Ahead of NFP - www.stonex.com"
-    ]
-   ],
-   "watch": "2026-12-22 10:00 USD CB Consumer Confidence (Medium; forecast 101.6, previous 103.3)",
-   "plan": "Keep size small until you have formed your own view.",
-   "short": "EUR/USD",
-   "name": "EURUSD",
-   "src": [
-    [
-     "CME Group",
-     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TOHhsc003RkJFbkd3V1RWbUhmY1BacUR5anNONTZiR29xbmZ2Umx0RDVWNEdwRWZmY2EyNUloclZXYVZLWWVTTGNNYjRwNFB1NHJ1Zk5kbWExZGs?oc=5"
-    ],
-    [
-     "Forex.com",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmhwVGxhdkRWeHgyaWhkY0E4WlFJMklkQ3ZldDlZX1NLVERsdmRiTUVPTi04UFJUZHJYXzNKSThJV0czdjFRU1RvYlpNcWhiNEUySnpodUVUVE5pS2JwSjdiU0gyRm5xeGlGRkV3ZDNzREtaQlJLZkNsdnRfV0JqSm1IOEpOVlNpa0JfWTRBaGFUbU9iZG16N1NKbVhYTUdpX2NGaFBqbE8yem4zclE?oc=5"
-    ],
-    [
-     "www.stonex.com",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR3F3TU9WU08yZFJ6QW00Q2xxR1hLYVVpeVRqREtlQVBUUGhJa1dRRld1V1ZWZm5jRzF1U2x5aS13bUZaeDQwQW9XRUdzZ1VxSmdXQXYxZTVGNkhjd3VzaFQ5cnFzd1VFU0t2SDhaYjVFSDJPdVNUbkFJU2djalB1YkFjbVdqcXdPM0wwQTI3cXg4T2hTVFVzQ0VFMmVyeEpXUFE?oc=5"
-    ],
-    [
-     "ING Think",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYVgyalBnTjh0bEdhdjNhd3ZJMHd3MmpjLTNLbjQtSnRFb1BFc2JKeThFclpUakpFMk5nZFJCSW5aNHUzMzVieFFoVllaUGVhUHlkc3hTaFpBNi1QZHNFRERJWlkxUnNwQS1DbXVYalJuOFJ3STd2NDV4VjNReGtPXzVCSENzcmpLdEdoenZUdTNkbUE5OFo5Ri15Ti1PdmZidGc?oc=5"
     ]
    ]
   },
@@ -194,13 +149,13 @@
     ],
     [
      "📰",
-     "Exchange Rates UK",
-     "Brent And WTI Crude Oil Price Forecast: $7 Oil Price Gap In 2027 - Goldman - Exchange Rates UK"
+     "Benzinga",
+     "Crude Oil Jumps as Iran Widens Attacks, but Goldman, JPMorgan and BofA See Prices Falling in 2027 - Benzinga"
     ],
     [
      "📰",
-     "EnergyNow.com",
-     "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns – WTI Closes at $81.25, Brent at $90.01 - EnergyNow.com"
+     "Exchange Rates UK",
+     "Brent And WTI Crude Oil Price Forecast: $7 Oil Price Gap In 2027 - Goldman - Exchange Rates UK"
     ]
    ],
    "watch": "2026-12-22 10:00 USD CB Consumer Confidence (Medium; forecast 101.6, previous 103.3)",
@@ -213,16 +168,16 @@
      "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFA5Z3k1NUdRQkduQmhHMkhnSFpDZmRTcUpLY2hNWE5nWE1ENnl4YVNwTHFIZnlmZnl1ZlRhVHdsQXNDblIyaDBQS1plbGo2dk9MM0VtaVhiSTdrV2NCc0JySnhhc2REZXZYVTd2ZTlpM21Yc3NnS21HNzdIR3NmSi16Sk9Ld0ZSNTFtWldRcGlDdXU3T3IzT01Sc3JsUjRZUG1XX3hNaWREaWI4eWdaa0h3?oc=5"
     ],
     [
+     "Benzinga",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdjhEYWRzTGVIVEJjZU1YVUtFSWZwUElMaEZtaVhiQlYyb2tscTlwVmVuUTZaNjQ0MWhkQVNVdXNTaE1BUkxXTFB1eDJmR3pWcm1vaTVIVUM0cTV6cnBvcDA5TllqZDZZUmlVcUdReEduWlp5LU9hSmM0ek5temRVaEtaSlpaakNhY1FhY3RndFZtYnc5amNLdXRsekNGRjVzNHRWdzc4VHZ1bUdSUlhKMmFOcFVCYjZUS3ljTFJOZW55allFdUsxc1NteFk3T1pMdnQ5aTBTWGplQ3Fma3VhNV91c0l4ZnFhYlNV?oc=5"
+    ],
+    [
      "Exchange Rates UK",
      "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRG9sQkw5LVR6N3dnX1VvbFl6VzM1RVUycHp2VEtyS3JhM21xTWRKUHRzUTZoa2lfbnNsWDE0MF9UeWVnOU00d0N5Y0JLNlROMUFhc090NG1zWjJjalR4Zko5OWRic28ybnA1b1dvb25ITExZNGhuZFZwck9aX1U1VnZMcW1iZi1wNnlVMlZoekFpOEtacFE3NlZINmFmQTd4RXV5bmtvYmtnQ2I1bGIxN0VMY2VzQk02ODdVemxsMHBjcHo1X3hiVnhR?oc=5"
     ],
     [
-     "EnergyNow.com",
-     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ1FuUzZ4VW1xMng4VXZpSDk3Z0NRdWNtVTdBLXB0R3lROGxsc0lEc2haTk5sTHZYUmVMckJqcm5fTE11dmlCd1FZVzZkNUxNRmE4OFJrQnV1U2lRNkVLR2djcjVaTS1CREF2RHpzZXVueHpUWkZvRVBETzZrN2l2b0dURDlRSEtjMXhrUk5nTkM4dWtLbFZmWk5JclBRRHBvdXNWOWJUXzVPbVlMVVo2ZllQYW03OFRvd0R1Vm9BbG5yaUk0UnpFaVFlbDhpUmhULUZOd3Y5Qks4LWxKVmtYUDZFUkhwOEI2RjZXVnlWWQ?oc=5"
-    ],
-    [
-     "Reuters",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5"
+     "Oil & Gas Journal",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMWwyV0RjYXNaVVJpT2F3REs2T0NGM0FoQlhLLVR3Q3JpeExtX2piRVNDaTJTWk1ENGdJODdKY2ZxMUJZUE9VY1NaN2tnb0EyOGZKTXYtRmFxcWFGd2NGNWhDMmQ0V0dXTEtXTlZZNUduZjFZNXp2VkRCVVhBR1hndW54YmhxTmxRTFh6MVQ1QzlQdjUtY0xkLTU2TnQya3JIOUlxUU9uM19wU1F2V0ROczRTNlJxRU4yWkZXLU94Zm9CUDJ2VGpJRA?oc=5"
     ]
    ]
   },
@@ -239,13 +194,13 @@
     ],
     [
      "📰",
-     "DD News",
-     "Sensex closes in red, Nifty settles below 23,100 on spike in crude oil - DD News"
+     "The Economic Times",
+     "F&O Talk: 25,450 is the immediate support for Nifty, says Sudeep Shah; gives IndiGo, NSE, BSE; 5 stocks fo - The Economic Times"
     ],
     [
      "📰",
-     "scanx.trade",
-     "ScanX - Stock Screener & Market Research Platform Built for India - scanx.trade"
+     "DD News",
+     "Sensex closes in red, Nifty settles below 23,100 on spike in crude oil - DD News"
     ]
    ],
    "watch": "Check the economic calendar for today.",
@@ -258,16 +213,16 @@
      "https://news.google.com/rss/articles/CBMijwJBVV95cUxQeUFmWUhURGFicUtHWW1ud2JONTdxNFZucDU0Q2xubWpJSWh0S3VKRHFwRW83aEtPblhGU1RWYnNQdXdQVUJzTmxTYVdRak1IeVJrUkdLeF9OU0ttTm5uRE9WM0Z0S3dITDFObjkzenNiSXZHWVlRWnVYWm94dloyTDBiVTBLS2xwWEZLMGlxVGxOWE9fcVlCOEUyRVFORWQ0R1BhVElkYXpZTldzVkREcV9KVF8tVndlTDVxOHBtQ1FnYmt3dk1TTVVNYnJpc29vWV9IbnNJRGh2Vm94ZzhSQXgxb1BxVURGMWlBb0x2b0pHaHdodG5YMmlBMGJ2STVQRlNyY1NZUWxnaWd5Ylo00gGUAkFVX3lxTFAxR20xMnFuSGVfd2VjcGROdVg2b1otUVBFdlhoek5leEJKTm9yWm1Pcy01MHp2RTBKQkU2djQzSnhDZ01RNmw3b0FfaTNTY0FldnY5TG52M0ZfcjVPUi1ZbF8wOHU1dGxJdGxTc3kwa1BUdzBOZHVIUXNBbGNqQV84WXZKV1lBNkxiU3BPdFg5cjFfd3M3R09TRXVuaUpfNGFDaHJvUG5INDNqdFo4WWVFUTFab01lVjVyeUhvclZPSTc3YUVGSEhMemI5MzZyV1drNk1CU0pPNi0zaHBwU01sZXNjODdsdDhVdWdfUlhmM2RJaTJ0SnF2LXIzeDZGUERqQjByUWFpellYSW9nNnE2NkJ4bw?oc=5"
     ],
     [
+     "The Economic Times",
+     "https://news.google.com/rss/articles/CBMikAJBVV95cUxQT2llNDkwVXoxSTVRYzl4dE81RXBfdHhrXzlfdEdNQ2E4SG9YRUVrUk9YMGNDYkNZSm1vRGVucjVQNElvbWpuV3l2SDk5ZV93WGR5Sm9YWlcxaFdqb0ZOSFhpTmd3Zzk5ZFZyNjNuNnJJeHVBQnJIZXItdXhYWFJwWkZubHhlZ3Bfb2tfVENieVU0NUhjREFsWXVaMUs4OGppVkwzVHo0Q1dycTR3S245M1BWT1I0Z3EzZzB5d0tlRlBDcU81RjZkb2tUbDNfUVJwYmVBNnZfazNhXzQ1ZGI5VTRTTUlDQ1Q3NVBhb3dyZmtDMUs3NW1haDI1ckFRUHBtSHMxZTdJSXJ1SjBPRFB2adIBlgJBVV95cUxQVnh4OGxWSno5MzBWXzltMG9LbXVpS0N2VFl6N29OVHVPZ3hRM2RlcEVicjVBdUZPMzAwd28xdG1zLUNGbUtBUGtNYmxCc1dlNlNtWExtd3FfR3lvbGx5NUVFTG5PaTlXSkZOM1hhTG5YT1hzeWhwN2VUVmdEUDdiOTBsX2t4ekY2SG1zNmtmdG9NRFBZbERscFdhbkJNcU83VElidm01ZDVBX1VfYU55QkNRSmlhOUdrcjZhdE1BcnhBQ3RyZEtIRjN0cFB2TEdJaDR1OXdTQVJ4X21icVdKY2ZHbEZBcldmUlhGeUlaczhtV2dXd1ExajRWaUVlbFN3TzQwY3lRT2pVa2FWNThoWGNUdHZ1Zw?oc=5"
+    ],
+    [
      "DD News",
      "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlVKbFBuMkxHMWVDMkdLbkxzWUwtTDdWN0hqT2xXdHBBR1dhb1Z3M3pUcThKdTBQN2kzS3NVWFF5QmUtVXozWERsQ0pnTlhpZXE3WUt3enhReWljNy1JbkR2Mm95Z3BIYk00Zk05Wlg5RUJ6elBGZ1Z3dWNDQUE3V2VBam8wYzlCOHUxdVd3MDF5dXVUcWV3MzFn?oc=5"
     ],
     [
      "scanx.trade",
      "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1Ma2JqczJwN00yaEpoM2hGdzN6VjJkdmEzcWxxVTlQTWZjWUVDUjhrZGxvaDFUaEk?oc=5"
-    ],
-    [
-     "Liquide Blog",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNU56Sk9Qclk1Q09rbUZtM0dNNHFPdDhyX2lLTTZVQTczX0k1cEgwbDZrdjhqZXVqVU1EZ2NPUmRSRGo1NjdCb1UyclMwN1VQX3J4cTl2SklnTmZBT0h3RHRoTi1kbHplY19JcW1oTkpDYmtRNHpFM1k2UVJDQTlCLVpndzd1OGRkRzk1MDlTY1JvOWxiY196NHF3?oc=5"
     ]
    ]
   }
