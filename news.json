@@ -1,12 +1,17 @@
 {
- "updated": "22 Dec 2026 05:38 UTC",
+ "updated": "22 Dec 2026 13:37 UTC",
  "items": {
   "gold": {
-   "head": "Gold Price Forecast: XAU/USD looks vulnerable to further fall below $3,600 - FXStreet",
+   "head": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
    "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
    "bias": 0,
    "tag": "Headlines only",
    "pts": [
+    [
+     "📰",
+     "www.stonex.com",
+     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com"
+    ],
     [
      "📰",
      "FXStreet",
@@ -14,13 +19,8 @@
     ],
     [
      "📰",
-     "www.stonex.com",
-     "Gold outlook: XAU/USD stays under pressure as the dollar extends its winning streak - www.stonex.com"
-    ],
-    [
-     "📰",
      "FXEmpire",
-     "Gold (XAUUSD) & Silver Price Forecast: State Street Cuts Odds, Can Gold Clear $3,671.32? - FXEmpire"
+     "Gold (XAUUSD) & Silver Price Forecast: $3,618.98 Gives Way Before PCE, Is $3,586.80 Next? - FXEmpire"
     ]
    ],
    "watch": "2026-12-22 10:00 USD CB Consumer Confidence (Medium; forecast 101.6, previous 103.3)",
@@ -29,20 +29,20 @@
    "name": "XAUUSD",
    "src": [
     [
+     "www.stonex.com",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOE1TR3RrakpFNzF0Zlc5NU1MT0hrc3cwOVpwdHN1Tk1QYXNzcEtnd0xrdF9qTi1hLXpEWEVPQURsbmpOaEljQnRJSWNtVnM4WFBfZGRIR2t5VzNjaHJzaDFzM3JFQXVrQkhvVV9YeW5oREc1dVoxcjNpRzNZcmh0bmVRSURlM0E1TWpxcmhCcERpY2dJalpBQjZGeFIzc0NjNDc0MjFZQU5iNkE3T0hvSmJqRE4?oc=5"
+    ],
+    [
      "FXStreet",
      "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcXpfWnZpb2tPYlF0aVVMaHFRSTNLV19YUWFNVm1SUWptcTZfVjdfbmpiSjhHeG0zcVZsLThmVFBXdGlvazF6dTF0UUw3YVZfZ2JIRGFlVTdiT3p1eVhPNndTU0VjZFZvdFViWU5BenVMbXZVWjdBckJaZ3dUUDhkWDhKUjUzcjZ3RjVRX2F2bUpxWllRQXhNQWpTTDVwRGVHV21uYXpMM3BFRFhsQ2xDczZOT0dXNWlOUXA4?oc=5"
     ],
     [
-     "www.stonex.com",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1FuSzJtZTIzMXdJM0hKWmdmck9JOXlRM2FkWkUwekpCcVBNZnpNMWszZTVGNVhjdWJyaFJOUW9LZzBOaTJnay00ZmJOMXpxSVZscXpUc2lQckxPbUluT002N29Mb3FtMGtCUTBlalhTTGZZcVpvWU9jMFJxTUZjVlNHeUd2Mm5qaTY4cmg2aWJnTWtZY0c3OFVYM051OW1CTklPc1hyNWFIRndJSzl2UFNVUExTSENqdXJLNUo4ODg2aVd3ek04TW5n?oc=5"
-    ],
-    [
      "FXEmpire",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU0JDMmNIYmtEQ2hDRXY2cEhIUHFKc1BhZWJQMUxTMk0zTFdYWldta2ZZZko4N3F1UjIyNUo0YnRTd0JHbEh3RS02WDJwZ1NOcGtKeVdob2h6WEIwMHI4Q3NCNGF0SHA1RDY5RFlSMURjMjJyUl9FMFl3bHNxeTFOazV5S3NHSUZFZWVQVmRlY2VYWGhIVEYzRDRxS19NelBLVVAtQm5TbjBPdXlwcXpTdmVvYmsxRTh0cnFPQ2k1R0tCOU1mVndyNnlB?oc=5"
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbW1tUXBrNll6QkFKeTBMaVdwTV9CQ0VrZXhfWVhEQ0ZaOFBON0R3LUx0MTBIZWNWN20zR0FwM0llcGdyazhwRlQ3aW1ZTVdtTlozUTljaUtoMXItUkRvYVQ5MnNVQVRvdnozWFFaSElfTGUyWkRwVEduay1FcXpENzRwY1QySVA5a0xESnR3VGgxclB0bHAyLTVrSmlxYW1BVU9OcXVQcTlQRFlrQmlmdE1HczEzZVFrcW5DZGEyVDNmSl93ZkJVLQ?oc=5"
     ],
     [
-     "TradingNEWS",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUktyODRPOUhBWjhobWR4MUN0bndmdWNBTHJ0eld4VDdtS2Z6aUdYNF93dW1HRC1lN1gzZmlIMnV4YnpvRUpod1NIYVZfYnhGSTE3UHpqVmw4MnZSVUxzRnVPcWM0UVo2VVFyU2VaSzRyWU9lQ2VPWkZhREthVUxnenV6U04yZlVqajV4aEd1bDkzTjJPY3V0MVNILWpyRVVscm44N3RzdVUweWNjU3BDdDRDZnBURjVvV3hR?oc=5"
+     "Mitrade",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWk0M0JGdWNwRnAxSE9HSVlkc3FjbWFjYkdiU25JVzg1cktSOGQ1Ulo5empPTmZWUURtNWhLQXZlMFgzVHJfUzQyeWMxbDl0TGI2V2FrX0NCLTBvRjU3YkhGYzBjN08xOHdvSzV3TWEwMmNwbFJ5MzJBNUdEcU90YlFCc0ppaFZGdTFDdXF6RQ?oc=5"
     ]
    ]
   },
@@ -60,12 +60,12 @@
     [
      "📰",
      "Forex.com",
-     "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com"
+     "EUR/USD Outlook: Is the Pair Setting Up for a Major Reversal in the New Year? - Forex.com"
     ],
     [
      "📰",
-     "www.stonex.com",
-     "EUR/USD, Gold Forecast: Two trades to Watch - www.stonex.com"
+     "FXStreet",
+     "EUR/USD Price Forecast: AI inflows into US warn of 10th straight weekly loss - FXStreet"
     ]
    ],
    "watch": "2026-12-22 10:00 USD CB Consumer Confidence (Medium; forecast 101.6, previous 103.3)",
@@ -79,15 +79,15 @@
     ],
     [
      "Forex.com",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3FSbV8tMU1XRG1IaVNLbUYwZXo0dlhvTDkydjlwclpqU1ZKNE5pU3FmRktJNzhSMm1VeTdncnMySDlZSWxNNV9KaEJsaTk4NlJiM3JFdXhLeG1IUVdrSEpXV0JaWVBSOVl5R09Wc00ycUxSZWhNSHVZd0lDc011dXZuaFpZUjBsek9MNkJWNGl4ZEpDSG52VFhTQVdrZk9aUlMxeFRmbFlsbTBmdlI1RUljOHV5QQ?oc=5"
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzBCOTZyaHpfcWc3SDFQeXdCTVdkTERNaW9tcnFJcmNCNWowUjFxQVJIb3k3em9fdVg3dmJKbUs3MF9UanhSNllHQlF3ZDBob0hMTlpHU19pb0JkZG1LcGxDSTVRcGtGb1R5UDhWbE5RSFdKdEJpVmc3R3JlZk9iQXI1enhRLUFoZDlla0xISWRFUUdkejVJQ09fMXRTSUZjdFVZUFdPVzliNDdnbWVVS1dNcTg5U3J4OHFN?oc=5"
+    ],
+    [
+     "FXStreet",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZmFoalVIU3cyVUFXdHh5Ti1sVFBFRWRlYTZSY0l0N1NsRzFBRzhQZXlmT0RaUWtwVEtkRW51N3llMTByV3ljU0NHQWNBTnRiODI4WnpDZjJIVXItcUhRcG9aMjU5elQxTmlGVHprZTZnSG56UXE4eDIwdEtGRFFwTmlrR3hXRENwRVR1SkxiZ3FWQjFTMjhuSW4wc1NBeElfV3BJVTFWbmxHOEtLSEtBcEdELUlqX19Da1E?oc=5"
     ],
     [
      "TradingNEWS",
      "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRGVVMERsOUhHTFAzbjBMNzR6TEF5Nm4yVGN4Vy0wTHo0dzZsR2ktNjZ6alhfclBJR0tTemxKeEhoNEhYTFc0SjRDUDgyWGtBWmxMd0ZXWDBCb2dZd1U0cWJ4RWFScHZZZl9IY2VLSDdObGRsYzdOTnlCbXBvcG9SeWE0bWFHbURaQTNBXzR2SjFwV0ZhVENuUWRONFd2REFhcm1vXzZPVEV3LU1JYnJJbkRQbVJtdGxwcnA2dXhDdGJpUzQ0?oc=5"
-    ],
-    [
-     "FXStreet",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTk5YlBzRlpNVmRXYVhfLWd6c1NWWUVIbFgwb3dJQzI1NnB3VV9sTXNuaUZMUmpvTnBjSXVIRkxKeWNUWS16XzZINXFtNF9iVHp0bDJjRE9tZEhWYTJwc25kVEJTNW8xbmR5SG1hSE93QTFRQThqVV81a3QzZFFkcmFGLU9pd0k2R01EMmZCeW43eVY4Uk15N3EwNnVLYW1tM1ZrSQ?oc=5"
     ]
    ]
   },
@@ -154,8 +154,8 @@
     ],
     [
      "📰",
-     "www.stonex.com",
-     "Japanese Yen Technical Outlook: USD/JPY Rally Falters at Resistance Ahead of BoJ - www.stonex.com"
+     "FXStreet",
+     "USD/JPY Price Forecast: Decisive break above 162.27 is needed for fresh upside - FXStreet"
     ]
    ],
    "watch": "2026-12-22 10:00 USD CB Consumer Confidence (Medium; forecast 101.6, previous 103.3)",
@@ -173,7 +173,7 @@
     ],
     [
      "FXStreet",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkFuT0I5ZjZ2N18zdG5IbktsZDlwcGtOdndfRTJDSGZyNGI1eE1FSHM2MHk4UFE2S3p4SWFXcngwQzVJRVB0U3NlNnJHUl9LQjZ5NDFYZjRzUUt1T015ck9hX3A2dHR6NndtR2xzYnNxdmN6UWR3U0Z2dzE1VlZhNzBGZTVoZkRFcFNoXy1EMGtxRE05akdHclFiYVNkQ2wzaWtlTzgxbjJ1bno3ZWI0?oc=5"
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDRuYUVHSVFVdHo2OFRWSldNOEFBOFZHYVc1OHAydFlJZUxpMEhEbVMzMGlEQ3VvZ28wQWRlUVFuZTgxcDl0RmpPTVo2bzBuOTR6aFc2ZWdLTDBXZVppc1RjVnBjOEVkYm1JaGZ0RUZKTUJFWGZ6bnVRREV3NS1oY1ZOX2JDX25MdnhmTlBLa2ZTd0s4ejk1Z1E3cldqbXdyZEg4S240T1lxODhvbHc2ZGpORzVIWkFaVVpr?oc=5"
     ],
     [
      "TradingNEWS",
@@ -182,25 +182,25 @@
    ]
   },
   "oil": {
-   "head": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - 24/7 Wall St.",
+   "head": "Oil Prices Climb as Renewed Middle East Shipping Attacks Raise Supply Concerns - EnergyNow.com",
    "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
    "bias": 0,
    "tag": "Headlines only",
    "pts": [
     [
      "📰",
-     "24/7 Wall St.",
-     "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - 24/7 Wall St."
-    ],
-    [
-     "📰",
-     "EnergyNow",
-     "Oil Prices Fall as Market Awaits Possible US-Iran Ceasefire Deal - EnergyNow"
-    ],
-    [
-     "📰",
      "EnergyNow.com",
-     "Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock - EnergyNow.com"
+     "Oil Prices Climb as Renewed Middle East Shipping Attacks Raise Supply Concerns - EnergyNow.com"
+    ],
+    [
+     "📰",
+     "CMB News",
+     "Crude Oil Prices Rise on Tight Near-Term Supply, 22 Dec 2026 - CMB News"
+    ],
+    [
+     "📰",
+     "Crypto Briefing",
+     "Brent, WTI futures rise over 3% on renewed Houthi, tanker attacks in Middle East - Crypto Briefing"
     ]
    ],
    "watch": "2026-12-22 10:00 USD CB Consumer Confidence (Medium; forecast 101.6, previous 103.3)",
@@ -209,20 +209,20 @@
    "name": "USOIL",
    "src": [
     [
-     "24/7 Wall St.",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaUNrYm5ycUJSNTlrbklLZ0c0NFBvT2RWb2lUT2NQaWFYNlZHd0h6dmYtWHdxbkJXT01lZjVodnltQ3Eyc2dSNFB6X2h2eTJIczBXdWNSZks0djU3Y2FlSmFxQ2pDVEEzUmRzMzk1bHhLNHpHZ09RcVh5Z3RwY1ZWbl83LVpYV3RqYnJ1V2xmYzJFXzE2MzJiRDRhNldYRmVBakpJSHRrQ0ZOcHdWUGU5RlFZYllJM1lMeXNoajNZNTI?oc=5"
-    ],
-    [
-     "EnergyNow",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWlSQ0JySWhtckl3S01IdjNPcndoTTVOUWVSRmRXLWw2b1U3R3hZeTdwcFM4S1pxNnRVa2dPMXV5Vk9SZWNXaEsyWVYtd2hTZkNBXy1SbjRiaFRFT2cxekVUbTZFXzY1LXJEMXA2WkNVdXhMVnBzbGdNSllPdjlmcS1DMzZTQmo1bDl3dGJIWFhDUzhtUDN1bEV3?oc=5"
-    ],
-    [
      "EnergyNow.com",
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFwRjliNjJSakhhNDA1YlQ3S20zRG82UUhOMnhxanFONHdpT09sWlVGb3Q4RmRqbTBzSWg4RVVKb3piREVQUjI1cFphaVpiQi03Y1IyMFRWMmkwOEc2RVN0bF9jajNiYWdHWU84SGcycGwzY2N2czV0NHJhOHlrc3JfSXMtYTQzS3dBLTZhN3FHdw?oc=5"
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaWhrdjlvWDB5WmhLem94c0hyMEhPZnRtN085eGkzdXo1OFRKMExTY2ZhUG5WMUZ4ajhZTUgzR0txaG95OWp6OWhFeWRJMGhXM1loQVBTN2N4ZUx0djdub295azdCbnJ4ek5wYTdkckdjTGhXNFh2V2s2djdJTFZ5dDdLNUhJaUxGNXpBQW4zVS1GZkUtZENEcF96NVZIaFpBamluNS1yd1dsbVIxNWc?oc=5"
     ],
     [
-     "Inspenet",
-     "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wM1FqZWtaZzMtNXN3X3RORVFGclNFOWlIcFE2c1RjWE9OTzd4ZUJHNDQyOEZsbE1XUUY0Z2lHNVI0X2tVeVBseUxfMnlsRUNseGFlRWZ1OW56a09SUTRtQVJ0T1BGWHdGNjBkRVVtMHVyZHV4VlIwWmFqWQ?oc=5"
+     "CMB News",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVBpc3ZsMmRRNm1GNWJNZzJkOFZHX1N0NUI1N24xTW9ScHkxSm5BekhOTzRxTW94TVhQZWFXWEZfM3pVV0JqaXhFNEpkRDhIMXQySFJrYkstbjA4b3RGekYtbk43NC1ORk9PbXZia0NZbWhfSl93bVZPeWxQbXJFekd5Y0ZrWmNqWHIyWk9FODFpZWpsSkdF?oc=5"
+    ],
+    [
+     "Crypto Briefing",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUXBpYWJ6T21SNkxmSGNsN0h1NlozWkJidGZzUGVZNU9NQlFROV9ualg2TlYtZGF6QURDTUJJQWk4ZFVkUi1COURTMkZHWDg1R1llQ0lISWdYQlJoOTg3TXpxZ3ZnY1Y2WG42bm96WldIeElNRFU1bGVoVjktbVlMdkMybkpLZ0x0QUxlRTR4enhNUjl6eURWaGZBNGI4Qzd3TTlnQVd2akg?oc=5"
+    ],
+    [
+     "globaloilshock.com",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcVhadk9oa1NxaXZfTGN6RnZkS3VNdUVOeXpUMVhFR2RfeWRIempTVi1fckJ3Q1RuNm0tR3JBT2dVV3hLb0FVZ25GZ3YwOFFTUTJjMXZlbHV6eGxmazJfb0ZQT2JQVE1ZSzJOaVgtelZSVTVIMmJsdWlZQ2ZkbFFkdGhzUEZYZW96MF9rZkpIMUw0NzM4?oc=5"
     ]
    ]
   },
@@ -266,8 +266,8 @@
      "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5"
     ],
     [
-     "DD News",
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzRGNnpJbTlRbWxnT3pZTGgya3lYc0VoT3BHSFd6M1B4QllYb00tT0VHSzRkN3lZS3BKWEtrRFhVT2h6VU10TlgyS1JtaHJHeGFMci1fSm5JZ2pYaWF2eGxLLUFvLUJBSnBWMVJBWWZ4S2tFMjItTTkwakhSSHhBQm1Zd2RHeTNlZGJLSHh2WQ?oc=5"
+     "NDTV",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMVVRU1VZOUZjLW9SWkhFb1VnSHVmbkVnc29qUnJmTzBtQTRDSUNRTzRyYjY1ZHNXYUFxNnN6eTRWLTc2U1FhU0xtUEtldjVzdlFqeDF6WnV6aWVuUFBEYmVEOFphT0l5bEZKRExvUmczWjJWNVU2N1NCYnd3QlgyZFFna1FSak1YZEdwdXk4cG9tS2EzN0tMNkxwMzFYSVJ3YXR5RFM5WVp1LUI3TlNIVWZXa2F1dTRZYkJlUHNnZ9IBxwFBVV95cUxNZ2NDRGZmMWlvOEQ4T2tGTmh5VWVKb2pINVVzZ05ISkp6Q3ZBUW5aYmFnUzA4Ujl2RFZpZ2JCWXJKYTd0WEMwVTdWUlRsX0ZrTlkwblR2RHAxbDNvZnZzMlRmWjV2NDFqT3F1TUJLQXJCTkVWb2l5cDdSMGMwZy1xU040eWxNTElvN1Jpak1DdGQxeFI1RzkxX29rOUZ6dm52ejhwNDNPdGJvTl9EZldQUkptcm85SEh4REo5RXdJVkQtbzAzWGxr?oc=5"
     ]
    ]
   }
