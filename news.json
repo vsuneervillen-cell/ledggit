@@ -1,30 +1,30 @@
 {
- "updated": "25 Dec 2026 18:23 UTC",
+ "updated": "26 Dec 2026 00:58 UTC",
  "items": {
   "gold": {
-   "head": "Gold Tests Key Support Amid Dollar Pressure",
-   "plain": "Gold is facing headwinds from recent dollar strength and a two-week selloff that has slowed its momentum. Even so, buyers are stepping in to defend key support levels during thin holiday trading.",
-   "bias": -0.1,
-   "tag": "Leaning cautious",
+   "head": "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com",
+   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
+   "bias": 0,
+   "tag": "Headlines only",
    "pts": [
     [
-     "💵",
-     "Dollar Headwinds",
-     "Recent dollar strength and a two-week selloff are testing gold's recovery and upward momentum."
+     "📰",
+     "www.stonex.com",
+     "Gold Price Forecast: XAU/USD Two-Week Selloff Puts Recovery at Risk - www.stonex.com"
     ],
     [
-     "🛡️",
-     "Support Defended",
-     "Buyers are actively defending support, keeping the price holding around $3,600 amid thin Christmas Eve volume."
+     "📰",
+     "Mitrade",
+     "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 25, 2026 - Mitrade"
     ],
     [
-     "🎯",
-     "Upside Levels",
-     "A defense of the $3,567 support keeps an upside target of $3,854 in play if the dollar pulls back toward 106.17."
+     "📰",
+     "www.stonex.com",
+     "Gold 2027 outlook: can XAU/USD regain its shine? - www.stonex.com"
     ]
    ],
-   "watch": "USD Core PCE Price Index m/m and Final GDP q/q",
-   "plan": "Monitor price reactions around support at $3,600 while staying mindful of thin holiday liquidity.",
+   "watch": "2026-12-22 10:00 USD CB Consumer Confidence (Medium; forecast 101.6, previous 103.3)",
+   "plan": "Keep size small until you have formed your own view.",
    "short": "Gold",
    "name": "XAUUSD",
    "src": [
@@ -64,8 +64,8 @@
     ],
     [
      "📰",
-     "www.stonex.com",
-     "Euro Technical Outlook: EUR/USD November Breakdown Holds—Bears Face Exhaustion Risk - www.stonex.com"
+     "Forex.com",
+     "EUR/USD Analysis: What’s Next for the Euro After the ECB Decision? - Forex.com"
     ]
    ],
    "watch": "2026-12-22 10:00 USD CB Consumer Confidence (Medium; forecast 101.6, previous 103.3)",
@@ -83,11 +83,56 @@
     ],
     [
      "Forex.com",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUdvNmFIVk9SNFhWdHkyUGk3SXNjT1czX2JzNDR5RmJPcVBQVExhWldsekdYVy1hdFI1VnFvOGZQbFF6QnlyT1VodkpUYk80THVyb3RlbURROTh6eVNtN0h5bzhJOFNCWlFELVRkSkcwbmFiazdRVTVjWmJRRThjTjdNb0VFSzloMjQxcWhJbjJCR3ZHeGd1bWQ3Y2s4QkVCejdMVTZfdHVZYTdfNmxR?oc=5"
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWThMeVVVeVVPUW85UUZpb0tMaVd6UWlMdUFWZ1RSZC1SaC1TXy1OekwzcVdVV2w3VzFYM3lhSjlEQ3lGYmtKaENsR1BOYmZVNXVvcXNrN2phYi0xZEw0WVl3S2ctdlZRbFBsaWhwZnQxQ1RRNEVhQVFsSXJsTGR4UVVpeXlNZ2JWQXZUUzNvMnJ2OW1FeFNoYm9ucFFQODZoSTEyNmVqOXBqcFl1YWlFaw?oc=5"
     ],
     [
      "TradingNEWS",
      "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMndrT0dLRGhpMUJlbTRZazE0U2ZCTFNNVFh0dWtYVHJLMEQ5am9yaUItOXFVemx0Q2lwTXZNVXlVbV9BQ2NpQlNkSFhVdnhBMlEyYTR0TGhPVjZBeEdUUF9CWWFQRU1YX1hjNWR3Y1ViRTk5Mnc3NTVSRm9qVS1pMDNRcVJvc3dCTkdqYjh4MzJ0QTZidGg3TkxnVl9kMGw4Y0NmSFhWeGcxcXg1R2JHWktVc3MtcmduOFlRUGkxTkhiY2U4dHc?oc=5"
+    ]
+   ]
+  },
+  "gbp": {
+   "head": "GBP/USD Analysis: Sterling Returns to Yearly Lows - Forex.com",
+   "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
+   "bias": 0,
+   "tag": "Headlines only",
+   "pts": [
+    [
+     "📰",
+     "Forex.com",
+     "GBP/USD Analysis: Sterling Returns to Yearly Lows - Forex.com"
+    ],
+    [
+     "📰",
+     "FXStreet",
+     "Pound Sterling Price News and Forecast: GBP/USD climbs above 1.2800 but Fed rate hike bets limit upside - FXStreet"
+    ],
+    [
+     "📰",
+     "TradingNEWS",
+     "GBP/USD Price Forecast — GBPUSD (1.2819) 1.2950 Upside Target on 0.51% Rally and 83% BoE Hike Odds - TradingNEWS"
+    ]
+   ],
+   "watch": "2026-12-22 10:00 USD CB Consumer Confidence (Medium; forecast 101.6, previous 103.3)",
+   "plan": "Keep size small until you have formed your own view.",
+   "short": "GBP/USD",
+   "name": "GBPUSD",
+   "src": [
+    [
+     "Forex.com",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdk5oSFBtX1R5bTJFVl9KRVNGTHQ3eEVDYTZRYklra2RGVjZDd2lsdndWZ0ZRb29QXy04NHN1eGtjMFFldFRJN2xTSlBMNTJEbFg1cjAtNWRNM2o5RU9mY1hWLXgwQkh2V254WHA2bUJZcnBJdTRwMVFaMER6cVl6WnpIS2lKX29xMUJZakY0Sm5udV9WaWZrOVVnWQ?oc=5"
+    ],
+    [
+     "FXStreet",
+     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVpOcldCYWZ6YUpxZGVaa0ktX2pLVVlFVTNvRURubmJhMW5RNk9GR0FlVzJSWnB1eEdDUmxobzhjeDNhZ1JyUTdXRDVvMDd0MnpRczh4d3JFVVRBT1VZTE1mR2VONjFqQUtfaVJ1SGNZRml5SXVvV3hHT1plRDVjeW9GQl9rd0tCZXUzR25ZRXE5VzItcnJhVWFjVEZKQlZIZWdBOUJzMVFBa0Iyek9XYTRSVzFLQ2dZYzhRb243NWhDTkZHd3lpYjdSYlJJTlh4Yk5wWnh6OFlTTXI3?oc=5"
+    ],
+    [
+     "TradingNEWS",
+     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbGd6eV9IcjlsUlFWQ3dQUFJLMnNYZWlwbDA1UXpJLXdMWnROUGVVRjhmX1ljRmRRU3l0ZmxubFFPb2dCdUl3Nk1TZmVhTzBKVi1yOXdyR3BvR05hekppY2FkeVdJcEFacXdEaW9KRG5iTHJqS0NOOUF0elQ2Y1liZUZxMEhCU0ZnVEN4YnB2SnpwWkJZa3l1cWY4YlNfYjJBUVg5WVdFM2JRNW9WNWs5Q3hBN2ttWXpIYTBCa1VYeGs0QVRrbjZLRjhLLXZMMHIyNkdQbC1zLWtJMEtiYVVR?oc=5"
+    ],
+    [
+     "Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUJRdEhWSW5FQVFaY3BDSDN6VEoxV1p5bVNZTkpfM1Y5Q0dnczh2ck9uSFRTRFBZVHFNalNidGQyTHdvaWJOU2JnYXRabEJyZlZSSzFCLVJLZ0ZYWXBLRkpvNXhaYW1CWU96QzhjemVmUWFPczYtTmVoUHU4aGJjRWRyVkE0WC1QQ05SUFlUeGgzZ3lzdGFoWmV1UDY1Zw?oc=5"
     ]
    ]
   },
@@ -182,16 +227,11 @@
    ]
   },
   "nifty": {
-   "head": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade - Kotak Neo",
+   "head": "Stock Market Today: Gift Nifty, FPI Inflows To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 24 - NDTV Profit",
    "plain": "AI summaries are switched off, so these are the latest headlines from trusted outlets. Read them with care.",
    "bias": 0,
    "tag": "Headlines only",
    "pts": [
-    [
-     "📰",
-     "Kotak Neo",
-     "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today’s Trade - Kotak Neo"
-    ],
     [
      "📰",
      "NDTV Profit",
@@ -199,8 +239,13 @@
     ],
     [
      "📰",
-     "DD News",
-     "Sensex, Nifty plunge over 2% as Trump’s speech gives no timeline for conflict end - DD News"
+     "The Financial Express",
+     "Your Weekend Brew: Sensex stumbles, FIIs up shorts & 6 stocks debut - The Financial Express"
+    ],
+    [
+     "📰",
+     "Kotak Neo",
+     "Is Stock Market Open Today? BSE, NSE Closed on Christmas, 25 December; Check When Trading Will Resume - Kotak Neo"
     ]
    ],
    "watch": "Check the economic calendar for today.",
@@ -209,16 +254,16 @@
    "name": "NIFTY",
    "src": [
     [
-     "Kotak Neo",
-     "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5"
-    ],
-    [
      "NDTV Profit",
      "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaER4MlBUMWN2T0ViM3JiRktINmVhajI4VWRDdTVhV2hDTmhrejVlZmZmQ1cxRWc5YWE4ZHBfLWhDTnBqWHkwTXVqc1R5MGZrRWNPaDAxN0pZN290YzhNVUZweXRBeWdQUHJDOGJ2SkZhNFRwT2FmTG5GQTRQRHNlSk9YcHQtTWRLYmYxSjk0Q3puNUVWNl9aZ3JwVXJqNEtoRWhJZGotajBzejBLUW9DcHlfSGpmUmZ0NXdhM1FscjRTRlJjQmVlT0tUMElyNm9ZQmQzSi0tNm5WeGM2VXFxaHVlRmdnUWoxQm5leGRJdlJyc1U0Yl9ERmxteC01TXBh0gGIAkFVX3lxTE9VRTJHM0taWlZ1cHF2T0UtcDJtWG9jY1IyZ3R4Zl9LVWZiaUlfMFl3cl9yLWItRkMwQXB4d0hrTVFOUm5RMi1jMnlXVUlkNVJlUDY2ZjRnQ3BOZ2pyTE9vTDVNcUVOcWxpNXo0YW0yTVF6aWsxclhRMDBMblg2UnhkU3hJc1l5UlkxQVhsNDB5X1JwMkJQV0RWTU90d3NISXhxZzdmcDA2czJSUTlRZjE4LTlfYWMtS3JkalZFU1FFa3dGb2w3WGZNMURKS25ZamR0bWNKSVY4enpTRnVyMDhOTUlnUEVtdGNMSkhNaEJkWTV1NjBKN1A0SkttZnpmM1NVLWtRLVZjYw?oc=5"
     ],
     [
-     "DD News",
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMV9GcWhEamdBUGZrbTFIVHpucmNaUWpOaVZFQktQX2lyRFAtY0hJcGJZSUREaUJQdXBvTk5lNVBidC0tV3JoUGtqSXRvbDUtNGZuYjBLS2hHc1UzOGY1QTdmb0VEN0E2d29yRFE4MlRuc3dUMXdjN0dPVG5BSkNFWVROYnNoN0FjX2RIc0EwSU1TQ1dyV1J4TENHZV9YQ2w1azduT1MwTQ?oc=5"
+     "The Financial Express",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1BVWUVvaTc0RVBKT05XQm9qdFFrZzZNY3Q0M050dkRGc09MeXNFUlRVSjJ3WHE1eks2M0VCWWNQdzRUa2FvdGgyZGdyN0I3V0lKa2xnQXV6QnNZaG4wTE1nSGM1Tmk5Y1J4WW14YXFXZVVlTTdJNFpic3RlOGZCVWRreE9XTnpuZGdxUDBvWE9XYkoxSmY0dy1seG5hWk01RFNLNE5xSEdNYzFqZVFfQWtYR25aT2fSAb4BQVVfeXFMTmF5RzVwa2xZSzdIM3RrWGp6WGdVM3AwZk1pQnlISzNoblhZc0NIYktBQ3RUbUVLRXV4Ykk4dE9GOGxiMUR4bkljNmNmVnVGR3NsTFBhUVhTLXNPcmlSSFpBUkZmVmtjYmJfZjlyNGNDTWpxRmFqQXR2a21SZDZxY0Z3Z012X25raDd5ZFhtTGFFeWJacmI4cTdPQUk0ZV9HVUVYUzRuZzBxc19JRUtFNERTMlhiVGZsdFY4dHRzdw?oc=5"
+    ],
+    [
+     "Kotak Neo",
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPeHdsQU9tblZ4WTBITkZyZW5zdkhvbTJLRzdpcENuVXUzUTV4MU9rN0p3ZE54bTVRZFBOa0VWV1huZ2NRUl80ak9reThxdEc0UWRfODFCQVQ2cnRjVGtzUUdMd2liRVFUMjZ4YnZLZF84M0k?oc=5"
     ],
     [
      "Livemint",
