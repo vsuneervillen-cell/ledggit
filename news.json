@@ -1,5 +1,5 @@
 {
- "updated": "29 Dec 2026 20:28 UTC",
+ "updated": "29 Dec 2026 21:43 UTC",
  "ai": {
   "ok": true,
   "model": "gemini-flash-lite-latest",
@@ -7,31 +7,31 @@
  },
  "items": {
   "gold": {
-   "head": "Gold Faces Heavy Year-End Pressure",
-   "plain": "Gold prices are struggling under pressure as a strong US dollar and fading rate hike odds weigh on the metal. Bears remain in control as the market heads toward its worst year since 2013.",
+   "head": "Gold Faces Heavy Pressure",
+   "plain": "Gold is under heavy selling pressure as the US dollar hits a high on weak global data. Bears remain in control with prices approaching a critical make-or-break point.",
    "bias": -0.8,
-   "tag": "Leaning bearish",
+   "tag": "Bearish Pressure",
    "pts": [
     [
      "📉",
-     "Bearish control",
-     "Gold is facing intense downside pressure and heading for a tough year-end finish."
+     "Worst Year Since 2013",
+     "Gold is heading for its worst year since 2013 after losing massive ground from its record high."
     ],
     [
      "💵",
-     "Strong dollar",
-     "A soaring US dollar is making it harder for gold to attract steady buying interest."
+     "Strong Dollar Impact",
+     "A surging US dollar driven by weak global data puts ongoing downside pressure on bullion."
     ],
     [
-     "📅",
-     "Upcoming minutes",
-     "Traders are closely watching the upcoming FOMC meeting minutes for fresh monetary clues."
+     "⚖️",
+     "Make-or-Break Point",
+     "Prices are approaching a crucial level where downside risks are significantly intensifying."
     ]
    ],
-   "watch": "2026-12-30 14:00 USD FOMC Meeting Minutes",
-   "plan": "Keep risk tight while sellers maintain control near support levels.",
-   "explain": "Gold is a precious metal that people often buy as a safe place for their money. Right now, it is dropping in value because the US dollar is getting stronger. When the dollar goes up, gold usually goes down. Traders call this a bearish trend when prices are falling.",
-   "ai_at": "2026-12-29T20:28:55.201523+00:00",
+   "watch": "USD FOMC Meeting Minutes",
+   "plan": "Wait for clear confirmation of support before considering any long positions in this weak environment.",
+   "explain": "Gold is a precious metal that often moves opposite to the US dollar. When the dollar gets stronger, gold usually becomes more expensive for global buyers and drops in price. Right now, sellers are in control as the metal heads toward the end of the year under a lot of weight.",
+   "ai_at": "2026-12-29T21:43:57.119039+00:00",
    "short": "Gold",
    "name": "XAUUSD",
    "src": [
@@ -54,31 +54,31 @@
    ]
   },
   "eur": {
-   "head": "Euro Nears Fresh Multi-Month Lows",
-   "plain": "The euro continues to face steady selling pressure, logging its eighth straight weekly loss. Investors are weighing the impact of potential ECB rate hikes against a dominant US dollar.",
-   "bias": -0.7,
-   "tag": "Leaning cautious",
+   "head": "Euro Nears Multi-Month Lows",
+   "plain": "The euro remains under strict pressure, suffering from consecutive weekly losses. Talk of European Central Bank pauses and a strong dollar keep the currency capped.",
+   "bias": -0.6,
+   "tag": "Leaning Bearish",
    "pts": [
     [
      "📉",
-     "Weekly losses",
-     "The euro has struggled through consecutive weekly losses and nears a 21-month low."
+     "Eighth Weekly Loss",
+     "The currency pair is suffering through a tough stretch of consecutive weekly losses."
     ],
     [
-     "🇪🇺",
-     "ECB focus",
-     "Traders are closely following European Central Bank rate hike discussions for direction."
+     "💶",
+     "Fresh Lows Approaching",
+     "The euro edges up slightly but remains heavily capped well below major psychological resistance."
     ],
     [
-     "📅",
-     "FOMC minutes",
-     "The upcoming Fed meeting minutes will provide more clues for the currency pair."
+     "🏦",
+     "ECB Talk in Focus",
+     "Discussion around central bank policy decisions heavily influences current trading ranges."
     ]
    ],
-   "watch": "2026-12-30 14:00 USD FOMC Meeting Minutes",
-   "plan": "Wait for clear trend confirmation before jumping into euro trades.",
-   "explain": "The euro is the official money used by many European countries. It is currently losing value compared to the US dollar. This happens when investors prefer holding dollars instead of euros. Central banks play a big role in this by changing their interest rates.",
-   "ai_at": "2026-12-29T20:28:55.201523+00:00",
+   "watch": "USD FOMC Meeting Minutes",
+   "plan": "Monitor key technical support levels closely before jumping into any euro trades.",
+   "explain": "The EUR/USD pair compares the strength of the Eurozone economy against the United States. Because the US dollar has been performing very well lately, the euro has struggled to gain traction. Traders are paying close attention to what central banks in both regions might do next with interest rates.",
+   "ai_at": "2026-12-29T21:43:57.119039+00:00",
    "short": "EUR/USD",
    "name": "EURUSD",
    "src": [
@@ -87,12 +87,12 @@
      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVRraG9FQkJOSENyZlFuX2kwZ2FVWGFRWFlIWW1KbGtyM1Y4TWdJYlJtOGx3bGJZcFlMQVJJVHc5dmZUcW9MT0FxNG00SUpBemxJVU1PYzhNMklUY256MEdFTjBveTBfQW9wOTB3QlJHQzNUcU0zcG1FSGxUa29FanRuMjBaQ2RzMlZ5SFNlVHVJcjRacGQzcg?oc=5"
     ],
     [
-     "Forex.com",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNi1rZ0tOWXVCdkVHNVNJa1VaRDJNR3F1cmtXTms1V0VNOEpVN2dpbTYtWE5Ca05TU2tBZXVUamx3UE5QVlVxaFBGWjdQUlEtQVBkanlra1pORXpBc1UxWC1jbTBhN3FsS0pEc3J5cGhMdHRGQ0stY0kxdUpEY0RIWTMtV1pJSU1MclFQdTRma2JteG9NX1VR?oc=5"
-    ],
-    [
      "CME Group",
      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TOHhsc003RkJFbkd3V1RWbUhmY1BacUR5anNONTZiR29xbmZ2Umx0RDVWNEdwRWZmY2EyNUloclZXYVZLWWVTTGNNYjRwNFB1NHJ1Zk5kbWExZGs?oc=5"
+    ],
+    [
+     "Forex.com",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNi1rZ0tOWXVCdkVHNVNJa1VaRDJNR3F1cmtXTms1V0VNOEpVN2dpbTYtWE5Ca05TU2tBZXVUamx3UE5QVlVxaFBGWjdQUlEtQVBkanlra1pORXpBc1UxWC1jbTBhN3FsS0pEc3J5cGhMdHRGQ0stY0kxdUpEY0RIWTMtV1pJSU1MclFQdTRma2JteG9NX1VR?oc=5"
     ],
     [
      "FXStreet",
@@ -101,31 +101,31 @@
    ]
   },
   "gbp": {
-   "head": "Pound Holds Steady Near Lows",
-   "plain": "The British pound is trading in a tight range near a 20-month low against the dollar. Ongoing rate hike bets from both the Fed and the Bank of England are keeping the currency mostly trapped.",
-   "bias": -0.5,
-   "tag": "Range bound",
+   "head": "Pound Holds Near Lows",
+   "plain": "The British pound is holding near a twenty-month low. Ongoing rate-hike bets from both the Federal Reserve and the Bank of England keep the currency largely range-bound.",
+   "bias": -0.4,
+   "tag": "Range Bound",
    "pts": [
     [
-     "💷",
-     "Tight range",
-     "The pound remains pinned near multi-month lows as momentum stalls out."
+     "📉",
+     "Near 20-Month Lows",
+     "The exchange rate remains trapped near multi-month lows amid steady market pressure."
     ],
     [
-     "🇬🇧",
-     "BoE bets",
-     "Bank of England rate hike expectations are helping put a floor under the currency."
+     "🏦",
+     "Rate Hike Bets",
+     "Expectations around future central bank interest rate decisions create a narrow trading deadlock."
     ],
     [
-     "📅",
-     "Fed watch",
-     "Traders are eyeing upcoming US economic updates and central bank minutes."
+     "📊",
+     "Narrow Range",
+     "Prices tick slightly higher on the day but fail to break out of their established holding pattern."
     ]
    ],
-   "watch": "2026-12-30 14:00 USD FOMC Meeting Minutes",
-   "plan": "Trade carefully inside the current range until a major breakout happens.",
-   "explain": "The pound is the currency used in the United Kingdom. Right now, it is moving sideways in a narrow price channel. This means buyers and sellers are balanced, and neither side is strong enough to push the price very high or very low.",
-   "ai_at": "2026-12-29T20:28:55.201523+00:00",
+   "watch": "USD FOMC Meeting Minutes",
+   "plan": "Trade carefully within the current range while waiting for a definitive breakout signal.",
+   "explain": "The British pound measures UK currency strength against the US dollar. When interest rate expectations shift in both countries, currencies can get stuck in a holding pattern. Right now, traders are waiting to see if upcoming economic data can break this tight deadlock.",
+   "ai_at": "2026-12-29T21:43:57.119039+00:00",
    "short": "GBP/USD",
    "name": "GBPUSD",
    "src": [
@@ -148,31 +148,31 @@
    ]
   },
   "jpy": {
-   "head": "Yen Weakens to Multi-Month Highs",
-   "plain": "The Japanese yen continues to underperform as the US dollar stretches higher in thin holiday trading. Persistent interest rate pressure is keeping the pressure firmly on Tokyo.",
+   "head": "Yen Underperforms As Dollar Rallies",
+   "plain": "The Japanese yen continues to underperform as the dollar surges to multi-month highs. Rate gaps and ongoing intervention risks keep the pressure firmly on Tokyo.",
    "bias": -0.7,
-   "tag": "Leaning bearish",
+   "tag": "Bearish Yen",
    "pts": [
     [
+     "📈",
+     "Four-Month Highs",
+     "The dollar-yen rate climbs higher as a breakout rally tests new boundaries."
+    ],
+    [
      "💴",
-     "Weak yen",
-     "The Japanese yen is sliding as the dollar continues its strong upward march."
+     "Yen Weakness",
+     "The Japanese yen continues to underperform heavily during thin holiday trading conditions."
     ],
     [
-     "🇯🇵",
-     "Tokyo's patience",
-     "The ongoing currency drop is testing the patience of Japanese financial authorities."
-    ],
-    [
-     "📅",
-     "FOMC minutes",
-     "US central bank data will dictate if the dollar rally has more room to run."
+     "⚠️",
+     "Intervention Risk",
+     "Persistently weak currency levels continue to test official patience in Tokyo."
     ]
    ],
-   "watch": "2026-12-30 14:00 USD FOMC Meeting Minutes",
-   "plan": "Respect the strong dollar trend while watching for sudden intervention warnings.",
-   "explain": "The yen is the money used in Japan. It is currently losing value against the US dollar, which means you need more yen to buy a single dollar. When a currency drops too fast, government officials sometimes step in to try and support it.",
-   "ai_at": "2026-12-29T20:28:55.201523+00:00",
+   "watch": "USD FOMC Meeting Minutes",
+   "plan": "Respect the strong overarching trend while staying alert for sudden currency intervention warnings.",
+   "explain": "This pair tracks how many Japanese yen it takes to buy one US dollar. Because US interest rates are much higher than Japan's, investors often sell yen to buy dollars. This dynamic pushes the dollar higher and leaves the yen under constant downward pressure.",
+   "ai_at": "2026-12-29T21:43:57.119039+00:00",
    "short": "USD/JPY",
    "name": "USDJPY",
    "src": [
@@ -185,88 +185,88 @@
      "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTJtcXBVTG1JblplREkwSlpESTNiazJHOFpNRUg0X2FzTVpTRWgwUEkxTjF4bm9INl85TWRFQUJhLVJTdER4X0RMUXdnV09Gd2dQVUtDaU5UamlsNHd3WFRfaEFHX3l6emYtZl83T2lkOWk2dGtHdnhVWWVIYnFyanlhNUtPb0d1NWh2NHM0eG5mM3pSN2hkOWpWX00zdW1MdERB?oc=5"
     ],
     [
-     "TradingView",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS19TX2NMWGVEQU1XSl9tQ2tfN25LYjhQOWxLT09QampJNTJIWWUwaFRFdi1HbGtBdEx6NDBqcmdoMXZBT09EQ2JIZDFhZ0FvVHN0WnktRTlvcC03bnR0SU1aZjRiWmlKSG93eTRhdlZFU0lGV21zc2t4czJPZFpWR0RCb2VJenJyVnZ1R3lNdW1ZLWU5aWRVZjVXQVI1Z2JBc0E0UDhfeEg?oc=5"
+     "TradingNEWS",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTEljWEs1U21uZ09HYlpLRk00ZW94M0d6WnRhVjJsZno1UTkyRXhWZzFSaFo0R1JPVzdBUG03d2RaZENiWGpmOVJJd0hRaXBBTGxROU5wNnZMNF9icWFJTjhFZDlPTDVoa0J2Q2ViekdBdHZtYXl1d05yaGNXT01fU1pPMkR5WU5qb3ctakdZdG1ZZFU5WnJweDVQTzdKSVZZTUR4LVQyZEVlMDZDbFQ5VXNCVWZhREhocXN4VjNveFhseGNnYXduZUszN0w2RnJvUVE?oc=5"
     ],
     [
-     "FXStreet",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOek85S3dKZjFaSnc0UU1SX0pyc09UOGtzT191Q0JZcVB5YjVjdkxiQXBCS3Z4SUM3dlJXRjlYaTFtTEJieVNNcXFjQm9vY3V1Mk5hZzMtdnZIYi1JbS10eVJwU2t3UjhMaG13dGpQMFVNWlg1cWwzdFR4Y2Vhb1pYdVBaN3VpSWt5MHNKS2RsbVJfbjl5T2FFUE0zd0N3YWZWOXNGSE9DOGlDd3lzWnJabTBlRmg?oc=5"
+     "TradingView",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS19TX2NMWGVEQU1XSl9tQ2tfN25LYjhQOWxLT09QampJNTJIWWUwaFRFdi1HbGtBdEx6NDBqcmdoMXZBT09EQ2JIZDFhZ0FvVHN0WnktRTlvcC03bnR0SU1aZjRiWmlKSG93eTRhdlZFU0lGV21zc2t4czJPZFpWR0RCb2VJenJyVnZ1R3lNdW1ZLWU5aWRVZjVXQVI1Z2JBc0E0UDhfeEg?oc=5"
     ]
    ]
   },
   "oil": {
-   "head": "Oil Jumps on Supply Worries",
-   "plain": "Crude oil prices are holding firm near recent highs as renewed tanker attacks in the Strait of Hormuz revive global supply concerns. Traders are balancing these immediate security fears against longer-term demand forecasts.",
+   "head": "Oil Rebounds On Supply Fears",
+   "plain": "Crude oil prices are holding strong near elevated levels following tanker attacks in the Gulf. Renewed geopolitical tensions continue to override longer-term cheaper forecasts.",
    "bias": 0.6,
-   "tag": "Leaning bullish",
+   "tag": "Leaning Bullish",
    "pts": [
     [
      "🛢️",
-     "Supply fears",
-     "Recent Middle East tanker attacks have immediately revived global supply worries."
+     "Supply Concerns",
+     "Attacks on tankers in the Strait of Hormuz have rapidly renewed global supply fears."
     ],
     [
      "📈",
-     "Firm prices",
-     "Crude oil is holding onto solid gains despite longer-term predictions of cheaper oil."
+     "Prices Rebound",
+     "Crude prices hold steady near high marks as market participants react to headlines."
     ],
     [
-     "📅",
-     "Market updates",
-     "Traders are tracking geopolitical headlines alongside scheduled US economic data."
+     "⚠️",
+     "Conflicting Outlooks",
+     "While some long-term forecasts predict lower prices ahead, immediate risks drive the current bounce."
     ]
    ],
-   "watch": "2026-12-30 14:00 USD FOMC Meeting Minutes",
-   "plan": "Stay alert to sudden geopolitical news headlines that can spark rapid price spikes.",
-   "explain": "Oil is a vital energy resource that powers cars, planes, and factories around the world. When safety issues happen in major shipping areas like the Middle East, the price of oil usually goes up because people worry about getting enough supplies.",
-   "ai_at": "2026-12-29T20:28:55.201523+00:00",
+   "watch": "USD FOMC Meeting Minutes",
+   "plan": "Watch headline news regarding geopolitical events carefully before entering directional positions.",
+   "explain": "Oil prices are heavily influenced by global supply and demand, as well as political conflicts in major shipping regions. Even if long-term forecasts suggest prices could eventually drop, sudden attacks on oil tankers cause immediate supply worries that push prices up in the short term.",
+   "ai_at": "2026-12-29T21:43:57.119039+00:00",
    "short": "Oil",
    "name": "USOIL",
    "src": [
     [
-     "Reuters",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
-    ],
-    [
      "EnergyNow.com",
      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5"
+    ],
+    [
+     "Reuters",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
     ],
     [
      "globaloilshock.com",
      "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tNXBMTlAyY01OeTJ2X0JBb091eWZyclc3dVdSYTFtWUtTc2g3SERfMlZTMS1Wbk4yakFNeHdUc3dxQVBkVi00a3NlVmFWRG45eUVrT1BCcFQ?oc=5"
     ],
     [
-     "CNBC",
-     "https://news.google.com/rss/articles/CBMieEFVX3lxTE53cUZMM1NLejBnVWpRQjUyMGVWZFhQTjlQTDlqSktvV0xlb2VLNEdqZ3Y0Q0Zmd3hyaFIydWV3MjM1UTFOMGI4NzVUcGNjOVBWaHNOOHBTR080ZmdnUEJnWHotUm1Cam1xaERwSTB5QkNtekVfZ0xpQ9IBfkFVX3lxTE5kNEdHVmlXdFB1dGNnTXhiNmFYd1FZeVBBbGE0bkpDQmRrT0FISkpQRUh4TlVQb2lfUmNibnVEZEhhRGJJMjFCc1o4ZWdpdmRfU2J4REJ4dml3ZHVYLVNvczRyV0xWZWExMEYwcDdNX1F3UmNiRWNMTm9aOXpIUQ?oc=5"
+     "NDTV Profit",
+     "https://news.google.com/rss/articles/CBMinwJBVV95cUxONk5tWnpNTkJDSUY3alFJUjhldEtIZWI4Q2xnM19hU3RJSm5FRU9EQnpSMkNrSmU3UE9kTFNWa0U0RHhEb29YMVhkZjlMdktJMTRnbDN6eVE5VThJV3VNZE52Z3NJb2pfbHhTSkZzZXBNbnZCZGZtQmhrdUIzeF9sNlJVVnFDeFpadEVya1JCSGdPc1cwM1FzRDExTWI0bkw5bF9GT2RKQ3FNRU1LYTlxblFabVliZy1KTjNYallzeFRDdmJJZkJZWFpUUkg2N0FFZ2tVdmFFWWZ6RnVPOTRGWTIwTmdRVFItdlFRTjRRaFFGQkVqc0ZqMmpkeV9BQi1BSUZ1M2hWdURYNmxxRE5BbEI3dEk0MTlFSmVQanozb9IBpwJBVV95cUxQMTQyZDZMcTFtTG02X3VVQVBST2RXQzVBWDRFWVlyRU9GYU93d2ZicVlwcERZeUFkRnRrZ0YxQ2U5dVFvNGVVYm5SN0dDQ1JBandWWlpyN1lLLTdLRUpaUll6Y0FTSXBERnB5bzlEekp3SThLZWl1ZEw0eDBwMjVJVzVXUVNuRVBTaEVWWG5Kd1dQNG16Wm1OVWM1enQzOFByOFp0WGluUEswWFo2ampKY1dCd04wOUhYRW1aTThDZ3hiMDRES3BnVldtY25iUWJ6eW55VW1fYzlSbFpNTWdURnJSc1hHQS1DY2Y2T2I4ay11d0RFOW13Vk1sVkI4TWpwdGRxeW5wX2U0aTdaRHk0S2lEMWZsT25ZQndIU19wSzFHMDB2azlZ?oc=5"
     ]
    ]
   },
   "nifty": {
-   "head": "Nifty Slips on Geopolitical Worries",
-   "plain": "Indian stock markets finished lower as rising geopolitical worries and weakness in banking stocks weighed on the indexes. The Nifty 50 slipped below key technical levels as sellers took control.",
-   "bias": -0.6,
-   "tag": "Leaning cautious",
+   "head": "Indian Markets Slip On Worries",
+   "plain": "Indian benchmark indices finished lower as banking and real estate stocks weighed on performance. Rising geopolitical worries and selling pressure pushed the Nifty index down.",
+   "bias": -0.5,
+   "tag": "Leaning Bearish",
    "pts": [
     [
      "📉",
-     "Index drop",
-     "The Nifty 50 index fell into the red as selling pressure picked up speed."
+     "Indices Finish Lower",
+     "The Nifty 50 and Sensex both traded in the red amid broad selling pressure."
     ],
     [
      "🏦",
-     "Banking drag",
-     "Banking and real estate stocks were among the biggest weights on the broader market."
+     "Sector Weight",
+     "Banking and real estate stocks played a major role in dragging down the overall market."
     ],
     [
      "⚠️",
-     "Key levels",
-     "A break below recent technical levels could trigger further near-term selling."
+     "Geopolitical Worries",
+     "Rising global concerns and external factors continue to drive bulls away from local equities."
     ]
    ],
-   "watch": "2026-12-30 Nifty Technical Support Levels",
-   "plan": "Protect open positions and watch key support levels for any signs of a turnaround.",
-   "explain": "The Nifty is a stock market index that tracks the top 50 companies in India. When the index falls, it means the overall value of those major companies is dropping. Investors often sell stocks when they feel nervous about global news or local economic sectors.",
-   "ai_at": "2026-12-29T20:28:55.201523+00:00",
+   "watch": "Domestic and Global Market Cues",
+   "plan": "Look out for key technical support levels to see if selling momentum slows down.",
+   "explain": "The Nifty 50 is an index representing fifty of the largest companies trading on the Indian stock exchange. When major sectors like banking struggle or external global worries rise, the entire index tends to fall. Investors monitor these daily movements to gauge overall market health.",
+   "ai_at": "2026-12-29T21:43:57.119039+00:00",
    "short": "Nifty",
    "name": "NIFTY",
    "src": [
