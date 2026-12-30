@@ -1,5 +1,5 @@
 {
- "updated": "30 Dec 2026 04:55 UTC",
+ "updated": "30 Dec 2026 13:40 UTC",
  "ai": {
   "ok": true,
   "model": "gemini-flash-lite-latest",
@@ -8,178 +8,174 @@
  "items": {
   "gold": {
    "head": "Gold Faces Pullback Pressure",
-   "plain": "Gold prices are seeing a profit-taking pullback and face a potential deeper correction. Bears are currently staying in control as the market looks ahead to upcoming central bank minutes.",
+   "plain": "Gold prices are pulling back as the US dollar gains strength and traders take profits ahead of the upcoming FOMC meeting minutes. Prices face potential retest levels if moving averages fail to hold recent rebounds.",
    "bias": -0.6,
-   "tag": "Bears in control",
+   "tag": "Leaning cautious",
    "pts": [
     [
      "📉",
-     "Profit-Taking",
-     "Gold is seeing a pullback as traders lock in gains."
+     "Dollar Strength",
+     "A stronger US dollar puts heavy pressure on dollar-priced commodities like gold."
     ],
     [
-     "⚠️",
-     "Wedge Breakdown",
-     "A technical breakdown threatens a deeper correction for the metal."
+     "💰",
+     "Profit Taking",
+     "Traders are locking in profits ahead of the key FOMC meeting minutes release."
     ],
     [
-     "🏛️",
-     "FOMC Focus",
-     "Traders are watching the upcoming Federal Reserve meeting minutes for clues."
+     "📊",
+     "Key Retest Levels",
+     "Technical charts show risks of testing lower support levels if moving averages reject rebounds."
     ]
    ],
-   "watch": "FOMC Meeting Minutes",
-   "plan": "Wait for clear signs of stabilization before considering long positions.",
-   "explain": "Gold is a precious metal that people often buy as a safe investment during uncertain times. Right now, prices are slipping because some traders are selling to lock in their profits. This downward pressure means sellers currently have the upper hand in the market.",
-   "ai_at": "2026-12-30T04:55:36.993398+00:00",
+   "watch": "2026-12-30 14:00 USD FOMC Meeting Minutes",
+   "plan": "Wait for clear support signals before considering any new positions in gold.",
+   "explain": "Gold is a popular precious metal that often moves in the opposite direction of the US dollar. When the dollar gets stronger, it usually costs more foreign currency to buy gold, which can push prices down. Traders also like to take money off the table before big economic news comes out. This educational overview helps you see how currency strength impacts commodity prices.",
+   "ai_at": "2026-12-30T13:40:12.201890+00:00",
    "short": "Gold",
    "name": "XAUUSD",
    "src": [
-    [
-     "FXStreet",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUjV1RjFZZkNMM2x3M21UNFQycFpmZWMxYTZUTzFMUXJBMGdCWlVMUkRoNURwckpUVTdRTmRUN0J2UmdnenFxVGY2aWtQMzhlLXVSa0xUeldCNFZyUVZHdHc3ZE1LNXFIT0RTTGs4aXpIT1pieTFSTzJNRHFlTkI2ZlJObXY1NWhIeWZtdEJWTUtNT2tOOEN2eVVtNzBhemQ4QTFpTEhSb0RLdmRpdGhrcVk1bk1nU1dOcXpZUjhpYlhHYl9q?oc=5"
-    ],
     [
      "FXEmpire",
      "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2ZLNzdqOUdyRUk5dmpUc1NRZ21ORHRzTnFsbThhWUktbHZSOEE1b2Y3NkhYNkU0eHBWZEhYdGxtMDVqT21IeEJRSXg0WlNzX2wxUlR1U1V4enVCWkJoN3V5dUdDVlhxQVc3M2haMU53XzFmTVZpaTJ6ci0zbDFhcG9URkl6VlRUUnNIcW1hY0RXTUdoRF82RkZyVnI2R0N1MjlPanNxWlFGNVVaeUdjSUlWMUpRTUVfRDZEUGdtYw?oc=5"
     ],
     [
-     "www.stonex.com",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcTZkMzlDQXpIRFpRQU5Sbm1xYTRhQTBBZlgwZlJPZHhnbU9GYzZ0QllDdFZsU3N4eng1NmdrcjNXRlFOVElvUDgzdjhBNHZtcWMwSWlZRW9vLVhaNzhGaS1LOXBieHpsQmtRUVl6T2kzYnV5alFJQlUtWmJTeUZZLWgyM2ZkQTBxZ0c1c2dIRXdTVkg5TzRIbzBQSmN0SjV6WUo5WVF3?oc=5"
+     "Mitrade",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOW9BSm8wQ2I0aWdkMGJVbjFSUTI5RU54NFEwZTBZdDNLdXJyMHpBS3FyZkIxeENEcVZEUTNqTjBKMkZSczh1Uy1lejBGRHptcWhXaFNKWHpMeGtvRDR3eUhCVVdIMm5LTTdnU0R5VTVKd3ljS1owTFBCcGJxYVAtaTJZXzEyeHBMdm1od0draEZxejRvSXZR?oc=5"
     ],
     [
-     "TradingNEWS",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRk5VOVpFSWQ2ZkJ0eHdxd0lOcG9WeHUzU19vd2NFay1EZF9HcHotZlp1NVdyRkV2M3N0ZXpTVk9qUHZ4Y1NOMDhvZVliMHhZenBLZzRUNDJtWlJyYjNqMGcwM3dZRld5blpjMC01RWRLRXVVRVBSc3NUNUlFU2VqYVZaSmxnVVJIMEpyX085ZWZrR2hFel9KOFhtMU5HZVVITzVMbDhmTXRUcVRyTnlkd0R4TnVTd2tkdEJ2NEZ1QndfTGM?oc=5"
+     "Brave New Coin",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHdWVkxhT0dES2swQ0MyZHBWWWVKbWVkNXVVY0xKYm9Rc0xXdktXZEtPaHJ0QTM5OWE1NzRfcHNBWldSTlA0ZzJzZjdfNkJDazFKcktQeW11WFdCMFEtclliMmJPUVRHZ1JwR0d4Rm5jTk10WVlfdjIyLXhWTDdTZVc1cGpSQVZYZHRzNmtwLThFZjVGX2xDekZSUl9CSHRBMzY4N0dtLXRTajF4NEpPVUZn?oc=5"
+    ],
+    [
+     "FXStreet",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUjV1RjFZZkNMM2x3M21UNFQycFpmZWMxYTZUTzFMUXJBMGdCWlVMUkRoNURwckpUVTdRTmRUN0J2UmdnenFxVGY2aWtQMzhlLXVSa0xUeldCNFZyUVZHdHc3ZE1LNXFIT0RTTGs4aXpIT1pieTFSTzJNRHFlTkI2ZlJObXY1NWhIeWZtdEJWTUtNT2tOOEN2eVVtNzBhemQ4QTFpTEhSb0RLdmRpdGhrcVk1bk1nU1dOcXpZUjhpYlhHYl9q?oc=5"
     ]
    ]
   },
   "eur": {
-   "head": "Euro Nears Multi-Month Lows",
-   "plain": "The euro remains capped and nears a fresh multi-month low as the US dollar reigns supreme. European Central Bank pause talk and ongoing yield gaps continue to pressure the shared currency.",
-   "bias": -0.7,
-   "tag": "King Dollar reigns",
+   "head": "Euro Slides Against Strong Dollar",
+   "plain": "The euro is extending its downfall toward lower support levels as the US dollar continues to rally on rate expectations. Meanwhile, traders are also keeping an eye on potential European Central Bank moves.",
+   "bias": -0.6,
+   "tag": "Leaning bearish",
    "pts": [
     [
-     "💶",
-     "Capped Gains",
-     "The euro continues to struggle and remains capped below resistance."
+     "📉",
+     "Extended Downfall",
+     "The euro has suffered multiple weeks of losses as selling pressure continues."
     ],
     [
-     "📉",
-     "Low Defense",
-     "The currency is defending multi-month lows amid strong dollar dominance."
+     "💵",
+     "Greenback Rally",
+     "Strong US dollar buying driven by rate expectations weighs heavily on the currency pair."
     ],
     [
      "🏦",
-     "ECB Talk",
-     "Central bank policy discussions are actively influencing the euro's direction."
+     "Central Bank Focus",
+     "Traders are watching potential future rate decisions from both the ECB and the Fed."
     ]
    ],
-   "watch": "FOMC Meeting Minutes",
-   "plan": "Keep an eye on key support levels for any signs of a breakdown or relief bounce.",
-   "explain": "The euro is the official currency used by countries in Europe. It is currently losing value compared to the US dollar, which is exceptionally strong right now. When a currency is capped, it means it is struggling to rise past a certain price ceiling.",
-   "ai_at": "2026-12-30T04:55:36.993398+00:00",
+   "watch": "2026-12-30 14:00 USD FOMC Meeting Minutes",
+   "plan": "Watch major support zones closely and avoid chasing sharp downward moves without confirmation.",
+   "explain": "The EUR/USD pair measures the value of the euro against the US dollar. When the US economy looks strong or interest rate expectations favor the dollar, the euro often drops in value. This educational card shows how currency pairs react to differing economic strength between regions. Always remember that past performance does not guarantee future results.",
+   "ai_at": "2026-12-30T13:40:12.201890+00:00",
    "short": "EUR/USD",
    "name": "EURUSD",
    "src": [
+    [
+     "Forex.com",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHY5UnVlYWtNOW9zNFJ2bjNCWU5NSGR3LUVoSGZOOXN6QWFhVjNvcmt0ZDZES3NiTTA2OGp4TkZwTW9LMUVib0s5RFR1eWhxN201S1k1X3NDbEtUblZueTJLRmdqZ25lYk9wVDBxSmI4Y25vOFFlSEluTjllZVZZeUJTX0RUV2ZLenVkNk1Hc3pkdkV6R3lUTDZsbkhYR0hxRDJKcV9Vdy12azM3cUZnLVZ1b1ZOSE5ZZWUyTU9R?oc=5"
+    ],
+    [
+     "FXStreet",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV1daaHZTY3FVM3hxcVktNUl0TTdOc211NjBVVVFSaS04ZWoxNmR2dXFiaWtwWktlNUd0SjF1TDF4VTV3dDVzQzgyckZKWkZIVC00VjdVMnUyUkR4bjVDRjRWcDNUOUxKaW9uSzBFcEhzN1lTX3owU1FyQTFLQ0xvOVZCYVdVaHp0N2xJOGc4QTFVbkNlUTRCd3FjTmQ?oc=5"
+    ],
     [
      "www.stonex.com",
      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVRraG9FQkJOSENyZlFuX2kwZ2FVWGFRWFlIWW1KbGtyM1Y4TWdJYlJtOGx3bGJZcFlMQVJJVHc5dmZUcW9MT0FxNG00SUpBemxJVU1PYzhNMklUY256MEdFTjBveTBfQW9wOTB3QlJHQzNUcU0zcG1FSGxUa29FanRuMjBaQ2RzMlZ5SFNlVHVJcjRacGQzcg?oc=5"
     ],
     [
-     "Forex.com",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNi1rZ0tOWXVCdkVHNVNJa1VaRDJNR3F1cmtXTms1V0VNOEpVN2dpbTYtWE5Ca05TU2tBZXVUamx3UE5QVlVxaFBGWjdQUlEtQVBkanlra1pORXpBc1UxWC1jbTBhN3FsS0pEc3J5cGhMdHRGQ0stY0kxdUpEY0RIWTMtV1pJSU1MclFQdTRma2JteG9NX1VR?oc=5"
-    ],
-    [
-     "FXStreet",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanc3UURPRzctZExSaExtZ0ZwUzJEVlVPSlU0eE14V09iQUw0b19pVjRVMy1jZm9JXzR1WUpLdG81Y3JWTUF5Vmo5SVNVbkcxTHJGcUZJWi1EdHRCZndDMTZZSlJKRnk0bmhQZDFENkszMC0yOUlWQU5zVXJvWHJBV3loc1cyckFvMWpOdlRWa241X3lnSmVGSFExTENxVGg5R0FiZFF0b1Jaa2Z3ekpZ?oc=5"
-    ],
-    [
-     "TradingNEWS",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYVU0OXFuZnR4Nm04X0dsRnBpYlJlN3ZROUJfRFJZNVpfck1mZmJ4THFKWDR0eUFIX3RvZEdjUDBORHVSYWJSWjh6S19VelFuNHNqalpEZURmTXh2dUZLdjAyaFZWMDA1Q1gwSkF6a29yc1VHTnVDMndKVGRaQVlLTVNQSmtTMWlxd0FHWWRvTjkxeHlCWGdtMHlldDM5U0RSWkdzSHI0NlBXWUU2aDFXbW80RzgzQnQwdVEtODNlUkxOMDBk?oc=5"
+     "Pound Sterling Live",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUpGVEwxdnhNVTFDNDZXNjJtZWlWeVJaN1JPQkN3NHUxRmRNcmJwX1Y2dnRPaEtRWklrcVg0VGVrMVJ2RkptUWlnN0h0UmI1UEJWdlpJeTBzY2FwTnNDaElsSmVNbk9fMW9JaF9veFpMTXJ1N1NrTGdJWnpsQU9zVDM4SXdPNGh0YlF4SEtSV2VfNHFvVzZ6SEdQSldhdVY4bnhTQw?oc=5"
     ]
    ]
   },
   "gbp": {
-   "head": "Pound Holds Near Lows",
-   "plain": "The British pound is holding near multi-month lows as rate-hike bets keep the market range-bound. Traders are weighing domestic yields against ongoing strength in the US dollar.",
+   "head": "Pound Trades Under Mild Pressure",
+   "plain": "The British pound is trading with mild losses near key support levels as a resurgent greenback weighs on the currency. Weak domestic housing data is also adding extra pressure to the pound.",
    "bias": -0.5,
-   "tag": "Range-bound pressure",
+   "tag": "Leaning cautious",
    "pts": [
     [
-     "💷",
-     "Holding Lows",
-     "The pound is trading near its recent multi-month lows."
+     "📉",
+     "Mild Losses",
+     "The pound is holding near lower levels as selling pressure persists into the year-end."
     ],
     [
-     "⚖️",
-     "Rate Bets",
-     "Bank of England and Federal Reserve rate expectations are keeping the market steady."
+     "🏠",
+     "Weak Housing Data",
+     "Soft domestic economic reports from the UK add extra weight to the currency."
     ],
     [
-     "🌐",
-     "Dollar Strength",
-     "Broad US dollar strength is making it hard for the pound to advance."
+     "💵",
+     "Greenback Rally",
+     "A broader US dollar rally continues to cap upside potential for the pair."
     ]
    ],
-   "watch": "FOMC Meeting Minutes",
-   "plan": "Trade carefully within the established range until a clear breakout occurs.",
-   "explain": "The pound is the currency used in the United Kingdom. It is currently stuck in a tight trading range because investors are unsure about future interest rate changes. When a currency is range-bound, it bounces back and forth between two predictable price limits.",
-   "ai_at": "2026-12-30T04:55:36.993398+00:00",
+   "watch": "2026-12-30 14:00 USD FOMC Meeting Minutes",
+   "plan": "Keep risk tightly managed while monitoring key technical support levels.",
+   "explain": "The British pound represents the currency of the UK, and its exchange rate against the dollar changes based on economic health. When local data like housing reports come in weak, it can make investors less confident in that currency. This card is purely for learning how economic data and currency strength interact.",
+   "ai_at": "2026-12-30T13:40:12.201890+00:00",
    "short": "GBP/USD",
    "name": "GBPUSD",
    "src": [
     [
-     "Robinhood",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXlGaTZXaEUyd3gzRVNyTVlYNVl4QTl1UDE5T0dmdWFvMGR6dFdDN0pXNzdXeGpWbVZTejN4TDJ3SjVLcnlxYnAxcWE5SG9YclkyNnZUYVZ4Z0RPU1hHNzR0dFRnejV6TXdLZTltQkxHRGVNRlVodVNOd09idkx4STNRZjFFWUdxSFV4MEU1NS14Q2xpN3RjSEV6MU5tNEE?oc=5"
+     "www.stonex.com",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSktNb1J0SHg5bFpmTUhDdGM0OGtsY1M4d3lBMnFiempENGJlNnl3QTdSZkhvMnlENW1kTGVhQU5PWHZfSXVSOFBhYmtGZXZFSE5uekYwSklGeDVHaEtMREdiN0kzUEYtd1BGY1M1Vlk1YWg3eWZwQUxwaGZMbC1TNjR3MFhkcV8yLWJoOG1vLW1sZ3ZpQnpVck04OA?oc=5"
     ],
     [
      "FXStreet",
      "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRHFaLWdzZXlLa2NQb1BKZW5ia1RoSHdmNU9TU2dyUndfYi1hNzFFUV8tZXNKdjQtcGoxUzFYNXNtblVMNmhJMnJHRU44b2ZJZVUyUkJmYmlPTEhXUEgtcGNneVZtVlh1OUYzVlJxd1lsQ09jVWJRMXVkRU5pYXBCTldRLXBTRVF4ZGlsTF92Z2Jwcl9qREF4Z0xaVDRjWGFVNGtma0tyb0Y1ekdWQUgzcG5NZWE0bnoxYTNOcQ?oc=5"
     ],
     [
-     "www.stonex.com",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSktNb1J0SHg5bFpmTUhDdGM0OGtsY1M4d3lBMnFiempENGJlNnl3QTdSZkhvMnlENW1kTGVhQU5PWHZfSXVSOFBhYmtGZXZFSE5uekYwSklGeDVHaEtMREdiN0kzUEYtd1BGY1M1Vlk1YWg3eWZwQUxwaGZMbC1TNjR3MFhkcV8yLWJoOG1vLW1sZ3ZpQnpVck04OA?oc=5"
+     "Robinhood",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXlGaTZXaEUyd3gzRVNyTVlYNVl4QTl1UDE5T0dmdWFvMGR6dFdDN0pXNzdXeGpWbVZTejN4TDJ3SjVLcnlxYnAxcWE5SG9YclkyNnZUYVZ4Z0RPU1hHNzR0dFRnejV6TXdLZTltQkxHRGVNRlVodVNOd09idkx4STNRZjFFWUdxSFV4MEU1NS14Q2xpN3RjSEV6MU5tNEE?oc=5"
     ],
     [
-     "TradingNEWS",
-     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNem9FNWdDclhGV28temFqNWl2dkJXb0FTOG92VXVaRGZsLUNVNnpsNG13bTlUcjROQ1dJTF80UmhJaXFYeFF2SkR5TE14cGZDOEpobWF3MjdqeXhGU0NranZwUlYxNkJCNnFJbUdYSGJ6b1Q1bHFBT29TcGtfQVd2SWJSN2hWS1I0N3dZaEFUWE4xYXJ1UG1VSVZMb2xFVDBFNW9Ka0NhRENxLVl0dlFTN3huMG5CSEE5NHR0SW83M01kS2FRMC1idA?oc=5"
+     "Pound Sterling Live",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0FwLTBxWkdWMUZ1czVBaURob0l4S21XNGdxUUV6ajduNV82dUlZR3VsQjJsczhuQUJ3bUJRdHRhSTRHNkQ2bXNFRU1acUllWnhZekVBeXl3aFVkbm01RVF5QU9uWUlwOERzX1dmYlRVWTRQdlpHekhvRmFkZVg2SzI1dFBGclhGdXg4MDZ5QzNUNzA2akxXWFNKLTJyaDRZSGJ2MzJwWTBsOW95S2VmcW5pRHozTms?oc=5"
     ]
    ]
   },
   "jpy": {
-   "head": "Yen Slips to Multi-Month Highs",
-   "plain": "The US dollar continues to rally against the Japanese yen, pushing it toward four-month highs. Intervention risks and rate gaps are keeping heavy pressure on the underperforming yen.",
-   "bias": -0.7,
-   "tag": "Yen under pressure",
+   "head": "Dollar Holds Strength Against Yen",
+   "plain": "The US dollar continues to hold key strength against the Japanese yen amid ongoing rate gap expectations. Traders are also keeping a close eye on potential intervention risks around higher resistance zones.",
+   "bias": 0.6,
+   "tag": "Leaning bullish",
    "pts": [
     [
-     "💴",
-     "Yen Weakness",
-     "The Japanese yen continues to underperform against a strong US dollar."
-    ],
-    [
      "📈",
-     "Rally Extends",
-     "The dollar-yen pair is extending its gains into multi-month highs."
+     "Impulsive Rally",
+     "The dollar-yen pair shows strong upward momentum backed by interest rate gaps."
     ],
     [
-     "🚨",
+     "🎯",
+     "Resistance Zones",
+     "Price action is focusing closely on upper target zones and potential resistance."
+    ],
+    [
+     "⚠️",
      "Intervention Risk",
-     "Traders are watching closely for any official intervention from Tokyo."
+     "Traders remain alert to possible official currency intervention when levels get too high."
     ]
    ],
-   "watch": "FOMC Meeting Minutes",
-   "plan": "Respect the strong upward trend while staying alert for sudden currency intervention warnings.",
-   "explain": "The Japanese yen is the currency of Japan. It is currently losing value against the US dollar, meaning it takes more yen to buy a single dollar. Central banks sometimes step in to defend their currency if it falls too fast, which is a risk traders watch out for.",
-   "ai_at": "2026-12-30T04:55:36.993398+00:00",
+   "watch": "2026-12-30 14:00 USD FOMC Meeting Minutes",
+   "plan": "Respect key technical resistance zones and watch out for sudden volatility from potential interventions.",
+   "explain": "This pair tracks how many Japanese yen it takes to buy one US dollar. When US interest rates are higher than Japanese rates, investors often prefer holding dollars, pushing the pair higher. Governments sometimes step in if currency moves become too extreme, which is known as intervention. This is educational content to help you understand global currency dynamics.",
+   "ai_at": "2026-12-30T13:40:12.201890+00:00",
    "short": "USD/JPY",
    "name": "USDJPY",
    "src": [
-    [
-     "www.stonex.com",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcGJwMXR0TmVfUzJPU2Y3Q05pR2Q1eUhMRUZwc0U5VnhBcDJkZGM3X3ljVnFJVzV0ZUlkcVlKYy04TV9RM0pHaUMteEh5Q24weFRYckhsZWdXNzRtektmQ0c5STU0TU9CVmFjV1dSTXA0QWxGR1FJMTFvNC15d2JRYjBjRVRpR0d1QkJIMFZNaFU5R2FHVjZONHhCdFFHODcxLTNKWmFDSkctVnNqUEIwMVN3eWVpX2c5YVpteG1sZFhrNlJTTEY1NldYY3FrcWs?oc=5"
-    ],
     [
      "Forex.com",
      "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTJtcXBVTG1JblplREkwSlpESTNiazJHOFpNRUg0X2FzTVpTRWgwUEkxTjF4bm9INl85TWRFQUJhLVJTdER4X0RMUXdnV09Gd2dQVUtDaU5UamlsNHd3WFRfaEFHX3l6emYtZl83T2lkOWk2dGtHdnhVWWVIYnFyanlhNUtPb0d1NWh2NHM0eG5mM3pSN2hkOWpWX00zdW1MdERB?oc=5"
@@ -190,101 +186,105 @@
     ],
     [
      "FXStreet",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOek85S3dKZjFaSnc0UU1SX0pyc09UOGtzT191Q0JZcVB5YjVjdkxiQXBCS3Z4SUM3dlJXRjlYaTFtTEJieVNNcXFjQm9vY3V1Mk5hZzMtdnZIYi1JbS10eVJwU2t3UjhMaG13dGpQMFVNWlg1cWwzdFR4Y2Vhb1pYdVBaN3VpSWt5MHNKS2RsbVJfbjl5T2FFUE0zd0N3YWZWOXNGSE9DOGlDd3lzWnJabTBlRmg?oc=5"
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVWRMNVZKamJWSUpGN2U5TjBXSVYzc2NoNkplUEd3cGNUenZPNEZpcHZiaE1Xa05DNEg1VkdOZ0o0YXV3R0tXc1c5b3FyNVlOTkhFZ2l0VV9HZFN4ZTBNOHBfdDNKMGxmSjhMNWpMZkdNWVN3SzRLNTRDc1dBcHFPZndjblJCVG1MM3VTVmtnS04ta1FrdWZkR0FzeDhvdXhERnRKdDNoMG1GZEtyQzlJRVAxNDlMNWZHLThJ?oc=5"
+    ],
+    [
+     "Action Forex",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbEF5N0NxSDVTb1RtNl9TTlVEZUl1TUxTSnZ5Ym9UMTFxRlJnaHBFRWx1ZzRUa1lYN0U4WjhiZ2hLR1BvdklTVlNvTzJkRzVzNUVYYzBURFJocnJBUW9yMmtPUFNHLWJpejhjWjNNLWt2TUlEY0lUYms2a3FTeHpCX3lJYzJpQXpKc0YxcURld3VtMExuZm5rZHpqQQ?oc=5"
     ]
    ]
   },
   "oil": {
-   "head": "Oil Dips Amid Mixed Signals",
-   "plain": "Oil prices are slipping despite fresh Middle East tensions and tanker attacks. Analysts are weighing ongoing geopolitical risks against longer-term forecasts for lower prices.",
-   "bias": -0.4,
-   "tag": "Mixed signals",
+   "head": "Oil Prices Slip on Inventory Build",
+   "plain": "Crude oil prices fell more than two percent as surging US crude inventories outweighed ongoing Middle Eastern supply risks. Despite regional tensions, rising domestic stockpiles drove the recent selloff.",
+   "bias": -0.6,
+   "tag": "Leaning bearish",
    "pts": [
     [
      "🛢️",
-     "Price Dip",
-     "Crude oil prices are slipping despite ongoing supply tensions."
+     "Inventory Surge",
+     "A large build in US crude stockpiles creates heavy downward pressure on prices."
     ],
     [
-     "⚡",
-     "Geopolitical Risks",
-     "Ship attacks and Middle East conflicts are creating sudden market headlines."
+     "📉",
+     "Price Tumble",
+     "Both Brent and WTI crude fell notably as supply concerns outweighed geopolitical news."
     ],
     [
-     "🔮",
-     "Future Forecasts",
-     "Longer-term reports suggest lower average prices ahead in the coming year."
+     "🌍",
+     "Supply Risks",
+     "Despite Middle Eastern tensions and tanker alerts, ample supply inventories drove the market lower."
     ]
    ],
-   "watch": "President Trump Speaks",
-   "plan": "Monitor headlines closely for sudden geopolitical updates before entering trades.",
-   "explain": "Oil is a vital global commodity used for energy and fuel. Even though there are conflicts in the Middle East that usually make oil prices spike, prices are actually dipping because some forecasts predict lower demand later on. This creates a tug-of-war between scary headlines and economic predictions.",
-   "ai_at": "2026-12-30T04:55:36.993398+00:00",
+   "watch": "2026-12-30 14:00 USD FOMC Meeting Minutes",
+   "plan": "Monitor inventory reports and key support floors before planning any trades.",
+   "explain": "Oil prices are heavily driven by supply and demand basics. When US storage tanks fill up with more oil than expected, it signals an oversupply, which usually causes prices to drop. Even if there are scary headlines in the Middle East, physical inventory numbers often have an immediate impact on market direction. Use this simple overview to understand commodity market drivers.",
+   "ai_at": "2026-12-30T13:40:12.201890+00:00",
    "short": "Oil",
    "name": "USOIL",
    "src": [
+    [
+     "EnergyNow.com",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZDZSS0xQUUkyMUdmMzVRQ0JnQldtZV9BVVRVeWpnMVhDMzk3cjY5b0xiWFFPbFJwOEE2YU1PNjhiVW9EZHFYNEM1dGEtcEp6ME0wUlZNS2tnSXpPUUlnWTBxMFh3b2EwNFVfSEZvRmo2a1Y0TXdnRnAwQWdHdUFodFpnN3ZraGJhZ3JfcHV6UXM4NGJIbDB1REJEeldsaDF3MGtDSUxCYXZFbW1GVlJzNFlzakstVjFyVkR1dWlpRGhCS0JzaWZTaGN3?oc=5"
+    ],
     [
      "globaloilshock.com",
      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR24zZlNrT2pWWnlTajZwYnp0RUJBbjhwWnJybDNHVl9jLXBvSlAxOHNoRW5wbjlzc0ZlcngzUUprcVFSb1ZzQmtnTWstSUNMUmp2cmRjeFJ2VEkxMlpaR0RwOVFDbjJxaGxjX3NsU3RnbzVibUJrUjUxZlFicXRrNzJ5MmY?oc=5"
     ],
     [
-     "EnergyNow.com",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5"
+     "CMB News",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU2FpdUVJM2xSMHR5T0ZYV0lyZ0RkbGIzclhyY2o4aUVjclEwTTg0VTRsT0d6dG5MR0pMTml0bzVxTDd3WjNpYVU0WDlHbWstQlVzZHBRRFpTSGQyWU1ITXhDMmVleEx6TzMwcTNQWGh1SVBnWW1yX0txR3Q2TG5NbkVDSy10clVEeFExMmFxRVFWem5tbFBGMnlR?oc=5"
     ],
     [
-     "Reuters",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
-    ],
-    [
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMiogJBVV95cUxPb0xTTXpIVkJmZTJYeF9MaFdrSEJ0QXlsNzlfeVVkSHJ6MnJyYVYzOWo0X3NGWDROdENnbWlqekdZN08wdWFuQzBDSUl5TnJEOEZhZk1ZMjB2NW5FYW1HREh4YUFoMUswUjI3cFNNWEZIS3JhQnpiN21Sc09DbWhjUEtRVjV0QVRwWlRNQXF0N0Z5eTRBOW9vSk10enFKdVlVTTZSVkRubklkb1VHaUdQTWJTVDFLM0RMOGU2Zk5aSGw5TTExVzd3U2tFdmlCRDhLd0tnY3VMaGhxNFRlbTZ6NHVpYzVYbmJEY0x2aGJvVG9jOTlHRmEzbUI0M1Nra0V2X1NJQ21jNUpvengxblUta19xNlY4OGRGeWVMMkdCRFplQdIBpwJBVV95cUxNZzdBOHAwSGxpeW9FbGNDWkUyTDhLZE5KZUxqa3k4Z2VLQVh6aExPMFVfZ1N3bS12Qk4zMzdQOVZLd0dUemVHcnJHWFFNSlVtOHJBenBrWjk1TmRLVHM1X2FfeHhJMGJEeGhvMVdDX0h3U2syS2pTZHRpZEM2Y2Y1NDcwc1V2cHE4cGVUU25HSzRwczVXSE1xVERMeWVBbHc1YTFiQUtsSDQxNjZWeTVSWnVrRzUxdDJEYUFIMGtuNTZMbzAxWHRjV01mRTNpUkNoQzk1Yl9UUlMtTnFzMXlVUVFvNElYSUdhcGF3SVYzdEpjWmhmY29OQkNJMEtxNHNDZjdvNmhKTDRuZWx5ZWNHaUN4X2IwcTV1Y1huOHh3UUJDdFFKM1Vr?oc=5"
+     "grafa.com",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkl2dUhOSFVoTDNGX1FQcUItcmM0QnNnSW5UOXJ6SlIxbGxKTjdZRkNCQXhaZGhOUTFpYTBpQWxwMDlSaHJiUVBYQ1NWcmFiNDlFamFkZ2FxcG1nVElJTFdQZGJOQlJNVHJHeVg2SEl6NHl5aC1DNGhNcVE3MVZyZGF1V0NmN1BfekhMN1JNYTZxck5TTnNyNW4tZVBReUk?oc=5"
     ]
    ]
   },
   "nifty": {
-   "head": "Indian Markets See Volatility",
-   "plain": "The Nifty 50 and Sensex are experiencing choppy sessions with recent dips and sector-specific selling. Investors are reacting to global cues, banking pressures, and regional tech weakness.",
-   "bias": -0.3,
-   "tag": "Choppy action",
+   "head": "Indian Markets Face Year-End Slump",
+   "plain": "Indian benchmark indices like the Nifty 50 and Sensex suffered sharp losses, ending below key psychological levels. Sector performance was mixed as IT shares struggled while pharma stocks showed relative strength.",
+   "bias": -0.5,
+   "tag": "Leaning cautious",
    "pts": [
     [
      "📉",
-     "Market Slump",
-     "Indices recently dipped as banking and real estate stocks weighed on performance."
+     "Sharp Slump",
+     "Benchmark indices dropped significantly, dragging the Nifty 50 below key support levels."
     ],
     [
-     "🔄",
-     "Mixed Sentiment",
-     "Markets remain polarized with varying strength across different market sectors."
+     "💊",
+     "Sector Divergence",
+     "While pharmaceutical sectors showed resilience, information technology stocks faced heavy selling."
     ],
     [
-     "🌏",
-     "Asian Cues",
-     "Regional weakness and global tech concerns are impacting local sentiment."
+     "📊",
+     "Year-End Losses",
+     "The market stares at notable annual adjustments as investors reassess portfolios."
     ]
    ],
-   "watch": "Market Opening Cues",
-   "plan": "Watch crucial technical support levels to avoid getting caught in sudden selling pressure.",
-   "explain": "The Nifty is a stock index that tracks top companies in India. When the market is choppy, stock prices bounce around unpredictably rather than moving steadily in one direction. Investors watch these levels to see if buyers will step in to support the market or if selling will continue.",
-   "ai_at": "2026-12-30T04:55:36.993398+00:00",
+   "watch": "No major calendar events scheduled",
+   "plan": "Observe sector rotation closely and avoid aggressive buying during broad market pullbacks.",
+   "explain": "The Nifty 50 is a stock index representing fifty of the largest companies trading on the National Stock Exchange of India. When the overall market drops, it usually means investors are feeling cautious and selling off shares across various industries. Different sectors, like technology or healthcare, often move in opposite directions based on current trends. This educational card helps you learn how stock indexes reflect broader market sentiment.",
+   "ai_at": "2026-12-30T13:40:12.201890+00:00",
    "short": "Nifty",
    "name": "NIFTY",
    "src": [
-    [
-     "NDTV Profit",
-     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV1JtMnFRWTJoQkY3U3VJUnhBWWY1M2EwbEtxRXVCbmRCblZRVE9TZVFiNWZobnFRZU9UamNvTnZiVTVUbVJWc084d3h4THNKVnpjTXlucU9pMUxma3B0TVppRFY4WDJiTE5OUVNkVndscDNGb3N3VTBBVVhBakc1dXpxNTJSc0tHRy1KUVFCdjA4eS1DQng5VTV3enMtZWVTRDRQajVkRjhMelVxdlF4MjJCQXNsV3NRSC1DeFJyMlZROXpkRE9FdFZObGNHclhOLXNfSWdjNjVIV0ViZXdCeUhuMWgtUm4weXBUQ1REQ21IUWZpQm8wWFRoeS1sZ9IBhgJBVV95cUxPWnlYVEVPSmZjdEE2R0xnWHpBN3B3TUx3QVpqYTNZc2tvS1JNUUxKcTdYQ0dZMkF6eWwzTllwNFM5LW52ZEJxbnktWUd2NjkzWTBqQThwWG51WDRUSWNXUDlvRG1BZDZOcnFyQ1l5dzZqd19Xc0o5N2M3YWFST3AzMEticzY4Sy1OVS0yOEI4VWZzVmpIZ3NrSlBTb0ZSWFJyeUVOYVFwcWU4WElSVi1XS3gySUFIYVhfWmZyM0RScnZzV0dXMW5aSnQ5Y2h2eEpOeEl4cHpCblZUdTZMdlhNMGd2eTB2V1RKVVhPS2hQMjI2MnZwZzg2QVBwRGp5VGoyZklqN19R?oc=5"
-    ],
-    [
-     "Livemint",
-     "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUmZ4YXNUOWJpZHZLeVUxOG9VSEQ5cy02T3VjdC1HZ2ZYMVNENFY5V2IxSm8tUTR5MFVtSGlDbXM5RXI2czFaQUwxNVJiYnl0WFFFd0pHWi0zclM3X0w3X3BJenQ3SzZtSFB0bGxoZ0RkYUItVHVWUGQ3cXNYNDJsbF93elVFRTZsYTktaUYyNWdaZzUtaXFNQjNFclRtQmpxV2pLSDd4UTZTZWpaYXBRUG9wWFBjT2p4TGtid3FwVEg2REVFWnp4ZFRQeDdpVDVocTNaYXhZdkhpZThtb3VLRGpDYWtxaXh3SFlpaDhqWWVxX2lzbGdLbVZwTXJzc3ZYUFBSR9IBigJBVV95cUxQVXVTWVhIazVrSWFabVRfOXNrRk4xVDBqS0ZWenhBWm5ydV9GSzZsb2RKbEVJbkdnX0REbGVpaUNLVWdja2hET2wyRnhoT05ycGhFdWJ0U0owQXhzUDVVUFJGVHhMX1ZXQUFSTm0wRFE3WjNWcFlwalBOLWs3cER3dFg2ZzJuR0VNbGhoWThRbDRvY3F4S1hGdzQwbWJGalU2dU5BTUFpdXA4NUZ4WmZ6WDM1MUNKcmctdnNGZENiNVR2dFRoNnhfT0Y4S0F2ZS1PUGtFUUpsd24xQWFIWHREYjNBOWJ1OFNvRVI5Q1U3dWdhSk5XY0duRXhMaVNPbUJLRHo2M1NZV0pUQQ?oc=5"
-    ],
     [
      "Kotak Neo",
      "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5"
     ],
     [
-     "INDIA New England News",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOak1RM2pvYTRCUWN0cVBHU0Q4QzJNa2J6YkRiYUJHMm5kb0hXWE0yYm5mc2tkTmFVVllhNHJ5YU5Rbi1GUjhDMjJiTERPSjYzUTY5UU44OTkxYjRIZmRqQTRSYVdNQUJqR19abUZSTER6MXJzbFFGWDFMMHZ0cGdEeUJRbm5JeHYzZUZKajVmWkpucngzX0JoeHAyU1ZiUVJqdEJiTFBqa1dZeUhGYmlz?oc=5"
+     "NDTV Profit",
+     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTXBBN0dOY2VOVnU2WlR6MkFnc3pZaHJ2Mkt0M0k4dkduczdweE1BUDRjOXROM2h4UjN1WGVxVXJrN25rcjRORW9IQ1paYkZZb21hR0RJOXBVX05wOVRHOF85Z2dJd3A4N1dIOUx0aWRJUUxmS1pvZTBDX1ZWcnRjUVpPM0FZRk5VZl9mT2MxeEVEUzg1RmN4aDJVbEJEWTNNWXBoZ1pLc1dBckdlYUFuTUhuSlRxMm0yZnl4UmFLU3NYWkhPOGQtVGNoN0ticGcwQWVqZDdkaUl4ak5IRWlZTE80WnVkY0ZULXFVRFpQMVhWWkxIcm5fMTlpaTE3QdIBhgJBVV95cUxQYWNfQlk0XzM3YWVZM1dkZnNDY2JmUk1QNmdnM083WVdjVFVVMVk2QVlha3M4Q0dWS3R5Qk9DY2xuSXQwM05yUU9wU1Mzc2J3WEYwYkRhWXhSLWhDR0c2cHJNc3NXRDdnNkZiZTdLb2FwZ0U1TEtsUTg2ZUNUWU91MW1GMF80dnQ3US1iSTQ5VVBCX2ItMkNiekQ4WHRYbnRDMFkxQ2lUdTVCeExmVzF5Q3pMTTNDU2JsckdFSGcweHUtOW83bmxLR2lzNzBvQzQxcGcyUl9MZzhUeWlYV2pjeEx2c0h6ZHQyYjg1VzRmRXItU3QzQy02Nl9ZX0Vyak8yVE1JYm5B?oc=5"
+    ],
+    [
+     "Livemint",
+     "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYXJiUmEweTV1Znh2MTk3cHNmOU9xYlFmTmZqaE9zcDNwN2ZTQl9PZ0dYbWRBOURma2hSdkluanF0RFZIcFNfOVRoa1BSRG1nNTd4bG1fUnJlcV9MUmV3bkk3TG5qc3ZlOGxxV1h0dXVsQTRJUEhxUk1lVHltWE85TVpiUVNNNHJXZm9vWmRDQmtieml0TThKWVlWSXl6c2pHcHZvYlRKNl9TbTl2WnplVi1Da2ppWk9ITm13eEZtTmc5VFJvTE1aM21jUE1LUG40bVE2YWJYY3R1aEUtUDZWeS1DOUozV0FJdEstSG5DUVlxTnVUdGRJX3VLaFh0R3ozU3pNVUg3SHU3TGZBQUtv0gGUAkFVX3lxTE5QS2NfczUxQ3ljcW1NR1lDNnprakhBb19ZRTJ3T0pXUS1VdWFheUFteDJacVNEOUFjWHZQNDU0c2VJNXpPc2tJeGxyUHlVbWl0QzRVdGxiSGFiWUl3VlBsTkxmQ21KQnBuYkFlMnB3YUZpbWRyN21Ea3pVdW5zdFRBLWQ2WnpZb2FYc3lCeEFYOVFVenFSMDY3RGFmNk5jcFZYMjJBMWtPTFpkV0x0Z0FjUHd6emZMRWFfYWR5UGlDT0FqYlVSOHU1Wl94cEpJYy1oNzF2MTY2SG4xMXRCQWtZUDhadUdXajlHY1FhSWVleFZhR2t6UzZGcXFxNW5qZW9hUXBHaWcyY1RibnRRZ0hGT29JUA?oc=5"
+    ],
+    [
+     "Upstox",
+     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbE1yYjBYc3BGbmFvNjBuZVY5YU9KTWV1VEhtbnoyQXJScUxUcUtjWlBPMGlKNEdUblBKTmNvbUtTVHE2enZuX3hkR2FNUUxSbjR2d2llclFmaTVnYnFVUzFGSFNmRTlDN0hwOWxMSWZOcjlCdWtFb1JpbEthN1cyM0xic2xZY29jSTJtZ2VBb01rUlpRQkhpX0ZRcjBVVFZDcDZFcTNnbFVNSHhQbWJCOEJnNWdscXpIVzR1SjlDM1psdTFZWVUzYlNyTVhBcGs5SXUzREdSeWpkMG9tLXJNT3AyblJkN2lfT0dmYw?oc=5"
     ]
    ]
   }
