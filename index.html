@@ -1,4 +1,9 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>ledggit</title><meta name="color-scheme" content="light dark"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>ledggit</title><meta name="color-scheme" content="light dark"><script>
+(function(){function show(m){var b=document.getElementById("errb");if(!b){b=document.createElement("div");b.id="errb";b.style.cssText="position:fixed;left:12px;right:12px;bottom:12px;z-index:200;background:#2a1010;color:#ffd7d7;border:1px solid #a33;border-radius:14px;padding:12px 14px;font:13px/1.4 system-ui,sans-serif";(document.body||document.documentElement).appendChild(b)}b.textContent="Something went wrong: "+m+". Please send this message to the developer.";var s=document.getElementById("splash");if(s)s.remove()}
+window.addEventListener("error",function(e){if(e.message)show(e.message+(e.lineno?" (line "+e.lineno+")":""))});
+window.addEventListener("unhandledrejection",function(e){show(String((e.reason&&e.reason.message)||e.reason))});
+setTimeout(function(){if(!window.__ok)show("The app did not start. The file may be incomplete, so upload index.html again")},7000)})();
+</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Manrope:wght@400;500;600&family=Playfair+Display:wght@400;500&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Oxanium:wght@400;600&family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&family=Rubik:wght@400;500;600&family=Cinzel:wght@400;600&family=Cormorant+Garamond:wght@400;500;600&family=Bebas+Neue&family=Marcellus&family=Exo+2:wght@400;600&family=Saira+Condensed:wght@500;600&family=Syne:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f4f0e8;--card:#fbf9f4;--ink:#1d1b17;--mute:#8a8376;--line:#e3ddd0;--acc:#9a6b2f;--win:#2f7d5b;--loss:#b4493a;--wint:rgba(47,125,91,.16);--lost:rgba(180,73,58,.14);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -96,7 +101,4 @@ body::before{content:"";position:fixed;right:-5vmin;bottom:-5vmin;width:min(80vm
 .plr{padding:7px 14px;gap:0;margin-bottom:8px}.plr span{font-size:11px;letter-spacing:.06em}.plr b{font-size:16px}
 .bkb{background:none;border:0;color:var(--mute);font:500 14px Manrope;padding:0 0 12px;cursor:pointer;display:block}
 #dr{position:fixed;inset:0;z-index:70;pointer-events:none}#dr.on{pointer-events:auto}
-#dr .scrim{position:absolute;inset:0;background:rgba(0,0,0,.5);opacity:0;transition:opacity .35s;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}#dr.on .scrim{opacity:1}
-#dr .pan{position:absolute;left:0;top:0;bottom:0;width:min(310px,86vw);background:var(--sheet,var(--bg));-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border-right:1px solid var(--line);box-shadow:12px 0 50px rgba(0,0,0,.35);transform:translateX(-102%);transition:transform .42s cubic-bezier(.2,.85,.2,1);padding:calc(26px + env(safe-area-inset-top,0px)) 16px calc(24px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:4px;overflow:auto}
-#dr.on .pan{transform:none}#dr .dh{display:flex;gap:14px;align-items:center;padding:4px 6px 22px;border-bottom:1px solid var(--line);margin-bottom:10px}
-.mi{display:flex;align-items:center;gap:14px;background:none;border:0;color:var(--ink);font:500 15px Manrope;padding:14px 12px;border-radius:14px;cursor:pointer;text-align:left;opacity:0;transfor
+#dr .scrim{position:absolute;inset:0;background:rgba(0,0,0,.5);opacity:0;transition:opacity .35s;-webkit
