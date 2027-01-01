@@ -1,5 +1,5 @@
 {
- "updated": "01 Jan 2027 14:29 UTC",
+ "updated": "01 Jan 2027 21:34 UTC",
  "ai": {
   "ok": true,
   "model": "gemini-flash-lite-latest",
@@ -7,45 +7,45 @@
  },
  "items": {
   "gold": {
-   "head": "Gold steadies as dollar pauses",
-   "plain": "Gold prices are steadying as the US dollar loses some of its recent momentum. Traders are also weighing potential upside targets driven by strike risks against ongoing bearish trends.",
-   "bias": 0.0,
-   "tag": "Leaning cautious",
+   "head": "Gold bounces as US dollar loses steam",
+   "plain": "Gold prices recently rebounded thanks to a weaker US dollar and safe-haven demand tied to Iran strike risks. While the broader trend has faced some bearish pressure, support is currently holding.",
+   "bias": 0.5,
+   "tag": "Leaning bullish",
    "pts": [
     [
      "📉",
-     "Bearish Pressure",
-     "The broader trend shows persistent downward pressure despite brief rebounds."
+     "Dollar Loses Momentum",
+     "A softening dollar helps make gold more attractive to buyers."
     ],
     [
      "🛡️",
-     "Holding Support",
-     "Support levels are currently holding firm as the market navigates year-end conditions."
+     "Geopolitical Risks",
+     "Iran strike risks and real yields are keeping safe-haven demand alive."
     ],
     [
-     "⚡",
-     "Geopolitical Risk",
-     "Potential strike risks involving Iran are keeping upside targets on the radar."
+     "📊",
+     "Support Holds",
+     "Prices recently rebounded on the final day of the year, targeting higher levels."
     ]
    ],
    "watch": "FOMC Meeting Minutes",
-   "plan": "Keep an eye on key support levels and dollar movements before making a move.",
-   "explain": "Gold is a popular asset people buy when they are worried about safety or inflation. Right now, prices are bouncing around because the US dollar is slowing down its growth. At the same time, worries about global conflicts are making some traders want to hold onto gold. Beginners should remember that gold prices can move up and down very fast based on world news.",
-   "ai_at": "2027-01-01T14:29:31.831299+00:00",
+   "plan": "Watch to see if prices can clear upside targets while support holds.",
+   "explain": "Gold is a precious metal that people often buy when they feel nervous about world events or inflation. When the US dollar drops in value, gold usually goes up because it becomes cheaper for international buyers. Right now, worries about potential conflict involving Iran are also helping push gold prices higher.",
+   "ai_at": "2027-01-01T21:34:46.556140+00:00",
    "short": "Gold",
    "name": "XAUUSD",
    "src": [
     [
-     "www.stonex.com",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOXJNZXo3SGMydDJiZ0xlLVNNeEphdXNreFdZd0g4RnUtdktnNEpZQ0dDUlJNNXZWWkNBV2YyZzFQdElILXF1OUtMaDZZQnpFTHVPUjlEU00zOGd0ZnRzSjB4NUxTRWtMMkp5VHRzUjhYaURLX3BGZi0zY080aFEteVRhZjBTSDdMMVpUS0wyaEV3NkdzY3RVLU83RjQ1YXdrSWl6YVBHaGFZOU9SR1l4ajlR?oc=5"
+     "TradingNEWS",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOElZUHE3V0t6WkZNOWxsNGUxMlNtQ2JGbU9hS2VSb1dhWTExZkpnNVRldzRycGx4Z1FNOVJFQW9sMVZYelY3RXp1RXViLVEwMGNGSENNcVhXN2lrZ0E2cHFwSUpXaHoyZXVIR21yYlI2YVQ1UlhtQ2xFSmtqVWs3YTdYSEV3R3VJNnRLQWI1OEVxcXVVQVk4SzhJcG54OFdXeTA5NjNjYVBRMWl4ZWc?oc=5"
     ],
     [
      "FXEmpire",
      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1luQTRSdGJwRWdwc3hLLUc1djE0RlVrOGFOS0tLQ29MM2FLY1J1b0lVa1RsblhXU1BpX0F2NENQUmZjQ2xBZms4ZzFKOU1jVXhzTlBYX29VNDRyelpkMWNXaG9paUZSTkIwNVZRMlVsZHFsbmVlRXA5YU9RZUFJdUdORDV6SFBlZEN2Q2dFa21VWDkydS02ZTdjVzYzVlpvanh0V05VTTVrRXdfVkduZVNKTHlQcE1JS3c?oc=5"
     ],
     [
-     "Forex.com",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNFc5dGZtdU1veXptQ1ZMOUZMTjNMdlViNUZJcm1fc3RNMU1Lb1ZZODhvYWFBblN6bW1QYVE1RTZHM0d1b29Mems3NF9FVF9Qa1FJTHlIRDFSb2RRUk5aYTFUVjY1M2FCdDBCenZ6RGg2azVQRDRoT1FFdThFVlpjcjRfRE40azZlLW5PRExWT1hsOFQzUWc3WHJHZGZYVWdOQWJwNg?oc=5"
+     "www.stonex.com",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOXJNZXo3SGMydDJiZ0xlLVNNeEphdXNreFdZd0g4RnUtdktnNEpZQ0dDUlJNNXZWWkNBV2YyZzFQdElILXF1OUtMaDZZQnpFTHVPUjlEU00zOGd0ZnRzSjB4NUxTRWtMMkp5VHRzUjhYaURLX3BGZi0zY080aFEteVRhZjBTSDdMMVpUS0wyaEV3NkdzY3RVLU83RjQ1YXdrSWl6YVBHaGFZOU9SR1l4ajlR?oc=5"
     ],
     [
      "Mitrade",
@@ -54,178 +54,178 @@
    ]
   },
   "eur": {
-   "head": "Euro struggles near lows",
-   "plain": "The euro continues to face heavy downward pressure after weak economic data and a 10% slide over the year. The dollar remains strong as markets digest recent Federal Reserve meeting minutes.",
-   "bias": -0.7,
-   "tag": "Bearish trend",
+   "head": "Euro ends year weak amid soft PMIs",
+   "plain": "The euro finished 2026 lower after suffering a sharp slide over the year due to weak economic data. Investors are keeping a close eye on upcoming central bank decisions and possible support levels.",
+   "bias": -0.6,
+   "tag": "Leaning bearish",
    "pts": [
     [
      "📉",
-     "Weak PMIs",
-     "Weak purchasing managers' index data in Europe is actively undermining the currency."
+     "Tough Year",
+     "The euro suffered a significant slide throughout 2026 following weak economic readings."
     ],
     [
-     "📊",
-     "Big Slide",
-     "The euro recently registered a massive annual slide, testing multi-month lows."
+     "🇪🇺",
+     "Europe in Trouble",
+     "Weak PMIs and ongoing economic hurdles continue to undermine the currency."
     ],
     [
-     "💵",
-     "Dollar Strength",
-     "A strong US dollar index is keeping heavy pressure on the exchange rate."
+     "🔍",
+     "Support Levels",
+     "Traders are watching crucial price floors after sliding below key psychological marks."
     ]
    ],
    "watch": "FOMC Meeting Minutes",
-   "plan": "Watch major technical support levels to see if the currency can find a floor.",
-   "explain": "The euro is the official currency used by many European countries. When Europe's economy struggles, its currency usually drops in value compared to other currencies like the US dollar. Right now, the European economy is facing troubles, which makes investors less likely to buy euros. For a beginner, trading a falling currency means understanding that the downward trend could continue until the economy improves.",
-   "ai_at": "2027-01-01T14:29:31.831299+00:00",
+   "plan": "Keep risk low and watch how the currency reacts near major support zones.",
+   "explain": "The euro represents the currency used by European countries. When Europe's economy slows down and business surveys look weak, investors tend to sell the euro. This makes the currency drop in value compared to other global currencies like the US dollar.",
+   "ai_at": "2027-01-01T21:34:46.556140+00:00",
    "short": "EUR/USD",
    "name": "EURUSD",
    "src": [
+    [
+     "Business Insider",
+     "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3NVVLeXBGbXM5M3Q5LTUxVWdqbm9mNm5qLURweXY1UTVEVmhQaUZrRlIxdDAzMFg1ZjlyU2loRFdaUC0yZkNpR2RSUURWdlBlM0xOT1hjWVl4aGwwTG5jMmNJVlRqYjZGMlE?oc=5"
+    ],
+    [
+     "TradingNEWS",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWp4UndmbXZjVmoyQ050WVlDQjM2OW5pblhhX0EteXdTcGpPMnFNRGQtRE1pMnpOcklmcGFjcF9LcjJqQmgwM2Y3TzB3YmRXVmd1ZHNIMkhsMTFGMFlxVFdqdlVRa1djVk4tLTdiRUphYjRuZUV5YkRVSGdxRnZweUpMVTR6cnNhaXBDNjVObTdpN1R2VEhya1VLcVFDVm1OVGtfaXh2SVAzcE5LRVBpQjhWeU1veE8zV3VwWGZoSktob2Rrdmc?oc=5"
+    ],
     [
      "Forex.com",
      "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ012bVZnYldwb3gyc2tSRmlFcWNHMW9BdE5pTDFWWEExWVZHbXdFQXdXYzhsc001cGpPM0k5TnV1TzlUVjBuUGJQd0loTGJVdE5yRXAwWk83RzVrY0RQaUNyMGlfa1NEOFZwZUE5aHV0THJ5cnBIQVBxbjlfcFpWTk1ockIwUGZLQkpucXhmOXd0MmNWbnV6c1EzUTVkM3hZN2c?oc=5"
     ],
     [
-     "investingLive",
-     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdjEwcUVMc0pYWEp1SEdSaEpUUnQyanJNYk1QZlZvSDUzYnZRenNTTEdfTzlrWURJdVhGQjdjVnczeUl2elBsNDFMbkZ1WFJHbWJBT1UtS0w2blN6VjZXWkJQWUdWZUhfMzQ5c1dEXzFPeExyWGVHTXYtWGFmOUFhVjJn?oc=5"
-    ],
-    [
      "www.stonex.com",
      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaVRraG9FQkJOSENyZlFuX2kwZ2FVWGFRWFlIWW1KbGtyM1Y4TWdJYlJtOGx3bGJZcFlMQVJJVHc5dmZUcW9MT0FxNG00SUpBemxJVU1PYzhNMklUY256MEdFTjBveTBfQW9wOTB3QlJHQzNUcU0zcG1FSGxUa29FanRuMjBaQ2RzMlZ5SFNlVHVJcjRacGQzcg?oc=5"
-    ],
-    [
-     "TradingNEWS",
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdFpoamdndlRSQjY3Y3pFYncyYWNpWnBVemRFdjI4SnNDaFdDcjBYQjYyTXdqNU1WalYyMkxWeEpLTTVjdnIyRzRuVmZrNmxvX3ZtZ3N4dE1SQ3hhc3p5LVhFQkluVzBlMzJwQnUtaVB3Rkx5VHFCV0dQYU9xdUpGYThFRVZWN0VYMTMtZlZ4bi1WN2hUYzVTT0owTk9DQ1VGYWFFem1Zekt1Vjg?oc=5"
     ]
    ]
   },
   "gbp": {
    "head": "Pound hits multi-month lows",
-   "plain": "The British pound is testing multi-month lows after a steep slide against a surging US dollar. UK inflation is adding extra pressure on the currency ahead of upcoming central bank decisions.",
-   "bias": -0.7,
-   "tag": "Bearish pressure",
+   "plain": "The British pound recently extended its losing streak after sliding significantly over a multi-month period. Markets are weighing rising interest rate odds against a strong US Treasury yield environment.",
+   "bias": -0.6,
+   "tag": "Leaning bearish",
    "pts": [
     [
      "📉",
-     "Sharp Slide",
-     "The pound recently suffered a heavy multi-hundred pip slide to hit 21-month lows."
+     "Losing Streak",
+     "The pound extended its recent losing streak over multiple consecutive days."
     ],
     [
-     "📈",
-     "Inflation Pressure",
-     "Domestic UK inflation data is creating a complicated backdrop for the Bank of England."
+     "📉",
+     "Major Slide",
+     "Sterling recently hit multi-month lows following a steep downward move."
     ],
     [
-     "💵",
-     "Strong Dollar",
-     "Broad US dollar strength is punishing major foreign currencies like the pound."
+     "🏦",
+     "Rate Odds",
+     "Traders are balancing Bank of England hike odds against strong US yields."
     ]
    ],
    "watch": "FOMC Meeting Minutes",
-   "plan": "Look for signs of stabilization around long-term channel lines before stepping in.",
-   "explain": "The British pound represents the currency of the United Kingdom. When the US dollar gets very strong, currencies like the pound often drop significantly in value. High inflation in the UK is also confusing matters for the country's central bank. Beginners should be very careful when trading during large price drops because it is hard to guess where the bottom will be.",
-   "ai_at": "2027-01-01T14:29:31.831299+00:00",
+   "plan": "Wait for clear reversal signals before trying to buy the dip on the pound.",
+   "explain": "The pound is the official currency of the United Kingdom. When the pound falls against the US dollar, it means British money is buying fewer dollars than before. Traders look at things like interest rates and economic strength to decide whether to buy or sell.",
+   "ai_at": "2027-01-01T21:34:46.556140+00:00",
    "short": "GBP/USD",
    "name": "GBPUSD",
    "src": [
+    [
+     "Forex.com",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWJHX3FtVFRSenB5bWs2YTg3ZXQ0VkNiTmpucnFOQlpCeXJBc3NWbWFuZURZajBhRENrYVQwMWlXX2NiRVZyQlNsZS13TEVGLXFBdkNUUjJ0THZ0dWxfTkVPSWlMWlM4U2dZa2tka3FsemU2ZjNOYkdsaFNuTElIVDNud1gwZkhxeHAxdEY0Nzd4ajliVFZ0ZmF3?oc=5"
+    ],
     [
      "Business Insider",
      "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhTlBVZ2RSQThTYlBkU3RzWWxzMWlMSy1pejBzTkVCeHdrMUNaTUtHeHp6SXNrNV9lR3pkZXhTQU1vbG5kaU9UbU9Db3VVTExON0dtUVQ2ZlVidW9UYmhKTUlvNVd2OWlzTVE?oc=5"
     ],
     [
-     "Robinhood",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUy1mTmhfalEzZ0pRdUdvdEFWRExaMkZUYW1wV3Z1ak9QdGVPRjFscWtBQWtqaWVnX0ItWmhGc21FamdlaURid3JmWWlZQzdleFRnSktSeGFvWVFySmQwWUNVZ29YMW5SVnlsTkVSR3JtbVExM3d6NUVjM2hCck1kZnVDZGN6VWtDSTlHdTVQdjJFb3R3TllGci03SlY?oc=5"
+     "TradingNEWS",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOHdMend3MjlyNW9XMkUtNU0wQ3h0M09vdXRDVmZFaGJMN2J4LVdaR1hCeUNvTFNFa092ZWV5SEdPNTFqZVRuM0xQdHE4ZFdwblRxUmdjdHplVFlpNFRWaUpBNmRiTVNBcUgyc04xb19FdzI4T2tyMlh1MGdwSHc2Y0stdGdtcVNUWTdXV2t6Wi1iLVFDdkJMLVIySUl3TnBwTFZJSEVLOHBsT2w2SUhjZkM0Nm9tbkRhaVgxZmtEdjAzenZlemc?oc=5"
     ],
     [
      "www.stonex.com",
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRWpVYW9EaXQ4TGVhMWZsUFVrNGVJVFVlREs2MmpkWFNZa1FJMDJTUm1EcHFaZF9VdDNnMHhGeUVzRjFGYmU5RFZ1dEdOOWE0b2NJWFhYVHAycGxmR3EyTHRMclpveUxGWXBVMWFTWi1ueldxMVdOc2JXUVloSzc5VWJ5aEJEYnR5NGtLa3RmejFVTHBjOVpDbzU0YXppTkdBdnRFanRvVQ?oc=5"
-    ],
-    [
-     "Forex.com",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWJHX3FtVFRSenB5bWs2YTg3ZXQ0VkNiTmpucnFOQlpCeXJBc3NWbWFuZURZajBhRENrYVQwMWlXX2NiRVZyQlNsZS13TEVGLXFBdkNUUjJ0THZ0dWxfTkVPSWlMWlM4U2dZa2tka3FsemU2ZjNOYkdsaFNuTElIVDNud1gwZkhxeHAxdEY0Nzd4ajliVFZ0ZmF3?oc=5"
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSktNb1J0SHg5bFpmTUhDdGM0OGtsY1M4d3lBMnFiempENGJlNnl3QTdSZkhvMnlENW1kTGVhQU5PWHZfSXVSOFBhYmtGZXZFSE5uekYwSklGeDVHaEtMREdiN0kzUEYtd1BGY1M1Vlk1YWg3eWZwQUxwaGZMbC1TNjR3MFhkcV8yLWJoOG1vLW1sZ3ZpQnpVck04OA?oc=5"
     ]
    ]
   },
   "jpy": {
-   "head": "Yen struggles despite rate hikes",
-   "plain": "The Japanese yen continues to struggle with weakness even though the Bank of Japan has implemented rate hikes. Strong US dollar momentum and high federal rate expectations are keeping this pair elevated.",
+   "head": "Yen stays under pressure into new year",
+   "plain": "The Japanese yen continues to struggle against the US dollar due to strong Treasury yields. Even with past rate hikes from the central bank, intervention risks and Fed policy keep the currency weak.",
    "bias": -0.5,
-   "tag": "Bearish yen",
+   "tag": "Leaning cautious",
    "pts": [
     [
-     "💴",
-     "Weakness Persists",
-     "The yen continues to show ongoing weakness heading into the new year."
-    ],
-    [
-     "🏦",
-     "Central Bank Action",
-     "Despite recent Bank of Japan rate hikes, the currency has failed to make a lasting recovery."
+     "📉",
+     "Yen Weakness",
+     "The Japanese yen continues to struggle as it enters the new year."
     ],
     [
      "📈",
-     "Dollar Dominance",
-     "Strong US rate expectations are keeping the dollar firmly ahead of the yen."
+     "High Yields",
+     "Strong US Treasury yields continue to keep heavy pressure on the currency."
+    ],
+    [
+     "⚠️",
+     "Intervention Risk",
+     "Traders remain alert to potential official currency market interventions."
     ]
    ],
    "watch": "FOMC Meeting Minutes",
-   "plan": "Monitor key resistance areas to see if the dollar-yen pair can break higher.",
-   "explain": "The Japanese yen is the money used in Japan. Normally, when a country raises interest rates, its money gets stronger. However, the yen has stayed weak because the US dollar is simply too strong right now. For beginners, this shows how global financial relationships can sometimes override normal economic rules.",
-   "ai_at": "2027-01-01T14:29:31.831299+00:00",
+   "plan": "Be careful chasing yen weakness due to the constant threat of government intervention.",
+   "explain": "The Japanese yen is the currency of Japan. When US interest rates are higher than Japanese rates, investors often sell yen to buy US dollars for better returns. This makes the yen drop in value, though Japanese officials sometimes step in to defend it.",
+   "ai_at": "2027-01-01T21:34:46.556140+00:00",
    "short": "USD/JPY",
    "name": "USDJPY",
    "src": [
     [
      "www.stonex.com",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTDVWMjFnN2I5LWNMcnZvS0x1SmliQlpidGdFai1qTE5SSW1nZVVmc3dkWjN4VGpuV0s2b0RCTjJPWUwtby1JQ1hGOVFhNmVTYUJOcGJYd2hmUlhEMmF3T0tocW1xczhvdnRGallKeXBDRHFnT08wY3F4ZmZPYzE3cTVBMlFxV0xCVVpkR3F4d2MyMVdObS1OTTJmdW9sdTVRUkE?oc=5"
-    ],
-    [
-     "Forex.com",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTJtcXBVTG1JblplREkwSlpESTNiazJHOFpNRUg0X2FzTVpTRWgwUEkxTjF4bm9INl85TWRFQUJhLVJTdER4X0RMUXdnV09Gd2dQVUtDaU5UamlsNHd3WFRfaEFHX3l6emYtZl83T2lkOWk2dGtHdnhVWWVIYnFyanlhNUtPb0d1NWh2NHM0eG5mM3pSN2hkOWpWX00zdW1MdERB?oc=5"
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkZKa3NYWnRndFZKQ05mZXp2MUN6M3EyWEp6OVFLVmRJZzI1eWhRQ2VLUHhWRklrWkVrMk5FYkhPc2piZVZtVnY4dllrTVJ1dnlKWlhoUGNyYUhDRFF4cWF2SHRsMVZGZFJybEdKV29MRE9JMDBhWmk4ZjRLTWpoTTU1bnlOMFYyZlU0bF9PY0FzM1ZVak1DTk1NdXdwNlBa?oc=5"
     ],
     [
      "TradingNEWS",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX2lTRUc3Q2JzeHdmVThSVEJRLWdpbTIzLXY2d19QM1VnNnk3SV8tTjJJdExLbE9qUFN2eWlSU0o5TVo0c0pMeFE3UWdwMHRnVW5HVTAydk92dmNYQ3lKX0hrZ2xKREcwR2M5T1hzdUtuVkZBYkJDb3dKSXI2dXZlLTJybTJ2Z0Qwdi1XTzRlMUlaWHFWQmJmOERlWFJQZ2loUUlSMw?oc=5"
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkVjNzBHeWpZUkNpUnN3TkppYnRZUUVPMnhFVUVNSmQxbFVZT1c4VFRxU3RYNlZUNXVxTWhad2pRbkZRYkNadVE0MHBMVXc5S2JGSUQyUzNvdjgzbWg3OTBOdS1DWTR2R2VMRU9xa3pQRzdaQ2RGOTV6MDY4WnlleVlmbWI2VDFrMFM2dHBzNGtxRUFIYVEzckYxVzByaWJaYlpCQnM2LUF0Qy1FTEVJMDlFSDJNOW5YYXlJM1JrNVRfQm8?oc=5"
     ],
     [
-     "Robinhood",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa1JYWGpPTmFuOW9PM0luc3djNFVCb1k3amRSRnE1R1J2eHRXTVdzUmpabTF5bFVUYlZrU25QLUVkTGdNRDVCOW1SWFFrUjZ2SUF4a0RidExSVDY4WFVHUFZ5ci1idklsOVpUelhLb2hTT3JwbjNRY0U0djZFa1BwdDlzc0lEOFhUVXlRazQtajRQSk13TWxHV2dZaFY?oc=5"
+     "Forex.com",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ1FzZ0lCeXd4RnFfeDFOMFdQVUIzY2NySm4tT2VKQV9VSjFOLWNlNGswTkJGWTBnQU1TUkV4NHEyYlpmOUtYZEhZWmkzRS1yQ0ZqV1ZZRVRMT2cxbXRoaU94MHNLckV6LUFjMGswTkEtV0Y2TW9NZ1gxa1ZtX2pUSjJPTXBJR0VNTi1kcGNSS0NDd09ibGpYVlhvcG4yTTR4bEhZZUswVzM3QTNnMThfcA?oc=5"
+    ],
+    [
+     "Business Insider",
+     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDMGgxU0RiT25jZUhISmpDQXhQVDdIZkppTFVxTjlzVlZUXy1RSGw1RURxeXhqQ0NuNmx4RHA4VndobVBsUGNQZmlmb1pWd2s1WFhwWWJpMkJaNHRvNXZoSWFtU2RkdlRxNVE?oc=5"
     ]
    ]
   },
   "oil": {
-   "head": "Oil rallies on supply risks",
-   "plain": "Crude oil is entering the new year following a massive annual rally with double-digit gains. Prices jumped recently as markets reacted to reports that renewed strikes on Iran are being considered.",
+   "head": "Oil rallies on Middle East risks",
+   "plain": "Crude oil wrapped up a massive year-end rally following a massive annual gain driven by supply worries and Iran strike risks. Prices jumped sharply as markets priced in potential disruptions.",
    "bias": 0.8,
-   "tag": "Bullish rally",
+   "tag": "Strongly bullish",
    "pts": [
     [
      "🚀",
      "Massive Rally",
-     "Crude oil finished the previous year with some of its biggest annual gains in five years."
+     "Oil prices posted major yearly gains following a powerful year-end surge."
     ],
     [
-     "⚡",
-     "Geopolitical Jitters",
-     "Prices jumped sharply after reports that new strikes on Iran might be considered."
+     "⚠️",
+     "Iran Strike Risks",
+     "Reports of potential new strikes on Iran sent prices jumping significantly."
     ],
     [
-     "📉",
-     "Future Supply",
-     "Longer-term forecasts suggest prices could ease later as global supply grows."
+     "📈",
+     "Supply Worries",
+     "Geopolitical tensions in the Middle East continue to keep energy markets on edge."
     ]
    ],
-   "watch": "President Trump Speaks",
-   "plan": "Stay alert to sudden geopolitical headlines that can trigger fast price spikes.",
-   "explain": "Oil is one of the most heavily traded commodities in the world, powering vehicles and industries. When political leaders talk about possible military actions in oil-producing regions, traders get worried about future supplies. That worry causes oil prices to shoot up quickly. Beginners must remember that news headlines can change oil prices in seconds.",
-   "ai_at": "2027-01-01T14:29:31.831299+00:00",
+   "watch": "FOMC Meeting Minutes",
+   "plan": "Respect the strong upward momentum while staying alert for sudden headlines.",
+   "explain": "Oil is a vital global commodity used for fuel and energy. When threats of conflict emerge in major oil-producing regions like the Middle East, traders worry supplies might get cut off. That fear usually causes the price of crude oil to jump up quickly.",
+   "ai_at": "2027-01-01T21:34:46.556140+00:00",
    "short": "Oil",
    "name": "USOIL",
    "src": [
     [
      "EnergyNow.com",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPejJPYzBkUlEwSENVMnJWWDVzNHBGalZSVURKS2FPdGZkSDU0T1dQbnJPak82RXhWWFcwSF9IcWY0VmZaY1dtdE8xQ2hKb2RsQWNjWHhJdXpicDh0aTU4WVMxN0RPV0YyTGFTR1MzY29JZDd5WHJYeEpJSFNpbU8zRTZHQzltcEFPb2dBMHFQWUl2elg3cll3MjFSdWVIZThpYVpGV0hXQTM4NHI2MGc?oc=5"
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN1ZOVFVuUnFFYUstVktuczhxdzBYN1lUbUlqbTIwZEVnX2lCclN2dDZyeVJxUnFPLXdLLWhHcTd1MUUyM0kxTFBUZWJZSVlfN2RCZkRlRXhqT3ZfdUJTQkFjSkR1dDFsQ2Rmc19VTERhc1hsV2Nka2RDVEFvZ0FUcFdJQ0dCR21lcm5mZU12UzJZZHlyOFh3WGEzVWpCVDlUeHc?oc=5"
     ],
     [
      "globaloilshock.com",
@@ -242,10 +242,10 @@
    ]
   },
   "nifty": {
-   "head": "Nifty starts year cautiously",
-   "plain": "Indian benchmark indices like the Nifty 50 finished the first session of the new year in the red. Analysts are pointing to a cautious start as rising oil prices and local factors weigh on sentiment.",
-   "bias": -0.3,
-   "tag": "Cautious start",
+   "head": "Nifty breaks decade-long winning streak",
+   "plain": "Indian stock benchmarks finished the first session of the new year in the red. The broader index recently wrapped up its first annual loss in over a decade.",
+   "bias": -0.5,
+   "tag": "Leaning bearish",
    "pts": [
     [
      "📉",
@@ -253,20 +253,20 @@
      "Benchmarks finished the first trading session of the year in negative territory."
     ],
     [
-     "🛢️",
-     "Rising Oil",
-     "Soaring Brent crude oil prices are making analysts flag a cautious start for equities."
+     "📅",
+     "Broken Streak",
+     "The market recently recorded its first annual loss after a long winning streak."
     ],
     [
-     "📊",
-     "Market Jinx",
-     "Traders are watching closely to see if the index can break its historical January jinx."
+     "🔍",
+     "Key Levels",
+     "Traders are watching to see if the index can reclaim important psychological levels."
     ]
    ],
-   "watch": "Fiscal Deficit and Oil Prices",
-   "plan": "Watch how broader global cues and oil prices impact early trading sessions.",
-   "explain": "The Nifty 50 is a major stock index that tracks fifty of the biggest companies in India. When the stock market starts the year going down, it makes investors feel a bit nervous. Things like expensive oil prices can hurt company profits, which often causes stock prices to drop. For a beginner, it is a reminder that local stocks are heavily influenced by global costs.",
-   "ai_at": "2027-01-01T14:29:31.831299+00:00",
+   "watch": "Global economic data and fiscal deficit updates",
+   "plan": "Stay patient and watch key support levels before taking new long positions.",
+   "explain": "The Nifty is a stock market index that tracks the top companies in India. When the index closes lower, it means the overall value of those major stocks went down for the day or year. Investors watch it to gauge the health of the Indian stock market.",
+   "ai_at": "2027-01-01T21:34:46.556140+00:00",
    "short": "Nifty",
    "name": "NIFTY",
    "src": [
@@ -283,8 +283,8 @@
      "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbUlwRDQzdFAtazdidUJSbHRmckVLelJFLWc0VmY2RUpHLTBDMlE2Wm82NlB0aWtDUkZJSXBoLVBicmZPMWRNMVQyeGN6YzVsbWhidnp1RHZWanFVX3BWOHJJQ0J4QWVYTTQxcmdOdmxRcmltV29EdWY0U2ZWWUFtLXhnV1ZFbmg3N002b2pyS3duRmZFMjY3YVBpZS15MDVacTdzZGo0WnVtcEI4b2liS3lQT1Z6eGF1SFZtWUg1QktZemxsdXFrb3NObGRzSzlHdUdUUnZlM09Fb0M1c1JOXzdDZDRxM2JLQi0wX3hCRdIB9wFBVV95cUxQUnhCbkVrTDdhX2E3MzlaZEpoNkVPcEJRbE1YU0RzWDhKWWdnVnBocmhWbElvM2RMTkxyNG9JVEoweVJvVWF1aG9CZkVjUHVRdVpCaDZsYzFXSnUxMnZGLVN4eWwxellNdDRqVTNiU1RqNGZqMFVjQzhVa3FXVXpRZGlycXNtWW1TR0F1ZjdKUVhiQ05lQTI0d19MbkplQldiTW5lWTJSZzMwVTlzRmNjYmJNWkxqcHZ4LU92Sjk4UVJaU19zajVzVlg5UUp3MFVnV3hMMlRFRi04WFZSSzVkOEtFbUh6enZYZy1veGVIVXpURTY3ZzZn?oc=5"
     ],
     [
-     "Business Standard",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMDdMUWxHYXFTTjdhbGdtMlU5VWx0ZlU5Uzc1a0h5N004V01FZTFZS3RJYXhCdzVaUWdiLWd4QUFlZHlZei13TVlMaXFham50V01NcjZGR2pqTWlBWWo4MXc2azk1bkpiVVBiUlRmMnEzTVpTSmk1eFB0TVhvRURDRkpSWHM5eHFWamYtWUxCZ3NNLUVEY202QXh3RTJuTENRNHRscWF1RUNQaU84X2NzTUUzZHEzTmxrYTJuT1lRcHdTTEl2NEx1VjlvcEs0UnJRdDBN0gHYAUFVX3lxTE1EN2JKMzhzczBPUVo1d29DbFM2T29Oc1pYcFFhTEtZQzlqaWlCaUFiRUxoOWN3OHQwdllFZ1JqU01RM1VPOWEtUmJqWHcyRk9GQnVvYm0yS3pkbHRtTjVVTDBBbnVyM3J1QkZmZWtmQ2t3Vlp3R0JQRlRtb1NxS1dsbnh4ZFAyMmdxY2FkTDMxVHoyVmhIbW5zX2JMVXQyOWgxWkFHUktpdjBxWjF0VW9lRFhSQlprX011S21WLWVHTHIzc25rd1J4elVBSEItQ3dpb2hVMnZoTA?oc=5"
+     "Goa Chronicle",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVE5aHNsVXVWRGE2bHBDdDJBcmRyNzlCWDRPWGctSjIxb2JVN25LZEJ3S1gwVmNzY1NqQXNwZmZjMkRhenNaaFNSZlY0bVBiektsSkszTG00NDBza1FHRi1OYl85QTM1ZWg0Q1lERVdld0dnakZkSGk0aGZid3hmdWxQdVZLWnNV?oc=5"
     ]
    ]
   }
